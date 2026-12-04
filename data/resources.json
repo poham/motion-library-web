@@ -1,5 +1,144 @@
 [
   {
+    "id": "x-2128244863556821147",
+    "type": "工具/腳本",
+    "title": "Open Story：瀏覽器裡的 3D 分鏡片場",
+    "summary": "開源網頁工具：在場景俯視圖上擺演員、道具和攝影機，切進鏡頭調焦段、光圈、機位、運鏡與燈光預設，最後自動寫成可貼給影片生成模型的鏡頭 prompt。適合做 AI 影片前的分鏡與構圖試鏡。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "瀏覽器",
+      "Claude Code"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "本身不生成影片，只產出鏡頭 prompt；作者 README 寫明 prompt 還沒在任何影片模型上實測",
+      "目前只有 4 個場景，演員是平面照片卡（站/坐兩種姿勢），燈光是預先烘焙的預設，不能移燈",
+      "相機與鏡頭規格是憑記憶寫的、未對照原廠資料；整頁約 19 MB",
+      "作者自述用 7–8 個 prompt vibecode 出來；GitHub 授權欄未標明（NOASSERTION），改作前先確認",
+      "貼文說 fine-tune 了 Higgsfield Cinema Studio，實際是自己的網頁工具，不需 Higgsfield 帳號"
+    ],
+    "postUrl": "https://x.com/sirlifehacker/status/2128244863556821147",
+    "author": "@sirlifehacker",
+    "credit": [],
+    "links": [
+      "https://github.com/sirlifehacker/open-story",
+      "https://sirlifehacker.github.io/open-story/"
+    ],
+    "likes": 294,
+    "bookmarks": 531,
+    "image": "res-x-2128244863556821147.jpg",
+    "added": "2026-12-04",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2128720807044255851",
+    "type": "新聞/發布",
+    "title": "Kiln：可局部修改的藝術家風格低面數網格生成（論文）",
+    "summary": "研究模型 Kiln 生成像人工建模的乾淨低面數網格（三角或原生四邊面，最多 2 萬頂點），可只改某一區域的形狀並只重算那裡的拓樸；作者稱 40 位專業美術盲測排第一。",
+    "details": [],
+    "software": [
+      "3D 建模"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "不明",
+    "caveats": [
+      "只有論文與專案頁，程式碼與權重都還沒釋出，目前無法使用",
+      "回覆有人指出「只是文章、沒有開源，太早高興」",
+      "數據來自作者自己的測試（A800 上每個 14.8 秒）"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2128720807044255851",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [
+      "https://dolphinqiao.github.io/kiln/"
+    ],
+    "likes": 270,
+    "bookmarks": 336,
+    "image": "res-x-2128720807044255851.jpg",
+    "added": "2026-12-04",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2128731027623268860",
+    "type": "工具/腳本",
+    "title": "StdGEN：單張圖生成可拆部件的 3D 角色",
+    "summary": "CVPR 2025 開源研究工具：從一張角色圖先轉成 A-pose、生成多視角、重建 3D，再分層細化，身體、衣服、頭髮等語意部件分開輸出，方便後續綁骨與動畫。",
+    "details": [],
+    "software": [
+      "Python",
+      "PyTorch"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "釋出的權重僅限研究用途，不能直接商用",
+      "需要 NVIDIA GPU；開模型 offloading 可省 VRAM 但會變慢",
+      "訓練資料是全身圖，半身照效果較差",
+      "GitHub 最後更新 2026-04，非新發布，是轉介舊專案"
+    ],
+    "postUrl": "https://x.com/dextune/status/2128731027623268860",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/hyz317/StdGEN"
+    ],
+    "likes": 57,
+    "bookmarks": 74,
+    "image": "res-x-2128731027623268860.jpg",
+    "added": "2026-12-04",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2128368640739176768",
+    "type": "插件",
+    "title": "Scenario for Blender：AI 生圖、3D、PBR 材質與 MCP 的 Blender 外掛",
+    "summary": "Scenario 官方開源的 Blender 5.0+ 擴充：在 viewport 裡用文字或照片生成概念圖、網格、PBR 材質、360 天空、骨架綁定與動作、攝影機路徑，並內建本機 MCP 伺服器，可讓 Claude Code 等 agent 直接操作 Blender。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Claude Code",
+      "MCP"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "付費",
+    "caveats": [
+      "外掛本身 GPL-3.0 免費，但所有生成功能都要 Scenario 帳號與 API key，會扣 Scenario 點數（付費服務）",
+      "需要 Blender 5.0 以上",
+      "MCP 讓 agent 能讀場景並用你的帳號發出付費請求，README 建議先看權限說明",
+      "API key 存在 Blender 偏好設定，不是系統鑰匙圈",
+      "轉介貼文來自 AI 整理帳號，非 Scenario 官方；回覆多為泛泛稱讚，沒有實測心得"
+    ],
+    "postUrl": "https://x.com/iam_mian7/status/2128368640739176768",
+    "author": "@iam_mian7",
+    "credit": [],
+    "links": [
+      "https://github.com/scenario-labs/blender-plugin"
+    ],
+    "likes": 357,
+    "bookmarks": 32,
+    "image": "res-x-2128368640739176768.jpg",
+    "added": "2026-12-04",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2128166824932229432",
     "type": "新聞/發布",
     "title": "Spotify Wrapped 2026 動畫用 Rive 製作",
@@ -550,8 +689,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126133911755628838",
@@ -586,8 +725,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2125913091439497243",
@@ -619,8 +758,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126020766198104252",
@@ -657,8 +796,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2125582778796490880",
@@ -691,8 +830,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2125205294137667610",
@@ -1004,8 +1143,8 @@
     "added": "2026-11-25",
     "postedAt": "2026-11-22T12:09:36.000Z",
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125148577978822726",
@@ -1037,8 +1176,8 @@
     "added": "2026-11-25",
     "postedAt": "2026-11-24T08:44:38Z",
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124506939103256716",
@@ -1069,8 +1208,8 @@
     "added": "2026-11-25",
     "postedAt": "2026-11-22T14:15:00.000Z",
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124981624450257227",
@@ -1100,8 +1239,8 @@
     "added": "2026-11-25",
     "postedAt": "2026-11-23T21:41:14.000Z",
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125277643792842861",
@@ -1131,8 +1270,8 @@
     "added": "2026-11-25",
     "postedAt": "2026-11-24T17:17:30Z",
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124472978826244382",
@@ -1162,8 +1301,8 @@
     "added": "2026-11-25",
     "postedAt": "2026-11-22T12:00:03.000Z",
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124152437493969090",
@@ -1196,8 +1335,8 @@
     "added": "2026-11-24",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124087927487844456",
@@ -1230,8 +1369,8 @@
     "added": "2026-11-24",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124103030341824905",
@@ -1265,8 +1404,8 @@
     "added": "2026-11-24",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124275861503300089",
@@ -1296,8 +1435,8 @@
     "added": "2026-11-24",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124087932751421674",
@@ -1325,8 +1464,8 @@
     "added": "2026-11-24",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2123790744183816344",
@@ -1599,8 +1738,8 @@
     "added": "2026-11-21",
     "postedAt": "2026-11-19T18:29:16+08:00",
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123674493541646397",
@@ -1632,8 +1771,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123814907393294503",
@@ -1678,8 +1817,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123891357936980147",
@@ -1724,8 +1863,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123392701156716976",
@@ -1770,8 +1909,8 @@
     "added": "2026-11-21",
     "postedAt": "2026-11-19T20:27:25+08:00",
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123337507756732529",
@@ -1807,8 +1946,8 @@
     "added": "2026-11-21",
     "postedAt": "2026-11-19T16:48:06+08:00",
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123912612593484275",
@@ -1848,8 +1987,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123829632000745603",
@@ -1883,8 +2022,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123766330234933642",
@@ -1925,8 +2064,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123938945822277701",
@@ -1963,8 +2102,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123846222196703292",
@@ -1995,8 +2134,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123460376767434979",
@@ -2027,8 +2166,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123891636145209596",
@@ -2069,8 +2208,8 @@
     "added": "2026-11-21",
     "postedAt": "2026-11-21T05:30:00+08:00",
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123119648925241408",
@@ -2101,8 +2240,8 @@
     "added": "2026-11-21",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "yt-FRukXPBqlNo",
@@ -2141,7 +2280,7 @@
     "added": "2026-11-21",
     "postedAt": "2026-11-14",
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   }
 ]
