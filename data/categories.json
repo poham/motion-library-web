@@ -1,0 +1,522 @@
+{
+  "total": 65,
+  "uncategorized": 0,
+  "splitThreshold": 30,
+  "categories": [
+    {
+      "key": "kinetic_typography",
+      "name": "文字動態",
+      "nameEn": "Kinetic Typography",
+      "count": 5,
+      "subcategories": [
+        {
+          "name": "大字排版",
+          "count": 3
+        },
+        {
+          "name": "形狀變形",
+          "count": 3
+        },
+        {
+          "name": "逐字出現",
+          "count": 2
+        },
+        {
+          "name": "節目片頭",
+          "count": 2
+        },
+        {
+          "name": "字卡排版",
+          "count": 2
+        },
+        {
+          "name": "圖形聚合",
+          "count": 2
+        },
+        {
+          "name": "線條動畫",
+          "count": 1
+        },
+        {
+          "name": "3D 翻轉",
+          "count": 1
+        },
+        {
+          "name": "角色動作",
+          "count": 1
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 1
+        },
+        {
+          "name": "故障風",
+          "count": 1
+        },
+        {
+          "name": "標題字卡",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "logo_reveal",
+      "name": "Logo 演繹",
+      "nameEn": "Logo Reveal",
+      "count": 6,
+      "subcategories": [
+        {
+          "name": "形狀變形",
+          "count": 6
+        },
+        {
+          "name": "圖形聚合",
+          "count": 4
+        },
+        {
+          "name": "節目片頭",
+          "count": 2
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 2
+        },
+        {
+          "name": "鏡頭運動",
+          "count": 2
+        },
+        {
+          "name": "材質光影",
+          "count": 2
+        },
+        {
+          "name": "3D 翻轉",
+          "count": 1
+        },
+        {
+          "name": "產品展示",
+          "count": 1
+        },
+        {
+          "name": "字卡排版",
+          "count": 1
+        },
+        {
+          "name": "故障風",
+          "count": 1
+        },
+        {
+          "name": "品牌 logo 動畫",
+          "count": 1
+        },
+        {
+          "name": "扁平圖形",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "transition",
+      "name": "轉場",
+      "nameEn": "Transition",
+      "count": 1,
+      "subcategories": [
+        {
+          "name": "形變轉場",
+          "count": 1
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 1
+        },
+        {
+          "name": "線條動畫",
+          "count": 1
+        },
+        {
+          "name": "鏡頭運動",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "ui_animation",
+      "name": "UI / 介面動畫",
+      "nameEn": "UI Animation",
+      "count": 2,
+      "subcategories": [
+        {
+          "name": "微互動",
+          "count": 2
+        },
+        {
+          "name": "網頁 hero 動畫",
+          "count": 2
+        },
+        {
+          "name": "大字排版",
+          "count": 1
+        },
+        {
+          "name": "線條動畫",
+          "count": 1
+        },
+        {
+          "name": "卡片展開",
+          "count": 1
+        },
+        {
+          "name": "載入動畫",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "data_visualization",
+      "name": "資料視覺化",
+      "nameEn": "Data Visualization",
+      "count": 2,
+      "subcategories": [
+        {
+          "name": "資訊圖表",
+          "count": 2
+        },
+        {
+          "name": "3D 翻轉",
+          "count": 1
+        },
+        {
+          "name": "線條動畫",
+          "count": 1
+        },
+        {
+          "name": "圓餅圖",
+          "count": 1
+        },
+        {
+          "name": "地圖動畫",
+          "count": 1
+        },
+        {
+          "name": "圖形聚合",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "geometric_abstract",
+      "name": "幾何抽象",
+      "nameEn": "Geometric / Abstract",
+      "count": 7,
+      "subcategories": [
+        {
+          "name": "形狀變形",
+          "count": 6
+        },
+        {
+          "name": "線條動畫",
+          "count": 4
+        },
+        {
+          "name": "扁平圖形",
+          "count": 3
+        },
+        {
+          "name": "陣列重複",
+          "count": 2
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 2
+        },
+        {
+          "name": "3D 翻轉",
+          "count": 1
+        },
+        {
+          "name": "鏡頭運動",
+          "count": 1
+        },
+        {
+          "name": "材質光影",
+          "count": 1
+        },
+        {
+          "name": "漸層流動",
+          "count": 1
+        },
+        {
+          "name": "節目片頭",
+          "count": 1
+        },
+        {
+          "name": "迴圈動畫",
+          "count": 1
+        },
+        {
+          "name": "產品展示",
+          "count": 1
+        },
+        {
+          "name": "圖形聚合",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "liquid_organic",
+      "name": "液態 / 有機",
+      "nameEn": "Liquid / Organic",
+      "count": 2,
+      "subcategories": [
+        {
+          "name": "黏稠融合",
+          "count": 1
+        },
+        {
+          "name": "生長動畫",
+          "count": 1
+        },
+        {
+          "name": "說明動畫",
+          "count": 1
+        },
+        {
+          "name": "液體流動",
+          "count": 1
+        },
+        {
+          "name": "形狀變形",
+          "count": 1
+        },
+        {
+          "name": "形變轉場",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "3d",
+      "name": "3D",
+      "nameEn": "3D",
+      "count": 21,
+      "subcategories": [
+        {
+          "name": "材質光影",
+          "count": 18
+        },
+        {
+          "name": "鏡頭運動",
+          "count": 11
+        },
+        {
+          "name": "產品展示",
+          "count": 9
+        },
+        {
+          "name": "3D 翻轉",
+          "count": 7
+        },
+        {
+          "name": "節目片頭",
+          "count": 5
+        },
+        {
+          "name": "形狀變形",
+          "count": 4
+        },
+        {
+          "name": "圖形聚合",
+          "count": 2
+        },
+        {
+          "name": "資訊圖表",
+          "count": 2
+        },
+        {
+          "name": "線條動畫",
+          "count": 2
+        },
+        {
+          "name": "角色動作",
+          "count": 2
+        },
+        {
+          "name": "迴圈動畫",
+          "count": 1
+        },
+        {
+          "name": "液體流動",
+          "count": 1
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 1
+        },
+        {
+          "name": "扁平圖形",
+          "count": 1
+        },
+        {
+          "name": "3D 文字",
+          "count": 1
+        },
+        {
+          "name": "粒子流",
+          "count": 1
+        },
+        {
+          "name": "光效",
+          "count": 1
+        },
+        {
+          "name": "品牌 logo 動畫",
+          "count": 1
+        },
+        {
+          "name": "生長動畫",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "particles_fx",
+      "name": "粒子 / 特效",
+      "nameEn": "Particles / FX",
+      "count": 0,
+      "subcategories": []
+    },
+    {
+      "key": "character_illustration",
+      "name": "角色 / 插畫動畫",
+      "nameEn": "Character / Illustration",
+      "count": 5,
+      "subcategories": [
+        {
+          "name": "角色動作",
+          "count": 5
+        },
+        {
+          "name": "插畫場景",
+          "count": 4
+        },
+        {
+          "name": "手繪風",
+          "count": 2
+        },
+        {
+          "name": "扁平圖形",
+          "count": 2
+        },
+        {
+          "name": "遮罩轉場",
+          "count": 1
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 1
+        },
+        {
+          "name": "3D 翻轉",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "intro_outro",
+      "name": "片頭 / 片尾",
+      "nameEn": "Intro / Outro",
+      "count": 13,
+      "subcategories": [
+        {
+          "name": "節目片頭",
+          "count": 13
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 7
+        },
+        {
+          "name": "鏡頭運動",
+          "count": 5
+        },
+        {
+          "name": "材質光影",
+          "count": 5
+        },
+        {
+          "name": "形狀變形",
+          "count": 4
+        },
+        {
+          "name": "角色動作",
+          "count": 2
+        },
+        {
+          "name": "手繪風",
+          "count": 2
+        },
+        {
+          "name": "插畫場景",
+          "count": 2
+        },
+        {
+          "name": "遮罩轉場",
+          "count": 1
+        },
+        {
+          "name": "大字排版",
+          "count": 1
+        },
+        {
+          "name": "故障風",
+          "count": 1
+        },
+        {
+          "name": "扁平圖形",
+          "count": 1
+        },
+        {
+          "name": "圖形聚合",
+          "count": 1
+        },
+        {
+          "name": "形變轉場",
+          "count": 1
+        },
+        {
+          "name": "混合媒材",
+          "count": 1
+        },
+        {
+          "name": "動態拼貼",
+          "count": 1
+        },
+        {
+          "name": "3D 翻轉",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "name": "其他",
+      "nameEn": "Other",
+      "count": 1,
+      "subcategories": [
+        {
+          "name": "角色動作",
+          "count": 1
+        },
+        {
+          "name": "插畫場景",
+          "count": 1
+        },
+        {
+          "name": "手繪風",
+          "count": 1
+        }
+      ]
+    }
+  ]
+}

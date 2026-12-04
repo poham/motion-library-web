@@ -1,0 +1,6 @@
+﻿請閱讀並完成 BRIEF.md 的任務：做一個清晰、好讀、像現有 Page 那樣的靜態網頁，承載 data/ 裡的 Motion 視覺庫資料（片庫 clips.json 與工具與新知 resources.json）。
+
+版面參考 page-ui-reference.txt。
+產出放在這個資料夾 F:\project\2026\motion-library-web 裡，入口檔名用 index.html。
+不要上傳 GitHub，不要下載影片，不要寫入任何金鑰。
+做完後用繁體中文回報：檔案清單、本機怎麼打開、資料有沒有對不上。

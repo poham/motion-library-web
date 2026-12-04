@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Motion Graphic 視覺庫</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand" id="brand-home" role="button" tabindex="0" aria-label="回到片庫首頁">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-name">Motion Graphic 視覺庫</span>
+      </div>
+      <nav class="main-nav" aria-label="主要區塊切換">
+        <button type="button" class="nav-tab is-active" data-view="clips" id="nav-clips">
+          <span>片庫</span>
+          <span class="nav-count" id="nav-clips-count">—</span>
+        </button>
+        <button type="button" class="nav-tab" data-view="resources" id="nav-resources">
+          <span>工具與新知</span>
+          <span class="nav-count" id="nav-resources-count">—</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content" id="app-root">
+    <!-- 載入中狀態 -->
+    <div class="state-box" id="loading-state">
+      <div class="spinner" aria-hidden="true"></div>
+      <p>正在讀取視覺庫資料…</p>
+    </div>
+
+    <!-- 錯誤 / 本機 file:// 提示狀態 -->
+    <section class="state-box state-error" id="error-state" hidden>
+      <h2>無法直接讀取 data/ 資料檔</h2>
+      <p id="error-message">瀏覽器安全性限制禁止透過 <code>file://</code> 直接讀取本機 JSON 檔案。</p>
+      <div class="error-options">
+        <div class="error-card">
+          <h3>方式一：立即在本機開啟（不用開終端機）</h3>
+          <p>點下方按鈕並選取這個網站旁邊的 <code>data</code> 資料夾，即可直接瀏覽全部內容：</p>
+          <label class="btn btn-primary file-picker-btn">
+            選取 data 資料夾讀取
+            <input type="file" id="fallback-folder-input" webkitdirectory directory multiple hidden>
+          </label>
+        </div>
+        <div class="error-card">
+          <h3>方式二：用本機簡易伺服器開啟（推薦）</h3>
+          <p>在網站資料夾打開終端機，執行以下任一指令後再用瀏覽器開啟網址：</p>
+          <pre class="code-snippet">npx serve .</pre>
+          <p class="muted-small">或使用 VS Code 的 Live Server 外掛開啟 <code>index.html</code>；上傳到 GitHub Pages 後會直接正常載入。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 片庫列表視圖 -->
+    <div id="view-clips" hidden>
+      <section class="page-hero">
+        <h1>Motion Graphic 視覺庫</h1>
+        <p class="page-summary" id="clips-summary">
+          每天自動收集並分析的 motion graphic 作品庫。依最新分析日期排序，點「查看完整分析」看細節與製作做法，或直接複製 AI 影片 prompt。
+        </p>
+      </section>
+
+      <section class="card filter-panel" aria-label="片庫篩選與搜尋">
+        <div class="filter-block">
+          <div class="filter-label">分類</div>
+          <div class="segmented" id="clip-categories" role="tablist" aria-label="作品分類"></div>
+        </div>
+        <div class="filter-row">
+          <div class="search-field">
+            <label for="clip-search" class="sr-only">搜尋片庫</label>
+            <input
+              type="search"
+              id="clip-search"
+              class="text-input"
+              placeholder="搜尋標題、風格、子分類、作者或關鍵字…"
+              autocomplete="off"
+            >
+          </div>
+          <div class="filter-meta">
+            <span id="clip-result-count" class="result-count"></span>
+            <button type="button" class="btn btn-ghost btn-sm" id="clip-clear-filter" hidden>清除篩選</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 片庫卡片列表 -->
+      <section class="clip-list" id="clip-list" aria-live="polite"></section>
+
+      <!-- 空結果 -->
+      <div class="state-box" id="clip-empty" hidden>
+        <p>找不到符合條件的作品，試試切換分類或清除關鍵字。</p>
+        <button type="button" class="btn btn-secondary" id="clip-empty-reset">重設篩選</button>
+      </div>
+
+      <!-- 組合成 Claude 指令（可收合） -->
+      <section class="card prompt-builder" id="prompt-builder">
+        <button
+          type="button"
+          class="collapsible-header"
+          id="builder-toggle"
+          aria-expanded="false"
+          aria-controls="builder-body"
+        >
+          <div class="collapsible-title-group">
+            <span class="chevron" aria-hidden="true">▸</span>
+            <h2>組合成 Claude 指令</h2>
+            <span class="pill pill-accent" id="builder-count-badge">已選 0 支</span>
+          </div>
+          <span class="collapsible-hint">展開產生可複製指令</span>
+        </button>
+
+        <div class="collapsible-body" id="builder-body" hidden>
+          <p class="builder-desc">
+            把上面想參考的片段打開「加入組合指令」，填好你的作品目標與輸出工具，就能一鍵複製整段指令交給 Claude。
+          </p>
+
+          <div class="selected-chips-wrap" id="selected-chips-wrap" hidden>
+            <div class="selected-chips-header">
+              <span class="filter-label">已選片段</span>
+              <button type="button" class="btn btn-ghost btn-sm" id="builder-clear-all">清空已選</button>
+            </div>
+            <div class="selected-chips" id="selected-chips"></div>
+          </div>
+
+          <div class="builder-form-grid">
+            <div class="form-group">
+              <label for="builder-goal" class="form-label">我要做的作品</label>
+              <input
+                type="text"
+                id="builder-goal"
+                class="text-input"
+                value="30 秒產品介紹影片，16:9，科技感"
+              >
+            </div>
+            <div class="form-group">
+              <label for="builder-target" class="form-label">輸出目標</label>
+              <select id="builder-target" class="select-input">
+                <option value="ae">After Effects 做法與腳本規格</option>
+                <option value="three">Three.js / WebGL 互動網頁動畫</option>
+                <option value="ai">AI 影片生成 Prompt（Kling / Runway / Seedance）</option>
+                <option value="hybrid">完整分鏡與跨工具製作規格</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="builder-output-area"></div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 片庫完整分析視圖 -->
+    <article id="view-detail" hidden></article>
+
+    <!-- 工具與新知視圖 -->
+    <div id="view-resources" hidden>
+      <section class="page-hero">
+        <h1>Motion 工具與新知</h1>
+        <p class="page-summary" id="resources-summary">
+          整理自 X 與網路的動態設計工具、腳本、插件、教學流程與產業發布，依加入日期由新到舊排列。
+        </p>
+      </section>
+
+      <section class="card filter-panel" aria-label="工具與新知篩選與搜尋">
+        <div class="filter-block">
+          <div class="filter-label">類型</div>
+          <div class="segmented" id="res-types" role="tablist" aria-label="資源類型"></div>
+        </div>
+        <div class="filter-row">
+          <div class="search-field">
+            <label for="res-search" class="sr-only">搜尋工具與新知</label>
+            <input
+              type="search"
+              id="res-search"
+              class="text-input"
+              placeholder="搜尋標題、摘要、軟體（如 AE / Rive / Blender）、價格或作者…"
+              autocomplete="off"
+            >
+          </div>
+          <div class="filter-meta">
+            <span id="res-result-count" class="result-count"></span>
+            <button type="button" class="btn btn-ghost btn-sm" id="res-clear-filter" hidden>清除篩選</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="resource-list" id="resource-list" aria-live="polite"></section>
+
+      <div class="state-box" id="res-empty" hidden>
+        <p>找不到符合條件的工具或新知，試試切換類型或清除關鍵字。</p>
+        <button type="button" class="btn btn-secondary" id="res-empty-reset">重設篩選</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- 已選組合指令快捷浮動條 -->
+  <div class="floating-bar" id="floating-builder-bar" hidden>
+    <span id="floating-bar-text">已選 1 支片段</span>
+    <button type="button" class="btn btn-primary btn-sm" id="floating-bar-jump">前往組合指令</button>
+  </div>
+
+  <!-- 複製成功提示 -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Motion Graphic 視覺庫 · 靜態資料瀏覽頁</span>
+      <span id="footer-stats"></span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,2147 @@
+[
+  {
+    "id": "x-2128166824932229432",
+    "type": "新聞/發布",
+    "title": "Spotify Wrapped 2026 動畫用 Rive 製作",
+    "summary": "Rive 官方轉引 Spotify 今年 Wrapped 宣傳影片並標註「Made with Rive」，代表大品牌的互動／宣傳動態已用 Rive 做，可當 Rive 能力的參考案例。",
+    "details": [],
+    "software": [
+      "Rive"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "不明",
+    "caveats": [
+      "貼文只有一句 Made with Rive，沒說哪些部分用 Rive 做"
+    ],
+    "postUrl": "https://x.com/rive_app/status/2128166824932229432",
+    "author": "@rive_app",
+    "credit": [],
+    "links": [
+      "https://x.com/Spotify/status/2128134223907446861"
+    ],
+    "likes": 2455,
+    "bookmarks": 558,
+    "image": "res-x-2128166824932229432.jpg",
+    "added": "2026-12-03",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2127467433858617355",
+    "type": "工具/腳本",
+    "title": "RGB MoCap：免費本機 AI 動態捕捉，一般影片轉 3D 角色動畫",
+    "summary": "toyxyz3 做的 RGB MoCap 在自己電腦上跑，把普通影片轉成 3D 角色動畫，只要 6–8 GB VRAM；Stefan 拿它和 QuickMagic、MetaHuman Animator 比了六種動作，腳步鎖定和貼地表現不錯。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Unreal"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "只測了六種動作，回覆提醒遮擋與快速旋轉是 mocap 常見弱點，demo 不一定涵蓋",
+      "貼文沒附下載連結，要從 YouTube 影片或 @toyxyz3 找"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2127467433858617355",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [
+      "https://youtu.be/XF-ouvnWlx8"
+    ],
+    "likes": 462,
+    "bookmarks": 489,
+    "image": "res-x-2127467433858617355.jpg",
+    "added": "2026-12-03",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2127779211922301056",
+    "type": "插件",
+    "title": "Ethera VDB：免費 AE 插件，直接讀 OpenVDB 體積檔",
+    "summary": "Wild Construct 推出的免費 After Effects 插件，可把 OpenVDB（煙、雲、火等體積資料）直接帶進 AE 算圖，內建不少方便的操作選項，Oddernod 實測速度很快。",
+    "details": [],
+    "software": [
+      "AE"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "貼文與回覆沒寫支援的 AE 版本與下載頁，需從 YouTube 影片說明找連結",
+      "回覆只有稱讚，尚無實測問題回報"
+    ],
+    "postUrl": "https://x.com/Oddernod/status/2127779211922301056",
+    "author": "@Oddernod",
+    "credit": [],
+    "links": [
+      "https://www.youtube.com/watch?v=dYr5T-Jrjr0"
+    ],
+    "likes": 378,
+    "bookmarks": 473,
+    "image": "res-x-2127779211922301056.jpg",
+    "added": "2026-12-03",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2127800427219718508",
+    "type": "工具/腳本",
+    "title": "Focus!：免費 AE 腳本，攝影機自動對焦與焦距轉移",
+    "summary": "avaris 發布的免費 After Effects 單檔可停靠面板腳本，一鍵設定攝影機景深：AF 模式讓焦點自動跟隨指定點或 3D 圖層、切換目標時平滑轉焦；RF 模式可用滑桿控制焦距範圍，不用再手動對焦距打關鍵影格。",
+    "details": [],
+    "software": [
+      "AE"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "在 BOOTH 免費（0 日圓）下載，通常需要 pixiv 帳號登入",
+      "貼文與頁面沒寫支援的 AE 版本",
+      "回覆多為稱讚，尚無實測回報"
+    ],
+    "postUrl": "https://x.com/avar1s_/status/2127800427219718508",
+    "author": "@avar1s_",
+    "credit": [],
+    "links": [
+      "https://avaris.booth.pm/items/9243053"
+    ],
+    "likes": 1352,
+    "bookmarks": 1358,
+    "image": "res-x-2127800427219718508.jpg",
+    "added": "2026-12-02",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2127454082696991104",
+    "type": "教學/技巧",
+    "title": "Three.js 八面體 impostor 進化版：加深度視差，GTA 6 式樹木替身",
+    "summary": "vladkrutenyuk 用 three.js WebGPU（TSL）做的 octahedral impostor：64 視角圖集混 3 張，新版每個片段沿相機光線讀烘焙深度，消掉視角間的鬼影，附線上 demo、可在瀏覽器裡開的原始碼和逐步教學文章。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "作者自己說技術本身不新（類似 Unreal impostor baker），差別是跑在網頁、附教學",
+      "近距離時中模＋頂點色可能更省，作者沒做 benchmark；還沒和 instancing 結合"
+    ],
+    "postUrl": "https://x.com/vladkrutenyuk/status/2127454082696991104",
+    "author": "@vladkrutenyuk",
+    "credit": [],
+    "links": [
+      "https://kvyverse.com/octahedral-tree-impostors",
+      "https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722"
+    ],
+    "likes": 1130,
+    "bookmarks": 1105,
+    "image": "res-x-2127454082696991104.jpg",
+    "added": "2026-12-01",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126715239609889255",
+    "type": "工具/腳本",
+    "title": "See-through：一張動漫插圖拆成最多 23 層可動 PSD",
+    "summary": "SIGGRAPH 2026 開源研究專案，把單張動漫角色圖拆成頭髮、臉、眼睛、衣服、配件等最多 23 層，自動補畫被遮住的部分並推估圖層順序，輸出分層 PSD、深度圖和遮罩，適合拿來做 2.5D／Live2D 式動態的前置素材。",
+    "details": [],
+    "software": [
+      "Python",
+      "Photoshop"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "只做拆層，不含綁骨、變形網格、物理或動態曲線",
+      "官方說沒有任何付費服務，看到收費網站不是他們的",
+      "要自己架 conda 環境跑 SDXL 系模型，需要 GPU"
+    ],
+    "postUrl": "https://x.com/dextune/status/2126715239609889255",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/shitagaki-lab/see-through",
+      "https://arxiv.org/abs/2602.03749"
+    ],
+    "likes": 189,
+    "bookmarks": 243,
+    "image": "res-x-2126715239609889255.jpg",
+    "added": "2026-12-01",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126707694241517595",
+    "type": "工具/腳本",
+    "title": "diorama：一句話生成會動的等角視角網頁插畫（agent skills）",
+    "summary": "一組給 AI agent 用的 skills，描述一個地點就產出單一離線 HTML 的動態等角場景，有 SVG、Three.js 微縮世界、像素風、抖色四種版本，物件各自有節奏、會回應滑鼠與點擊，背景分頁時自動暫停。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "SVG",
+      "AI agent"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "要搭配支援 skills 的 coding agent（npx skills add educlopez/diorama）",
+      "輸出是網頁動畫，不是 AE／影片檔"
+    ],
+    "postUrl": "https://x.com/dextune/status/2126707694241517595",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/educlopez/diorama",
+      "https://dioramas.dev/docs/worlds"
+    ],
+    "likes": 186,
+    "bookmarks": 212,
+    "image": "res-x-2126707694241517595.jpg",
+    "added": "2026-12-01",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126679302611837191",
+    "type": "新聞/發布",
+    "title": "Tripo H3.5：最多 500 萬面的 AI 3D 生成，作者拿來做可綁骨的模組化騎士",
+    "summary": "Stefan_3D_AI 實測 Tripo H3.5（最高 500 萬面），和 Tripo 3.1、Hi3D v3、Rodin 比細節，再在 Blender 裡分件生成盔甲、烘焙細節到輕量網格並綁骨，示範 AI 3D 進動畫流程的做法。",
+    "details": [],
+    "software": [
+      "Tripo",
+      "Blender"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "付費",
+    "caveats": [
+      "Tripo 是付費／點數制服務，貼文沒寫價格",
+      "Blender 檔和比較報告放在作者 Patreon（文中說免費）",
+      "回覆多為讚嘆，沒有獨立評測"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2126679302611837191",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [
+      "https://www.patreon.com/Stefan3DAI/posts/i-made-epic-with-176513744"
+    ],
+    "likes": 118,
+    "bookmarks": 58,
+    "image": "res-x-2126679302611837191.jpg",
+    "added": "2026-12-01",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126390605810933796",
+    "type": "插件",
+    "title": "MPFB2：Blender 免費開源人體角色產生器",
+    "summary": "MakeHuman 團隊的 Blender 外掛，用滑桿調整體型、臉部、膚色與服裝，快速產生可綁骨的人體模型，適合做 3D 動態裡的人物角色或群眾素材。",
+    "details": [],
+    "software": [
+      "Blender"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "需要 Blender 4.2 以上",
+      "回覆有人說預設模型質感跟宣傳圖有落差，也有人說看起來很久沒更新（另有人指出官方 changelog 仍有更新）",
+      "貼文是轉介，開發者是 MakeHuman 社群"
+    ],
+    "postUrl": "https://x.com/dextune/status/2126390605810933796",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/makehumancommunity/mpfb2"
+    ],
+    "likes": 575,
+    "bookmarks": 841,
+    "image": "res-x-2126390605810933796.jpg",
+    "added": "2026-11-30",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2127076906780532782",
+    "type": "教學/技巧",
+    "title": "手機影片 → Gaussian splat → AI agent 自動建出整間房間的 3D 模型",
+    "summary": "作者用手機拍一段影片做成 Gaussian splat 當參考，再讓 AI agent 在 Blender 裡照著建出可用於模擬的乾淨 3D 模型（real2sim），並把整套流程、agent 設定和工具寫成 GitHub repo。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Gaussian Splatting",
+      "AI agent"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "repo 連結在貼文裡沒有展開出來，要從貼文頁點進去",
+      "splat 只當參考，模型由 agent 建，比例與細縫處理回覆裡有人質疑",
+      "偏實驗室／模擬用途，做 motion 素材要自己調"
+    ],
+    "postUrl": "https://x.com/lhinderling/status/2127076906780532782",
+    "author": "@lhinderling",
+    "credit": [],
+    "links": [],
+    "likes": 424,
+    "bookmarks": 466,
+    "image": "res-x-2127076906780532782.jpg",
+    "added": "2026-11-30",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126273322778493068",
+    "type": "新聞/發布",
+    "title": "Hunyuan 3D 3.6：一張圖產生 200 萬面網格＋8K PBR 貼圖",
+    "summary": "騰訊 Hy3D 3.6 更新，從參考圖生成角色、生物與道具，預設面數從 50 萬拉到 200 萬，貼圖最高 8K PBR，可去掉參考圖陰影方便自己打光，硬表面和重疊處更乾淨。",
+    "details": [],
+    "software": [
+      "Hunyuan 3D"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "不明",
+    "caveats": [
+      "200 萬面＋8K 的輸出太大，回覆提到超過 smart retopo 的 150MB 上限",
+      "拓樸未必能直接拿去動畫，要自己檢查或重拓樸",
+      "有人問是否為業配，貼文沒說明",
+      "中國官網每天 5 次免費生成，其餘方案不明"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2126273322778493068",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [],
+    "likes": 368,
+    "bookmarks": 255,
+    "image": "res-x-2126273322778493068.jpg",
+    "added": "2026-11-30",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126441710268084325",
+    "type": "教學/技巧",
+    "title": "akella Codevember 21：WebGPU 即時光線步進真實 VDB 雲＋閃電",
+    "summary": "Shader 名人 akella 的 Codevember 作品，用 Three.js／WebGPU 對真實 VDB 雲體做 raymarching，雲裡有閃電由內照亮，線上 demo 可直接開來看。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "作者說 VDB 先烘成半尺寸 3D 貼圖、9 朵雲壓到約 10MB，FPS 仍是挑戰",
+      "標題寫 vibe-coded，是 demo 不是現成工具"
+    ],
+    "postUrl": "https://x.com/akella/status/2126441710268084325",
+    "author": "@akella",
+    "credit": [],
+    "links": [
+      "https://akella.github.io/codevember-2026/21/"
+    ],
+    "likes": 228,
+    "bookmarks": 100,
+    "image": "res-x-2126441710268084325.jpg",
+    "added": "2026-11-30",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2125986689978122728",
+    "type": "插件",
+    "title": "HairMesh：Blender 畫曲線就生成動漫風髮束 quad mesh",
+    "summary": "Blender 外掛，在頭上畫曲線，相鄰曲線之間自動長成髮束，再轉成迴圈均勻的 quad mesh；轉換後還能改原曲線、只重建有改的部分。移植自 catarackta 的 Stylized HairMesh Creator（已獲作者授權）。",
+    "details": [],
+    "software": [
+      "Blender"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "需要 Blender 5.1 以上",
+      "GPL-3.0 授權",
+      "貼文是轉介，作者是 riel-gab"
+    ],
+    "postUrl": "https://x.com/dextune/status/2125986689978122728",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/riel-gab/hairmesh",
+      "https://github.com/riel-gab/hairmesh/releases"
+    ],
+    "likes": 389,
+    "bookmarks": 351,
+    "image": "res-x-2125986689978122728.jpg",
+    "added": "2026-11-29",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2125970017896501568",
+    "type": "工具/腳本",
+    "title": "sprite-gen v4.4.0：一張角色圖生成整套 sprite sheet 和透明動畫循環",
+    "summary": "Codex／Claude skill 加 Python CLI，給一張角色圖就產出遊戲可用的 sprite atlas，動畫循環走 Grok Imagine 影片，會自動去背、抽格、組圖集、挑循環段。v4.4.0 加入角色朝向檢查和 prompt 完整性檢查。",
+    "details": [],
+    "software": [
+      "Codex",
+      "Claude",
+      "Grok Imagine",
+      "Python"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "免費",
+    "caveats": [
+      "要接 Codex／Grok Imagine 等付費模型，工具本身免費但生成會花額度",
+      "回覆有人問走路循環的角色輪廓能否穩定，貼文沒正面回答"
+    ],
+    "postUrl": "https://x.com/dextune/status/2125970017896501568",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/aldegad/sprite-gen"
+    ],
+    "likes": 279,
+    "bookmarks": 327,
+    "image": "res-x-2125970017896501568.jpg",
+    "added": "2026-11-29",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126050862237638725",
+    "type": "工具/腳本",
+    "title": "forge3d：用 Python 把真實地形資料渲染成路徑追蹤地圖",
+    "summary": "Rust 寫的 wgpu／WebGPU 渲染器包成 Python 套件，可把高程資料或點陣檔做成有全域光、地形陰影的立體地圖，能開可旋轉的預覽視窗並輸出高解析截圖，適合做資料視覺化或地圖動態的素材。",
+    "details": [],
+    "software": [
+      "Python",
+      "Rust",
+      "WebGPU"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "偏靜態地圖渲染，動態要自己在別的軟體做",
+      "貼文是轉介，作者是 milos-agathon"
+    ],
+    "postUrl": "https://x.com/dextune/status/2126050862237638725",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/milos-agathon/forge3d",
+      "https://milos-agathon.github.io/forge3d/start/quickstart.html"
+    ],
+    "likes": 159,
+    "bookmarks": 198,
+    "image": "res-x-2126050862237638725.jpg",
+    "added": "2026-11-29",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126028221850542511",
+    "type": "新聞/發布",
+    "title": "Meshy 7.5：AI 生成 3D 一次產出高模＋低模，面數少約 50 倍",
+    "summary": "Meshy 7.5 新增 Add Low-Poly：同一次生成給一個高細節模型和一個遊戲用低模，附乾淨 UV 和從高模烘的法線貼圖；官方說面數約少 50 倍、外觀幾乎一樣。另改善 UV 變形和模型上的文字可讀性。",
+    "details": [],
+    "software": [
+      "Meshy"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "付費",
+    "caveats": [
+      "低模選項每次生成多扣 10 credits",
+      "Fewer Faces 檔位形狀可能偏差約 10%",
+      "回覆有人問 API 是否支援，官方沒回"
+    ],
+    "postUrl": "https://x.com/MeshyAI/status/2126028221850542511",
+    "author": "@MeshyAI",
+    "credit": [],
+    "links": [
+      "https://www.meshy.ai/blog/meshy-7-5-launch",
+      "https://where-the-cats-went.meshy.ai/"
+    ],
+    "likes": 150,
+    "bookmarks": 78,
+    "image": "res-x-2126028221850542511.jpg",
+    "added": "2026-11-29",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2125567678152872165",
+    "type": "工具/腳本",
+    "title": "Spine Animation AI：用 Claude 把角色素材自動綁成 Spine 骨架動畫",
+    "summary": "開源的 Claude agent skill：從參考圖自動擺放分件、建骨架與繪製順序，產生 idle／walk／run／attack／wave／jump 動作，輸出 Spine 4.2 骨架 JSON 與可直接開的瀏覽器預覽。",
+    "details": [],
+    "software": [
+      "Spine",
+      "Claude"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "偏向人形角色，風格化或遮擋多的素材可能要手動修偏移",
+      "要在 Spine 編輯器裡再修或用 Spine runtime 上線，仍需 Spine 授權"
+    ],
+    "postUrl": "https://x.com/dextune/status/2125567678152872165",
+    "author": "@dextune",
+    "credit": [
+      "專案 GenielabsOpenSource"
+    ],
+    "links": [
+      "https://github.com/GenielabsOpenSource/spine-animation-ai"
+    ],
+    "likes": 744,
+    "bookmarks": 1078,
+    "image": "res-x-2125567678152872165.jpg",
+    "added": "2026-11-28",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126133911755628838",
+    "type": "教學/技巧",
+    "title": "akella《Cocoon》技術拆解：WebGPU＋72 KB 神經網路做出電影級蠶絲光影",
+    "summary": "拆解 akella 的 Codevember 作品 Cocoon：每顆繭 8.7 萬根真實 3D 曲線，先用 Blender Cycles 算 1,400 張路徑追蹤圖，訓練 72 KB 小網路學光影，權重直接寫進 WGSL shader，瀏覽器即時跑（M1 Max 約 12 ms／格）。",
+    "details": [],
+    "software": [
+      "WebGPU",
+      "Three.js",
+      "Blender"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "拆解內容是轉述者整理，細節以原作者 akella 的說明為準",
+      "幾何量很大，原作者自己也提醒很吃 GPU"
+    ],
+    "postUrl": "https://x.com/sundyme/status/2126133911755628838",
+    "author": "@sundyme",
+    "credit": [
+      "原作 @akella"
+    ],
+    "links": [
+      "https://akella.github.io/codevember-2026/20/",
+      "https://x.com/akella/status/2125917117526540700"
+    ],
+    "likes": 906,
+    "bookmarks": 972,
+    "image": "res-x-2126133911755628838.jpg",
+    "added": "2026-11-28",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2125913091439497243",
+    "type": "工具/腳本",
+    "title": "AnyVFX：讓 AI agent 把 VFX GIF 重建成單一 GLSL shader",
+    "summary": "給它一段 12 格的特效 GIF（光束、衝擊環、水花等），agent 依 SKILL.md 量測畫面、畫出場景，再寫成一支無貼圖、無 buffer 的 Shadertoy／WebGL2 fragment shader，格與格之間的動態由 shader 算出。",
+    "details": [],
+    "software": [
+      "GLSL",
+      "Shadertoy",
+      "Claude"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "作者的流程串了多個付費 AI 模型（作者回覆列出圖像、影片與多個 agent 模型），自己重現要有對應的模型額度",
+      "每一輪需要人看過再修，不是一鍵全自動"
+    ],
+    "postUrl": "https://x.com/gokayfem/status/2125913091439497243",
+    "author": "@gokayfem",
+    "credit": [],
+    "links": [
+      "https://github.com/gokayfem/anyvfx"
+    ],
+    "likes": 325,
+    "bookmarks": 377,
+    "image": "res-x-2125913091439497243.jpg",
+    "added": "2026-11-28",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2126020766198104252",
+    "type": "插件",
+    "title": "HézFX：仿 Ziva VFX 的物理肌肉模擬工具（3ds Max／Maya／Blender／Houdini）",
+    "summary": "Shirzad Bahrami 推出的物理肌肉模擬工具，把肌肉、筋膜、脂肪、皮膚放在同一個模擬裡解，給角色動畫做真實的肌肉晃動與皮膚滑動；Unity 停掉 Ziva VFX 後少見的替代品。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Houdini",
+      "Maya",
+      "3ds Max"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "付費",
+    "caveats": [
+      "官網標價 27 英鎊起",
+      "付費工具，分 Academy／Individual／Studio 授權",
+      "新工具，實際穩定度與各軟體支援程度未經社群驗證"
+    ],
+    "postUrl": "https://x.com/80Level/status/2126020766198104252",
+    "author": "@80Level",
+    "credit": [
+      "作者 Shirzad Bahrami"
+    ],
+    "links": [
+      "https://hezfx.shirzadbahrami.com/product/hezfx",
+      "https://80.lv/articles/ziva-vfx-inspired-physics-based-muscle-simulation-tool-for-3ds-max-maya-blender-houdini"
+    ],
+    "likes": 358,
+    "bookmarks": 222,
+    "image": "res-x-2126020766198104252.jpg",
+    "added": "2026-11-28",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2125582778796490880",
+    "type": "工具/腳本",
+    "title": "line-art-animation：會走路、會互動的 SVG 線稿動畫（Claude skill＋TS 函式庫）",
+    "summary": "Claude skill 加 4 個無相依的 TypeScript 模組，做墨線風的互動角色與場景：人物走路／騎車、村莊日夜循環，拖太陽月亮改時間、移游標起風；skill 會先給一個角色確認，再逐格檢查動作才交付。",
+    "details": [],
+    "software": [
+      "SVG",
+      "TypeScript",
+      "Claude"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "網頁即時 SVG，要輸出成影片需自己錄屏或另外轉檔"
+    ],
+    "postUrl": "https://x.com/dextune/status/2125582778796490880",
+    "author": "@dextune",
+    "credit": [
+      "專案作者 JDhruv14"
+    ],
+    "links": [
+      "https://github.com/JDhruv14/line-art-animation"
+    ],
+    "likes": 52,
+    "bookmarks": 54,
+    "image": "res-x-2125582778796490880.jpg",
+    "added": "2026-11-28",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2125205294137667610",
+    "type": "插件",
+    "title": "MMD Tools Append：Blender 剛體物理一鍵轉布料",
+    "summary": "MMD Tools 的延伸 Blender 外掛，可把 MMD 模型的剛體物理轉成布料模擬，還有人形骨架生成／改名、材質與場景調整工具；做角色衣物、頭髮擺動很省事。",
+    "details": [],
+    "software": [
+      "Blender",
+      "MMD Tools"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "需 Blender 4.2 LTS 以上＋mmd_tools v4.2.1 以上",
+      "每個剛體都要綁骨頭，否則轉換會失敗",
+      "連結為搜尋 GitHub 取得，貼文本身與回覆沒附連結"
+    ],
+    "postUrl": "https://x.com/dextune/status/2125205294137667610",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/MMD-Blender/blender_mmd_tools_append"
+    ],
+    "likes": 1286,
+    "bookmarks": 1356,
+    "image": "res-x-2125205294137667610.jpg",
+    "added": "2026-11-27",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2125683741590999321",
+    "type": "作品分享",
+    "title": "Cinema 4D 參數化輪框產生器（作者自製，用 Claude 寫程式）",
+    "summary": "設計師自己做的 C4D 參數化外掛，各種輪框造型能互相變形、直接打關鍵影格渲染，並用它做了一系列產品動態；示範 AI 協助寫 C4D 外掛的做法。",
+    "details": [],
+    "software": [
+      "C4D",
+      "Claude"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "不明",
+    "caveats": [
+      "尚未公開釋出，作者回覆說要先修網格問題，有興趣的人多才會放"
+    ],
+    "postUrl": "https://x.com/catelloo_/status/2125683741590999321",
+    "author": "@catelloo_",
+    "credit": [],
+    "links": [],
+    "likes": 377,
+    "bookmarks": 153,
+    "image": "res-x-2125683741590999321.jpg",
+    "added": "2026-11-27",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2125242787478257794",
+    "type": "工具/腳本",
+    "title": "67.js（已改名 Crucible）：讓 AI agent 透過 MCP 搭 3D 場景並輸出影片",
+    "summary": "開源網頁 3D 引擎附 MCP 伺服器，AI agent 用 JSON 寫場景配方、打光、加霧、匯入 GLB 和動態，邊看 PNG 預覽邊改，最後輸出影片；適合拿來試 AI 自動做 3D 動態草稿。",
+    "details": [],
+    "software": [
+      "MCP",
+      "Three.js / WebGL"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "已改名 Crucible，舊套件 @codepawlhq/67js 已棄用，改裝 @codepawlhq/crucible",
+      "需要本機 Chrome，回覆指出不好放在伺服器跑",
+      "回覆有人批評品質，屬新專案，尚無實測"
+    ],
+    "postUrl": "https://x.com/dextune/status/2125242787478257794",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/codepawl/crucible",
+      "https://github.com/codepawl/67.js"
+    ],
+    "likes": 131,
+    "bookmarks": 144,
+    "image": "res-x-2125242787478257794.jpg",
+    "added": "2026-11-27",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2125175096323260773",
+    "type": "工具/腳本",
+    "title": "Modly：在自己的 GPU 上把圖片或文字轉成 3D 模型",
+    "summary": "開源桌面 App，圖片或提示詞直接在本機 GPU 生成 3D 網格，不上雲；支援 Windows、Linux、Apple Silicon，AMD 也能透過 ROCm 跑。4090 很適合試。",
+    "details": [],
+    "software": [
+      "本機 AI",
+      "3D 生成"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "回覆在問 VRAM 峰值與貼圖品質，作者未回答",
+      "授權標示為 Other，商用前先看 LICENSE"
+    ],
+    "postUrl": "https://x.com/dextune/status/2125175096323260773",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/lightningpixel/modly",
+      "https://modly3d.app"
+    ],
+    "likes": 99,
+    "bookmarks": 134,
+    "image": "res-x-2125175096323260773.jpg",
+    "added": "2026-11-27",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2125197749364600927",
+    "type": "工具/腳本",
+    "title": "AssetFurnace：一張圖變成已綁骨、會動的 3D 遊戲角色",
+    "summary": "開源瀏覽器工作室，圖片或文字生成貼好材質的 3D 角色，自動綁骨並附 21 組動作，輸出 GLB 給 Blender、Unity、Unreal、three.js；也能拆成 9 個道具。",
+    "details": [],
+    "software": [
+      "3D 生成",
+      "Blender",
+      "GLB"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "本機跑需 Apple Silicon 或 NVIDIA GPU",
+      "回覆問與 Tripo／Meshy 比較，尚無答案"
+    ],
+    "postUrl": "https://x.com/dextune/status/2125197749364600927",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/Bingeljell/image-to-3dlab",
+      "https://assetfurnace.com"
+    ],
+    "likes": 74,
+    "bookmarks": 93,
+    "image": "res-x-2125197749364600927.jpg",
+    "added": "2026-11-27",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124858003341894039",
+    "type": "工具/腳本",
+    "title": "Meshy N1：直接在 3D 表面上生成貼圖，減少 AI 貼圖接縫",
+    "summary": "Meshy 新的 AI 貼圖模型 N1，不是把平面圖投影再拼接，而是直接在模型表面生成材質，官方稱邊緣與背面更乾淨、每個模型約 20 秒。",
+    "details": [],
+    "software": [
+      "Meshy"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "不明",
+    "caveats": [
+      "官方宣傳影片，回覆多為洗版留言、沒有實測；有人問是否仍需先拆 UV，官方未回答"
+    ],
+    "postUrl": "https://x.com/MeshyAI/status/2124858003341894039",
+    "author": "@MeshyAI",
+    "credit": [],
+    "links": [
+      "https://www.meshy.ai"
+    ],
+    "likes": 1020,
+    "bookmarks": 208,
+    "image": "res-x-2124858003341894039.jpg",
+    "added": "2026-11-26",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2125628582277840951",
+    "type": "新聞/發布",
+    "title": "Rigma：以 Spine2D 為基礎的 After Effects 骨架動畫插件（即將推出）",
+    "summary": "巴西動畫師 @loombone 展示用新插件 Rigma 在 AE 內完成整段 2D 骨架角色動畫，號稱不需要外部軟體；類 Spine2D 的綁骨流程直接搬進 AE。",
+    "details": [],
+    "software": [
+      "AE"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "不明",
+    "caveats": [
+      "目前只有「Coming Soon」，沒有下載或購買連結，也沒公布上市日期（回覆有人問發售日未獲回答）"
+    ],
+    "postUrl": "https://x.com/loombone/status/2125628582277840951",
+    "author": "@loombone",
+    "credit": [],
+    "links": [],
+    "likes": 348,
+    "bookmarks": 198,
+    "image": "res-x-2125628582277840951.jpg",
+    "added": "2026-11-26",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124865552090845666",
+    "type": "工具/腳本",
+    "title": "openreality：手機影片轉成可讓 AI 查詢的 3D 場景（MCP）",
+    "summary": "開源專案，用手機掃房間或上傳影片就能重建 3D 場景，並透過 MCP 接到 Claude、Codex、Cursor，讓 AI 查詢場景裡的物件、規劃路線，也能匯出；可拿來做背景鏡頭的 3D 參考。",
+    "details": [],
+    "software": [
+      "MCP",
+      "Gaussian splat / 3D 重建"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "新專案、回覆很少尚無實測；GitHub 連結取自另一則介紹貼文（@dogahack），非作者本人回覆"
+    ],
+    "postUrl": "https://x.com/dextune/status/2124865552090845666",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/reality-opened/openreality"
+    ],
+    "likes": 50,
+    "bookmarks": 64,
+    "image": "res-x-2124865552090845666.jpg",
+    "added": "2026-11-26",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2125652982947586079",
+    "type": "新聞/發布",
+    "title": "Rive Realm：Rive 作品的遊戲／互動故事平台，創作者依遊玩時間分潤",
+    "summary": "Rive 官方宣布 Rive Realm，集中展示用 Rive 做的小遊戲、互動故事和音樂工具，創作者依玩家遊玩時間拿版稅；目前開放電子報登記等上線。",
+    "details": [],
+    "software": [
+      "Rive"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "不明",
+    "caveats": [
+      "尚未上線，只能先訂電子報；分潤比例與規則未公布"
+    ],
+    "postUrl": "https://x.com/rive_app/status/2125652982947586079",
+    "author": "@rive_app",
+    "credit": [],
+    "links": [
+      "https://rive.app"
+    ],
+    "likes": 73,
+    "bookmarks": 13,
+    "image": "res-x-2125652982947586079.jpg",
+    "added": "2026-11-26",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124475383735279922",
+    "type": "工具/腳本",
+    "title": "LATO.2：一張圖生成低面數 3D 模型，可自訂頂點數",
+    "summary": "開源 image-to-mesh，先放頂點再連面，可指定 200–5,000 個頂點，產出像美術手作的低面數網格，約 8 GB VRAM，有 Hugging Face 免費試玩，MIT 授權。",
+    "details": [],
+    "software": [
+      "3D"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "目前只輸出三角面，還沒有貼圖",
+      "回覆有人質疑貼文作者並非遊戲業內，「可直接進遊戲」的說法需自己驗證"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2124475383735279922",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [
+      "https://github.com/LoHhhha/LATO.2"
+    ],
+    "likes": 972,
+    "bookmarks": 1260,
+    "image": "res-x-2124475383735279922.jpg",
+    "added": "2026-11-25",
+    "postedAt": "2026-11-22T12:09:36.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2125148577978822726",
+    "type": "插件",
+    "title": "RuRei Glass Shatter：免費 AE 玻璃碎裂特效插件",
+    "summary": "日本創作者 六楽（@COLA6_）在 Ko-fi 免費發布的 After Effects 玻璃碎裂插件，貼文 11/24 發出，已有 731 個讚、988 個收藏。貼文只附一張示意圖與先前的預告影片，實際效果與相容版本需下載後確認。",
+    "details": [],
+    "software": [
+      "AE"
+    ],
+    "category": "particles_fx",
+    "categoryName": "粒子 / 特效",
+    "price": "免費",
+    "caveats": [
+      "下載連結在 Ko-fi（也可由 Discord 領取），需確認自己的 AE 版本是否支援",
+      "貼文只有一張圖，沒有完整示範影片；回覆很少，尚無實測心得"
+    ],
+    "postUrl": "https://x.com/COLA6_/status/2125148577978822726",
+    "author": "@COLA6_",
+    "credit": [
+      "六楽 (RuRei)"
+    ],
+    "links": [
+      "https://ko-fi.com/s/5039152b53"
+    ],
+    "likes": 731,
+    "bookmarks": 988,
+    "image": "res-x-2125148577978822726.jpg",
+    "added": "2026-11-25",
+    "postedAt": "2026-11-24T08:44:38Z",
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124506939103256716",
+    "type": "工具/腳本",
+    "title": "UniRig：開源 AI 自動綁骨，連龍、鳥、魚都能綁",
+    "summary": "清華與 VAST 的開源模型，只給網格就能預測骨架和蒙皮權重，不限人形（尾巴、翅膀都行），支援 OBJ／FBX／GLB／VRM，本機 GPU 跑，MIT 授權。",
+    "details": [],
+    "software": [
+      "Blender",
+      "3D"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "骨頭由語言模型逐根生成，回覆有人提醒蒙皮錯誤可能看起來沒事、一動就壞，實際動畫前要檢查",
+      "需要本機 GPU 自己架設"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2124506939103256716",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [
+      "https://github.com/VAST-AI-Research/UniRig"
+    ],
+    "likes": 533,
+    "bookmarks": 680,
+    "image": "res-x-2124506939103256716.jpg",
+    "added": "2026-11-25",
+    "postedAt": "2026-11-22T14:15:00.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124981624450257227",
+    "type": "工具/腳本",
+    "title": "Brush：Rust＋WebGPU 的開源 Gaussian Splat 訓練工具",
+    "summary": "從一組照片或影片影格訓練出 Gaussian splat 3D 重建，Rust＋WebGPU 寫成，甚至可以在瀏覽器裡跑；貼文作者用路口影格做出整個路口的 splat。",
+    "details": [],
+    "software": [
+      "3D",
+      "WebGPU"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "貼文是第三方使用心得，不是工具作者發布；回覆沒有明顯負評"
+    ],
+    "postUrl": "https://x.com/calebfahlgren/status/2124981624450257227",
+    "author": "@calebfahlgren",
+    "credit": [],
+    "links": [
+      "https://github.com/ArthurBrussee/brush"
+    ],
+    "likes": 313,
+    "bookmarks": 394,
+    "image": "res-x-2124981624450257227.jpg",
+    "added": "2026-11-25",
+    "postedAt": "2026-11-23T21:41:14.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2125277643792842861",
+    "type": "新聞/發布",
+    "title": "NVIDIA Kimodo：Unreal Engine 5.9 Preview 內的 AI 角色動作生成",
+    "summary": "NVIDIA 遊戲開發官方 11/24 發布本月開發者更新：在 UE 5.9 Preview 中用 AI 生成角色動作（Kimodo），並更新 RTX Kit、In-Game Inferencing SDK 與 Nsight 工具。",
+    "details": [],
+    "software": [
+      "Unreal"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "不明",
+    "caveats": [
+      "目前是 UE 5.9 Preview 版，尚非正式版",
+      "官方貼文，回覆只有少數正面留言，沒有實測評價；是否收費需看官方部落格"
+    ],
+    "postUrl": "https://x.com/NVIDIAGameDev/status/2125277643792842861",
+    "author": "@NVIDIAGameDev",
+    "credit": [],
+    "links": [
+      "https://developer.nvidia.com/blog/whats-new-for-game-developers-ai-animation-and-rtx-tools/"
+    ],
+    "likes": 199,
+    "bookmarks": 124,
+    "image": "res-x-2125277643792842861.jpg",
+    "added": "2026-11-25",
+    "postedAt": "2026-11-24T17:17:30Z",
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124472978826244382",
+    "type": "工具/腳本",
+    "title": "Sprite Normals：把像素動畫轉成會吃光的法線貼圖",
+    "summary": "Sprite Fusion 的開源工具，從像素 sprite 的輪廓和手繪陰影推算凹凸，PNG sheet／GIF／APNG 動畫都能轉成法線貼圖圖集＋顏色圖集＋影格時間資料，保留原解析度和透明；有 CLI 和瀏覽器版，MIT。",
+    "details": [],
+    "software": [
+      "Rust",
+      "WebAssembly"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "回覆很少，尚無實測評價；適合 2D 像素風打光，不是 AE 外掛"
+    ],
+    "postUrl": "https://x.com/dextune/status/2124472978826244382",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/Hugo-Dz/spritefusion-sprite-normals"
+    ],
+    "likes": 90,
+    "bookmarks": 76,
+    "image": "res-x-2124472978826244382.jpg",
+    "added": "2026-11-25",
+    "postedAt": "2026-11-22T12:00:03.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124152437493969090",
+    "type": "教學/技巧",
+    "title": "Stefan_3D_AI：一張照片變 AAA 級 Unity 植物的 AI 工作流（含成本）",
+    "summary": "用 Fable 5.2（Hermes Agent）+ Nano Banana Pro + Meshy AI，把一張植物照片做成任意畫風、可直接用筆刷刷到 Unity 地形上的遊戲植物，貼文附完整流程與成本。",
+    "details": [],
+    "software": [
+      "Fable 5.2",
+      "Nano Banana Pro",
+      "Meshy AI",
+      "Blender",
+      "Unity"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "付費",
+    "caveats": [
+      "回覆整理：18 種植物含 3 級 LOD、法線貼圖與風力遮罩，圖片成本約 4 美元，但需付費 max 方案，Fable extra high 約跑 8 小時",
+      "有人質疑「AAA」說法；Meshy 另需付費",
+      "回覆建議：拍原圖用陰天柔光、無投影，避免光影烘進貼圖"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2124152437493969090",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [],
+    "likes": 1704,
+    "bookmarks": 1673,
+    "image": "res-x-2124152437493969090.jpg",
+    "added": "2026-11-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124087927487844456",
+    "type": "教學/技巧",
+    "title": "godot-shaders：GDQuest 免費開源 Godot shader 範例庫",
+    "summary": "GDQuest 開源的 2D／3D／螢幕 shader 範例庫，多數附可玩的 demo 場景，含溶解、描邊、風格化火焰、互動雪、調色盤替換、水面、高斯模糊等，適合拿來學 shader 動態效果。",
+    "details": [],
+    "software": [
+      "Godot",
+      "GLSL"
+    ],
+    "category": "particles_fx",
+    "categoryName": "粒子 / 特效",
+    "price": "免費",
+    "caveats": [
+      "貼文本身沒附連結，GitHub 是另外查到的",
+      "README 註明仍在移植到 Godot 4，部分 shader（如溶解、調色盤替換）尚未移植，要穩定版需抓 Godot 3 release"
+    ],
+    "postUrl": "https://x.com/dextune/status/2124087927487844456",
+    "author": "@dextune",
+    "credit": [
+      "GDQuest"
+    ],
+    "links": [
+      "https://github.com/gdquest-demos/godot-shaders"
+    ],
+    "likes": 248,
+    "bookmarks": 254,
+    "image": null,
+    "added": "2026-11-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124103030341824905",
+    "type": "插件",
+    "title": "MCP for Blender：用聊天叫 AI 寫 Python 建 Blender 場景",
+    "summary": "社群版 Blender MCP 插件，可接你選的 LLM，讓模型寫 Blender Python 做建模、排版、材質、動畫、綁骨與重拓樸，還能看 viewport 結果、生成 3D 模型、匯入素材庫。",
+    "details": [],
+    "software": [
+      "Blender",
+      "MCP"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "AI 生成的 Python 會直接在你的 Blender 執行；建議開 BLENDER_MCP_SAFE_MODE=1（擋檔案讀寫、子程序、網路），回覆提醒多數人沒開",
+      "貼文沒附連結，網址是另外查到的；生成網格品質回覆中有疑問"
+    ],
+    "postUrl": "https://x.com/dextune/status/2124103030341824905",
+    "author": "@dextune",
+    "credit": [
+      "ahujasid/mcp-for-blender"
+    ],
+    "links": [
+      "https://www.mcp-for-blender.com/docs/tools/overview",
+      "https://github.com/ahujasid/mcp-for-blender"
+    ],
+    "likes": 68,
+    "bookmarks": 69,
+    "image": null,
+    "added": "2026-11-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124275861503300089",
+    "type": "作品分享",
+    "title": "akella Codevember 2026 #16「Spore」：Three.js 菌菇孢子",
+    "summary": "Shader 大師 akella 的 Codevember 第 16 天作品，用 Three.js 做出像金針菇／孢子生長的有機場景，附可直接開的線上 demo。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "GLSL"
+    ],
+    "category": "liquid_organic",
+    "categoryName": "液態 / 有機",
+    "price": "免費",
+    "caveats": [
+      "作者標註 [vibe-]，表示部分用 AI 輔助寫碼；未附原始碼說明"
+    ],
+    "postUrl": "https://x.com/akella/status/2124275861503300089",
+    "author": "@akella",
+    "credit": [],
+    "links": [
+      "https://akella.github.io/codevember-2026/16/"
+    ],
+    "likes": 178,
+    "bookmarks": 53,
+    "image": "res-x-2124275861503300089.jpg",
+    "added": "2026-11-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2124087932751421674",
+    "type": "新聞/發布",
+    "title": "Meshy N1 Texture：一鍵生成無接縫 3D 角色貼圖",
+    "summary": "Meshy 新的 N1 Texture 功能，對比傳統投影貼圖在袖子等曲面出現接縫，N1 一鍵就能整圈乾淨包覆，適合遊戲角色。",
+    "details": [],
+    "software": [
+      "Meshy AI"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "付費",
+    "caveats": [
+      "官方宣傳 demo，回覆多為泛泛稱讚，沒有實測心得",
+      "Meshy 為付費服務，免費額度有限"
+    ],
+    "postUrl": "https://x.com/MeshyAI/status/2124087932751421674",
+    "author": "@MeshyAI",
+    "credit": [],
+    "links": [],
+    "likes": 253,
+    "bookmarks": 34,
+    "image": "res-x-2124087932751421674.jpg",
+    "added": "2026-11-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
+  },
+  {
+    "id": "x-2123790744183816344",
+    "type": "新聞/發布",
+    "title": "Animated SOG (.asog)：4D Gaussian splat 動態片段壓縮格式（開源）",
+    "summary": "把 4D Gaussian splat 動態捕捉片段壓成 .asog，檔案比 TRiGS 小約 11 倍、保留完整球諧光照、可把聲音包在檔案裡，直接在瀏覽器串流播放；MIT 開源。",
+    "details": [],
+    "software": [
+      "Gaussian Splatting",
+      "4DGS",
+      "WebGL"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "需要先有 4DGS 動態捕捉素材（範例用 6 台相機拍、Open4DGS 重建），不是一般 AE 流程能直接產生",
+      "回覆有人問綁骨/臉部驅動版本，目前看起來只是播放壓縮，不支援重新動畫化"
+    ],
+    "postUrl": "https://x.com/PixelBilly/status/2123790744183816344",
+    "author": "@PixelBilly",
+    "credit": [],
+    "links": [
+      "https://github.com/arrival-space/animated-sog",
+      "https://explore.arrival.space/space/42485456_6517"
+    ],
+    "likes": 353,
+    "bookmarks": 294,
+    "image": "res-x-2123790744183816344.jpg",
+    "added": "2026-11-23",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123748194441933013",
+    "type": "工具/腳本",
+    "title": "html-video：讓 coding agent 把 HTML/CSS 變成 MP4 動畫",
+    "summary": "輸入 prompt、文章或 GitHub repo，由 coding agent 產生 HTML/CSS 動態影格與分鏡，內建 21 個模板、可逐格改字、加配樂後在本機用 Chromium + ffmpeg 輸出 MP4；Apache-2.0。",
+    "details": [],
+    "software": [
+      "HTML/CSS",
+      "Chromium",
+      "ffmpeg",
+      "Claude Code"
+    ],
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "price": "免費",
+    "caveats": [
+      "渲染在本機，但抓來源與生成配樂需要連網；回覆提醒：若 agent 不是本機模型，文章內容與 prompt 仍會送到模型供應商（README 免安裝路徑會送到 Anthropic）",
+      "開源免費，但用雲端模型時 API 費用另計"
+    ],
+    "postUrl": "https://x.com/dextune/status/2123748194441933013",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/nexu-io/html-video"
+    ],
+    "likes": 123,
+    "bookmarks": 136,
+    "image": "res-x-2123748194441933013.jpg",
+    "added": "2026-11-23",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2124599056617877950",
+    "type": "作品分享",
+    "title": "akella Codevember 2026 #17「Kelp」：Three.js 海帶流動 loop",
+    "summary": "Shader 大師 akella 的 Codevember 第 17 天作品，用 Three.js 做出海帶隨水擺動的無縫循環，附可直接開的線上 demo。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "GLSL"
+    ],
+    "category": "liquid_organic",
+    "categoryName": "液態 / 有機",
+    "price": "免費",
+    "caveats": [
+      "作者標註 [vibe-]，表示部分用 AI 輔助寫碼；demo 沒附原始碼說明"
+    ],
+    "postUrl": "https://x.com/akella/status/2124599056617877950",
+    "author": "@akella",
+    "credit": [],
+    "links": [
+      "https://akella.github.io/codevember-2026/17/"
+    ],
+    "likes": 237,
+    "bookmarks": 118,
+    "image": "res-x-2124599056617877950.jpg",
+    "added": "2026-11-23",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123410151357178078",
+    "type": "作品分享",
+    "title": "零素材：全用像素風 Gaussian splat 做的 Hades 風 roguelite",
+    "summary": "作者用 Silicon Jungle 的 shapeshift-labs ink studio 工具包加 Claude，一天內做出日本妖怪主題的 roguelite，場景、角色、UI 全是像素風高斯潑濺（splat），示範 splat 也能當風格化美術。",
+    "details": [],
+    "software": [
+      "Gaussian Splat",
+      "Claude",
+      "WebGL"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "有玩家回覆畫面偏糊，作者說要另外請 AI 提高 splat 銳利度、加倍像素密度並關掉函式庫預設的像素化濾鏡",
+      "「一天做完」指世界初版，之後作者還有持續修 UI、敵人與機制",
+      "有人留言說是 copy pasta，未證實"
+    ],
+    "postUrl": "https://x.com/suth_a/status/2123410151357178078",
+    "author": "@suth_a",
+    "credit": [],
+    "links": [
+      "https://github.com/siliconjungle/shapeshift-labs-ink-studio"
+    ],
+    "likes": 874,
+    "bookmarks": 833,
+    "image": "res-x-2123410151357178078.jpg",
+    "added": "2026-11-22",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123377273562857509",
+    "type": "工具/腳本",
+    "title": "AnyMachine：讓 AI 在 Blender 裡建模、綁骨、做機械動畫（開源）",
+    "summary": "開源流程，讓 Claude 等 AI 代理用 Blender Python 一件件建出機械（直升機、救生艇、30 公尺步行機器人），每個關節做成 0–1 控制並檢查穿模，再自動綁骨與動畫。適合想用 AI 快速做機械類 3D 動態素材的人。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Claude"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "MIT 授權；原文說 315 stars，屬新專案，維護狀況待觀察",
+      "範例由 Claude Fable 5.2 產生，需自備 AI 代理與 API 額度",
+      "回覆有人質疑實際要手修多少（液壓、手動擺姿勢是否穩），作者未回應"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2123377273562857509",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [
+      "https://github.com/apekshik/anymachine"
+    ],
+    "likes": 316,
+    "bookmarks": 318,
+    "image": "res-x-2123377273562857509.jpg",
+    "added": "2026-11-22",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123423551386689762",
+    "type": "工具/腳本",
+    "title": "LayaAir：開源 TypeScript 2D/3D 遊戲引擎＋整合 IDE",
+    "summary": "開源的 TypeScript 渲染引擎，內建場景、材質、粒子、動畫、物理、UI 與藍圖編輯器，支援 WebGL / WebGPU / OpenGL / Vulkan，可發布到手機、桌面與微信等小遊戲平台。",
+    "details": [],
+    "software": [
+      "LayaAir",
+      "TypeScript",
+      "WebGPU"
+    ],
+    "category": "particles_fx",
+    "categoryName": "粒子 / 特效",
+    "price": "免費",
+    "caveats": [
+      "偏遊戲引擎，不是 motion design 專用工具",
+      "社群與文件以中文 / 中國小遊戲平台為主；資源商店有付費外掛"
+    ],
+    "postUrl": "https://x.com/dextune/status/2123423551386689762",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/layabox/LayaAir"
+    ],
+    "likes": 102,
+    "bookmarks": 130,
+    "image": "res-x-2123423551386689762.jpg",
+    "added": "2026-11-22",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "web-fc6adbadd79d",
+    "type": "工具/腳本",
+    "title": "snapcn：用 shadcn 安裝的 Remotion 影片元件庫",
+    "summary": "62 個 Remotion（用 React 寫影片）元件，像文字顯現、字幕、Logo 片頭、手機/筆電外框、終端機、AI 串流回答等產品展示鏡頭。用 npx shadcn add @snapcn/<元件> 把原始碼複製進專案，可自由改；可輸出 MP4。另有 agent skill（npx skills add snapcndev/snapcn）讓 Claude Code 等直接挑元件組影片。",
+    "details": [],
+    "software": [
+      "Remotion",
+      "React",
+      "Claude Code"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "偏軟體產品展示片；需要 Node/React 與 Remotion 環境。Remotion 本身對公司使用有授權條款需另確認。"
+    ],
+    "postUrl": "https://snapcn.dev/",
+    "author": "",
+    "credit": [],
+    "links": [
+      "https://snapcn.dev/"
+    ],
+    "likes": null,
+    "bookmarks": null,
+    "image": null,
+    "added": "2026-11-22",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123362967286673791",
+    "type": "工具/腳本",
+    "title": "EC Scripts 免費 AE 腳本與插件包（CJ Xander）",
+    "summary": "@CJXandeRR 做的一整包免費 After Effects 工具，免帳號直接下載：有綁骨、擺動物理、文字亂碼故障、視差鏡頭等腳本，另有 GPU 原生特效插件。很輕量，但部分只給 EffectCraft 用，原生插件要 AE 2026 以上。",
+    "details": [
+      "AE 可用的免費腳本：Lazy Animator（9 個常用動畫快捷）、Infinity Panel（沿無限符號 / 圓 / 多邊形 / 星形循環移動）、GlyphKit（文字亂碼、隨機配色、故障，AE 2020+）、AFP Collection（延遲鏈、頭髮綁定、無縫循環）、ParallaxKit（平面分層變立體 + 鏡頭飛越，AE 2022+）、CompDuplicateKit（連同巢狀合成一起複製）、CropKit（裁掉預合成空白，AE CC 2015+）、MotionKit（彈性 / 回彈、排序、形狀工具）、SwayKit（草、頭髮、尾巴隨風擺動，AE 2022+）",
+      "只支援 EffectCraft（不是 AE）：RigKit、RigKit Advanced、CompSetterKit；另有 2 個 Photoshop 小工具",
+      "免費原生特效插件（AE 2026+，GPU）：BlurEngine（6 種模糊）、BetterWaveWarp、LiquiFlow（GPU 液化可上關鍵影格）、SurfaceFX（材質貼圖）、WarpEngine（液態扭曲）、TileEngine、HalfToneEngine、MatrixEngine（3D 數位雨）",
+      "網站另有付費版：2 個腳本、7 個插件"
+    ],
+    "software": [
+      "AE",
+      "EffectCraft",
+      "Photoshop"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "免費",
+    "caveats": [
+      "版本：原生特效插件標示 AE 2026+；腳本各自不同（AE 2020 / 2022 / CC 2015 以上），作者在回覆說只維護 CC 2026",
+      "@kseno88 回覆懷疑只支援 AE 2026、大部分是 vibe-coded（AI 寫的），也擔心作者之後不維護",
+      "轉貼者 @SeterMD 說用起來不錯，但還沒在大案子測過極限",
+      "RigKit 等幾個是 EffectCraft 專用，不能在 AE 用；macOS 相容性部分要到 Discord 申請"
+    ],
+    "postUrl": "https://x.com/SeterMD/status/2123362967286673791",
+    "author": "@SeterMD",
+    "credit": [
+      "@CJXandeRR（開發者）"
+    ],
+    "links": [
+      "https://ecscripts.com/free/",
+      "https://ecscripts.com/free-plugins/"
+    ],
+    "likes": 2550,
+    "bookmarks": 3160,
+    "image": "res-x-2123362967286673791.jpg",
+    "added": "2026-11-21",
+    "postedAt": "2026-11-19T18:29:16+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123674493541646397",
+    "type": "工具/腳本",
+    "title": "ffmpeg-skill 4.0",
+    "summary": "讓 Claude Code / Cursor / Codex 用自然語言剪片，並會量測、驗證成品的本機 FFmpeg 技能；不用雲端、不用 API key。4.0 新增可以點選片段或字幕改指令的確認畫面、一行安裝，還有 Reels / Shorts / TikTok 音量自動對齊、16:9 轉 9:16 時回報被裁掉的內容、中文字幕不會在行尾拆開兩字詞。",
+    "details": [],
+    "software": [
+      "FFmpeg",
+      "Claude Code"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "需要本機裝 FFmpeg 與 Node（npx）",
+      "剪輯與檢查都在本機進行，適合裝在 PohamOffice"
+    ],
+    "postUrl": "https://x.com/kebura_P（shogo kajiyama）/status/2123674493541646397",
+    "author": "@kebura_P（shogo kajiyama）",
+    "credit": [],
+    "links": [
+      "https://kajisho5.github.io/ffmpeg-skill/",
+      "https://github.com/kajisho5/ffmpeg-skill"
+    ],
+    "likes": 1473,
+    "bookmarks": 2437,
+    "image": null,
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123814907393294503",
+    "type": "教學/技巧",
+    "title": "MiniMax H3 遠景臉部崩壞修正（ComfyUI 工作流程）",
+    "summary": "修正 MiniMax H3 生成影片裡遠處人臉崩壞的 ComfyUI 工作流程：在已生成的影片裡追蹤人臉，用參考圖只重畫臉部，並依臉的大小自動調整修正強度，近距離本來正常的臉會保留不動。",
+    "details": [
+      "作者 @mapte_fireball 在回覆裡附了出處：工作流程免費、MIT 授權。GitHub https://github.com/Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs ，JSON 在 example_workflows/PixelAI_H3_FaceFix.json 。Reddit 有比較影片。",
+      "安裝：ComfyUI Manager 用 Git URL 加這個 repo，或手動 clone 到 custom_nodes。需要 ComfyUI 0.45.0 以上。另外還要 FaceRefine、MaskVidExperiments、VOSR2（首次約 7 GB）、KJNodes、VideoHelperSuite、Impact-Subpack。",
+      "使用限制：一次只處理一張臉；1080p 時臉高 ≤110px 全修、≥180px 不修（高度會依影片比例縮放）。開發者在 RTX 5090 上，1080p 10 秒約 4 分鐘。",
+      "這個工作流程指定的是第三方 Minimax-h3_Singularity_ref2va_v2_int8（約 34 GB）等檔案，不是只靠官方 Comfy-Org 的 pruned 權重。官方 H3 權重仍可從 https://huggingface.co/Comfy-Org/MiniMax-H3 與 https://huggingface.co/MiniMaxAI/MiniMax-H3 取得。"
+    ],
+    "software": [
+      "ComfyUI",
+      "MiniMax H3"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "免費、MIT，但需要已能跑 MiniMax H3 的環境，以及多個 custom nodes",
+      "一次只處理一張臉；1080p 時臉高 ≤110px 才全修，≥180px 保留原樣",
+      "工作流程用的是第三方 Singularity 權重（約 34 GB）等檔案，不完全等於官方 Comfy-Org 打包檔",
+      "開發者在 RTX 5090 測過 1080p 10 秒約 4 分鐘；4090 上要自己測時間和顯存"
+    ],
+    "postUrl": "https://x.com/mapte_fireball（まぷて）/status/2123814907393294503",
+    "author": "@mapte_fireball（まぷて）",
+    "credit": [
+      "PixelAI Labs（工作流程與 H3 Face Size Fade 節點）"
+    ],
+    "links": [
+      "https://github.com/Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs",
+      "https://github.com/Pixelailabs/ComfyUI-H3-FaceFix-PixelAILabs/blob/main/example_workflows/PixelAI_H3_FaceFix.json",
+      "https://www.reddit.com/r/comfyui/comments/1y12vk2/minimax_h3_melted_far_faces_free_comfyui_workflow/",
+      "https://huggingface.co/Comfy-Org/MiniMax-H3",
+      "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+      "https://docs.comfy.org/tutorials/video/minimax/minimax-h3"
+    ],
+    "likes": 260,
+    "bookmarks": 335,
+    "image": null,
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123891357936980147",
+    "type": "教學/技巧",
+    "title": "ComfyUI 對嘴配音教學（ElevenLabs + MiniMax H3）",
+    "summary": "ComfyUI 官方約 6 分鐘的教學：同一段實拍換成任何語言。ElevenLabs 分離、複製並轉錄演員聲音，LLM 依原本的時間長度翻譯台詞，再用複製的聲音唸出譯文；接著用臉部特徵點做只蓋嘴巴的遮罩，由 MiniMax H3 只重畫嘴型去對新音軌。畫面只改約 1%，其餘都是原始素材。",
+    "details": [
+      "官方教學（@ComfyUI 回覆的「link below」）：https://comfy.org/learning/vfx/same-take-any-language/ ，也可看中文頁 https://comfy.org/zh-CN/learning/vfx/same-take-any-language/",
+      "直接在 Comfy Cloud 試跑工作流程（已載入範例鏡頭）：https://cloud.comfy.org/?share=f1a537b3bfc3 。官方沒有另外公布獨立的 GitHub 工作流程 JSON，「Try Workflow」指向這個分享連結。",
+      "MiniMax H3 是開放權重（MiniMax H3 Community License）。官方原檔 https://huggingface.co/MiniMaxAI/MiniMax-H3 ；ComfyUI 用的打包檔 https://huggingface.co/Comfy-Org/MiniMax-H3 。教學：https://docs.comfy.org/tutorials/video/minimax/minimax-h3 （ComfyUI 0.30.0+，模板庫搜尋 MiniMax H3 T2V / I2V / R2V）。本機產出若要商用，需透過 Comfy 取得商用授權。",
+      "官方教學限制：24 fps、畫面裡一位說話者且臉要看得見、每次約 15 秒。ElevenLabs 是 ComfyUI Partner Nodes（付費雲端 API）。作者在 Comfy Cloud 上每種語言約 10–12 分鐘。本機跑 H3 的最低顯存，官方教學與文件沒寫。輸出只有配音，環境音和配樂要自己補回去；配音有時會早約 0.5 秒結束。"
+    ],
+    "software": [
+      "ComfyUI",
+      "ElevenLabs",
+      "MiniMax H3"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "不明",
+    "caveats": [
+      "ElevenLabs 是 ComfyUI Partner Nodes 的付費雲端 API，聲音複製要看方案",
+      "官方教學在 Comfy Cloud 上跑，每種語言約 10–12 分鐘；本機跑 MiniMax H3 的最低顯存官方沒寫",
+      "限制：24 fps、畫面裡一位說話者且臉要看得見、每次約 15 秒以內",
+      "輸出只有配音，環境音和配樂要自己補回去；配音有時會早約 0.5 秒結束",
+      "複製別人的聲音要先取得本人同意",
+      "本機用開放權重產出若要商用，需要透過 Comfy 取得 MiniMax 商用授權"
+    ],
+    "postUrl": "https://x.com/ComfyUI/status/2123891357936980147",
+    "author": "@ComfyUI",
+    "credit": [],
+    "links": [
+      "https://comfy.org/learning/vfx/same-take-any-language/",
+      "https://cloud.comfy.org/?share=f1a537b3bfc3",
+      "https://docs.comfy.org/tutorials/video/minimax/minimax-h3",
+      "https://huggingface.co/Comfy-Org/MiniMax-H3",
+      "https://huggingface.co/MiniMaxAI/MiniMax-H3"
+    ],
+    "likes": 194,
+    "bookmarks": 227,
+    "image": null,
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123392701156716976",
+    "type": "工具/腳本",
+    "title": "MotionBricks：設定關鍵姿勢，AI 即時補角色動作",
+    "summary": "NVIDIA 開源的角色動作生成，你只要擺幾個關鍵姿勢，它即時補出中間的動作，用 35 萬+ 片段訓練。內建六種移動風格（跳躍到殭屍走）、翻越與坐下等智慧動作，有 ONNX 模型可接自己的引擎。SIGGRAPH 2026 論文。",
+    "details": [
+      "官方程式碼 https://github.com/NVlabs/motionbricks ，專案頁 https://nvlabs.github.io/motionbricks/ ，論文 arXiv:2604.24833。SIGGRAPH 2026 / ACM TOG。",
+      "需求：NVIDIA GPU（推論用 TensorRT 10.8），官方程式在 Windows / Linux x86-64、RTX 4090 上測過；需 Git LFS 與 uv。PohamOffice 的 4090 可跑。",
+      "預訓練模型只有兩種骨架：SOMA 人體（30 關節）與 Unitree G1 機器人，ONNX 隨附，SafeTensors 在 Hugging Face。程式碼 Apache 2.0；模型是 NVIDIA Open Model Agreement（允許商用，但要遵守協議）。",
+      "匯出：沒有官方 FBX、Blender、Unity 或 AE 外掛。tools/onnx 只是把模型權重轉成 ONNX。產生的動作是關節姿勢（AnimationBuffer）；範例動作是 BVH（SOMA）／CSV（G1），可用 Blender 匯入 BVH，或自己把姿勢寫成 BVH／FBX 再重定向。論文展示曾用 Unreal，公開程式是精簡後的 Python runtime。",
+      "用法：Inbetweener 擺關鍵姿勢補中間動作；Scene Preview 可連續走路、翻越、蹲下、坐下，有六種移動風格。Smart Primitives 可自己編互動，不必重訓。"
+    ],
+    "software": [
+      "3D",
+      "Unreal",
+      "AI"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "預訓練身體模型只有 SOMA 人體和 Unitree G1，其他骨架要先重定向",
+      "一定要 NVIDIA GPU（TensorRT）；不是文字生動作，只能靠姿勢條件，也不吃場景幾何",
+      "沒有官方 FBX／Blender／AE／Unity 匯出，要進 AE 或 Blender 得自己從關節姿勢轉檔",
+      "附贈的 BVH／CSV 範例是 NVIDIA Sample Data Evaluation License，只供評估測試，不能當成品素材",
+      "公開程式是研究／展示用，目前不收貢獻；產生的動作未通過實體機器人控制驗證"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2123392701156716976",
+    "author": "@Stefan_3D_AI",
+    "credit": [
+      "@NVIDIAGameDev（來源）"
+    ],
+    "links": [
+      "https://github.com/NVlabs/motionbricks",
+      "https://nvlabs.github.io/motionbricks/",
+      "https://arxiv.org/abs/2604.24833"
+    ],
+    "likes": 235,
+    "bookmarks": 220,
+    "image": "res-x-2123392701156716976.jpg",
+    "added": "2026-11-21",
+    "postedAt": "2026-11-19T20:27:25+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123337507756732529",
+    "type": "教學/技巧",
+    "title": "用 Figma 代理 / Claude 做 Figma Motion 動態",
+    "summary": "用文字描述動畫，讓 Figma 代理或接上 Figma 的 Claude 直接在檔案裡做出 Figma Motion 動畫，可搭配新的 3D 變換。適合提案、概念草稿和 UI 轉場；正式成品仍以 AE 為主。",
+    "details": [
+      "主貼文 @osehfavvy：示範用 Claude 直接在 Figma Motion 裡做動畫（198 讚、172 收藏、10 則回覆）",
+      "相關實驗 @pranavibuilds：用新的 3D 變換做頁面轉場摺紙效果，說把圖切開再摺起來就好"
+    ],
+    "software": [
+      "Figma",
+      "Claude"
+    ],
+    "category": "ui_animation",
+    "categoryName": "UI / 介面動畫",
+    "price": "不明",
+    "caveats": [
+      "有人抱怨試用燒掉 100+ credits",
+      "圖層多的檔案表現未知",
+      "Figma 3D 變換仍是公開測試",
+      "無法順利轉進 AE"
+    ],
+    "postUrl": "https://x.com/osehfavvy/status/2123337507756732529",
+    "author": "@osehfavvy",
+    "credit": [],
+    "links": [
+      "https://x.com/pranavibuilds/status/2123895218969718939"
+    ],
+    "likes": 198,
+    "bookmarks": 172,
+    "image": "res-x-2123337507756732529.jpg",
+    "added": "2026-11-21",
+    "postedAt": "2026-11-19T16:48:06+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123912612593484275",
+    "type": "新聞/發布",
+    "title": "Qwen Image 2.1 上線 ComfyUI（開放權重）",
+    "summary": "Qwen Image 2.1 已經可以在 ComfyUI 使用，而且開放權重，能在本機跑、自己組工作流程。重點：海報文字拼寫正確、換衣服但保留人物、一步完成乾淨去背（不用自己做遮罩）。",
+    "details": [
+      "官方權重（@ComfyUI 回覆的「open weights」連結）：https://huggingface.co/Comfy-Org/Qwen-Image-2.1 ；原作者頁面 https://huggingface.co/Qwen/Qwen-Image-2.1 。",
+      "官方文件 https://docs.comfy.org/tutorials/image/qwen/qwen-image-2-1 ；部落格 https://blog.comfy.org/p/qwen-image-21-in-comfyui-open-weight 。工作流程在 ComfyUI 模板庫搜尋「Qwen-Image-2.1」（文生圖、圖像編輯、去背）。",
+      "開放權重，約 7B。Comfy-Org 檔案大小（Hugging Face）：diffusion bf16 14.23 GB / int8 7.26 GB；文字編碼器 bf16 17.53 GB / int8 9.35 GB / w4a8 6.31 GB；VAE 0.68 GB。官方只說適合消費級顯卡，沒寫確切顯存下限。"
+    ],
+    "software": [
+      "ComfyUI",
+      "Qwen Image"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "開放權重，約 7B。Comfy-Org 常用檔案約為 diffusion int8 7.26 GB + 文字編碼器 int8 9.35 GB + VAE 0.68 GB；官方沒寫確切顯存下限，只說適合消費級顯卡",
+      "去背和柏翰現有的 qwen-layered-split 拆層流程可能重疊，值得比較"
+    ],
+    "postUrl": "https://x.com/ComfyUI/status/2123912612593484275",
+    "author": "@ComfyUI",
+    "credit": [],
+    "links": [
+      "https://huggingface.co/Comfy-Org/Qwen-Image-2.1",
+      "https://huggingface.co/Qwen/Qwen-Image-2.1",
+      "https://docs.comfy.org/tutorials/image/qwen/qwen-image-2-1",
+      "https://blog.comfy.org/p/qwen-image-21-in-comfyui-open-weight",
+      "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_qwen_image_2_1_t2i.json",
+      "https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_qwen_image_2_1_image_edit.json"
+    ],
+    "likes": 201,
+    "bookmarks": 171,
+    "image": null,
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123829632000745603",
+    "type": "教學/技巧",
+    "title": "在 Claude 裡用 ElevenLabs MCP 幫 AI 影片配音效和音樂",
+    "summary": "ElevenLabs 官方教學：在 Claude 接上 ElevenLabs MCP，用一段提示詞讓它以 SFX v3 做音效、Music v2.5 做配樂，對齊畫面動作、時間點和氣氛；可以逐一試聽、要求重生，最後讓 Claude 把音效和音樂對齊剪進成片再下載。已經做好的影片也能上傳套用。",
+    "details": [
+      "提示詞（原文）：\nUse the ElevenLabs MCP for all sound design and music in this project, with SFX v3 for sound effects and Music v2.5 for music, instead of Claude’s built-in audio. Don’t include any voices, dialogue, or narration. Match the audio to the action, timing, and mood of the video, and keep the music balanced so it supports the sound effects. If the MCP isn’t connected or a requested model isn’t available, tell me before using an alternative."
+    ],
+    "software": [
+      "Claude",
+      "ElevenLabs"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "付費",
+    "caveats": [
+      "需要 ElevenLabs 帳號，用量依方案計費",
+      "這是 ElevenLabs 官方的推廣文章",
+      "AI 音效時間點仍要自己檢查，最後在 AE 微調"
+    ],
+    "postUrl": "https://x.com/ElevenCreative（ElevenLabs 官方）/status/2123829632000745603",
+    "author": "@ElevenCreative（ElevenLabs 官方）",
+    "credit": [],
+    "links": [
+      "https://elevenlabs.io/mcp"
+    ],
+    "likes": 137,
+    "bookmarks": 139,
+    "image": null,
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123766330234933642",
+    "type": "工具/腳本",
+    "title": "AI 剪片用的 18 個開源工具清單",
+    "summary": "一篇整理讓 AI 代理剪片的開源工具清單，涵蓋剪輯、字幕、音訊、清理、放大與輸出。和動態設計最相關的是 HyperFrames（HTML 轉動態標題）、Remotion（用程式碼做可重複使用的影片）、DaVinci Resolve MCP（讓 Claude 操作 Resolve）、SAM 2（物件追蹤）、ProPainter（移除畫面物件）、Real-ESRGAN（4 倍放大）；另有 WhisperX、faster-whisper、AutoSubs（字幕），Demucs、DeepFilterNet（分軌、降噪），auto-editor、PySceneDetect、LosslessCut、FunClip、video-use、ffmpeg-skill。",
+    "details": [],
+    "software": [
+      "DaVinci Resolve",
+      "FFmpeg",
+      "Claude Code",
+      "ComfyUI"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "免費",
+    "caveats": [
+      "只是工具清單，不是實測教學",
+      "DaVinci Resolve MCP 需要付費的 Resolve Studio",
+      "工具本身多半免費開源，但要自己安裝"
+    ],
+    "postUrl": "https://x.com/woodxbt/status/2123766330234933642",
+    "author": "@woodxbt",
+    "credit": [],
+    "links": [
+      "https://github.com/heygen-com/hyperframes",
+      "https://github.com/remotion-dev/remotion",
+      "https://github.com/samuelgursky/davinci-resolve-mcp",
+      "https://github.com/facebookresearch/sam2",
+      "https://github.com/sczhou/ProPainter",
+      "https://github.com/m-bain/whisperX",
+      "https://github.com/adefossez/demucs",
+      "https://github.com/Rikorose/DeepFilterNet"
+    ],
+    "likes": 119,
+    "bookmarks": 134,
+    "image": null,
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123938945822277701",
+    "type": "作品分享",
+    "title": "山水流體 Three.js 場景（GPT-6.2 Astra + Blender）",
+    "summary": "約 1 分鐘的即時 3D 場景展示：流動的溪水、清澈的折射、穿過樹林的光。分工方式是用 GPT-6.2 Astra 寫 Three.js 的場景搭建、互動和光影，石頭、樹木、木屋這些模型則在 Blender 做，確保美術品質。可參考來做互動作品集網站，或錄成影片素材。",
+    "details": [
+      "@cfenghub 這則是轉傳評述。影片來自 @neviannn（https://x.com/neviannn/status/2123859318936064193），文末署名 chetanankola dev。",
+      "查過 @cfenghub 與 @neviannn 這兩串的作者回覆，都沒有附原始碼、提示詞或可開啟的示範連結。"
+    ],
+    "software": [
+      "Three.js",
+      "Blender"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "不明",
+    "caveats": [
+      "作者 @cfenghub 的回覆沒有附原始碼或提示詞",
+      "原影片作者 @neviannn 的貼文與回覆也沒有公開原始碼、提示詞或示範連結",
+      "水的折射和流體效果在手機上可能要降畫質"
+    ],
+    "postUrl": "https://x.com/cfenghub（CF长风）/status/2123938945822277701",
+    "author": "@cfenghub（CF长风）",
+    "credit": [
+      "原影片 @neviannn；文末署名 chetanankola dev"
+    ],
+    "links": [
+      "https://x.com/neviannn/status/2123859318936064193"
+    ],
+    "likes": 170,
+    "bookmarks": 131,
+    "image": null,
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123846222196703292",
+    "type": "插件",
+    "title": "AE Clouds：After Effects 內的真體積雲",
+    "summary": "aescripts 新上架的 AE 插件，直接在 AE 裡做可打光、可被合成攝影機繞飛的 3D 體積雲與地面霧，有 8 種預設（寫實積雲到動畫賽璐璐風），不用素材也不用 3D 軟體。",
+    "details": [],
+    "software": [
+      "AE"
+    ],
+    "category": "particles_fx",
+    "categoryName": "粒子 / 特效",
+    "price": "付費",
+    "caveats": [
+      "價格：US$45",
+      "剛上架，X 上還沒有使用回饋",
+      "每層最多 8 朵雲或 1 片霧；支援 Metal / CUDA / CPU 與 Multi-Frame Rendering"
+    ],
+    "postUrl": "https://x.com/aescripts/status/2123846222196703292",
+    "author": "@aescripts",
+    "credit": [],
+    "links": [
+      "https://aescripts.com/ae-clouds/"
+    ],
+    "likes": 140,
+    "bookmarks": 99,
+    "image": "res-x-2123846222196703292.jpg",
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123460376767434979",
+    "type": "新聞/發布",
+    "title": "Spline Hana 更新：路徑文字、3D 變換控制、版本紀錄",
+    "summary": "Spline 的 Hana 畫布一口氣加了 100 多個小功能：文字沿路徑、新格線排版、3D 變換控制、版本紀錄、指令面板等，而且都能透過 Spline 的 MCP / AI agent 操作，可以讓 agent 先排場景再手動微調。",
+    "details": [],
+    "software": [
+      "Spline Hana"
+    ],
+    "category": "ui_animation",
+    "categoryName": "UI / 介面動畫",
+    "price": "不明",
+    "caveats": [
+      "回覆多是泛泛稱讚，沒有實際使用心得",
+      "價格依 Spline 方案，貼文沒寫"
+    ],
+    "postUrl": "https://x.com/splinetool/status/2123460376767434979",
+    "author": "@splinetool",
+    "credit": [],
+    "links": [
+      "https://spline.design/blog/hana-design-tools-update",
+      "https://spline.design/changelog"
+    ],
+    "likes": 78,
+    "bookmarks": 37,
+    "image": "res-x-2123460376767434979.jpg",
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123891636145209596",
+    "type": "工具/腳本",
+    "title": "splat-repair：修補 Gaussian splat 掃描",
+    "summary": "開源工具，用筆刷塗掉 Gaussian splat 掃描裡不要的東西（路人、雜物），自動重建表面幾何、顏色與外觀。Fast Fill 用 CPU，Deep Fill 用 LaMa 修補渲染視角再轉回 splat（需 NVIDIA GPU）。可用於：現場掃描 → 清理 → 排運鏡 → 串 AI 影片。",
+    "details": [
+      "安裝需求：Windows 10/11（尚未在 macOS / Linux 測試）、Node.js 22 以上、Python 3.10–3.13；Deep Fill 另需 NVIDIA GPU、CUDA 與 MSVC 編譯工具，約 3 GB 下載",
+      "安裝：git clone https://github.com/NicolasDrum/splat-repair.git 後在資料夾執行 install.cmd，用 app\\start.cmd 啟動；Deep Fill 再跑 install.cmd deep",
+      "Fast Fill 在約 55 萬 splat 的掃描上 CPU 約 0.3–1.5 秒；Deep Fill 在 RTX 4090 約 20 秒",
+      "開源授權：Apache License 2.0"
+    ],
+    "software": [
+      "Gaussian Splat",
+      "Blender",
+      "Three.js",
+      "AI影片"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "平面與微彎表面最容易",
+      "強烈重複的浮雕可能要用 Clone Stamp 手動修",
+      "Deep Fill 需 NVIDIA GPU"
+    ],
+    "postUrl": "https://x.com/dextune/status/2123891636145209596",
+    "author": "@dextune",
+    "credit": [
+      "NicolasDrum"
+    ],
+    "links": [
+      "https://github.com/NicolasDrum/splat-repair"
+    ],
+    "likes": 44,
+    "bookmarks": 34,
+    "image": "res-x-2123891636145209596.jpg",
+    "added": "2026-11-21",
+    "postedAt": "2026-11-21T05:30:00+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "x-2123119648925241408",
+    "type": "插件",
+    "title": "Branchify：用一條路徑長出枝葉動畫（AE）",
+    "summary": "August Kyrø 在 aescripts 推出的 AE 模組化綁定工具：畫一條路徑，加上枝幹、葉子、花瓣等元素，用 falloff 控制生長、時間、縮放和風吹變化，也能換成自己的美術素材。",
+    "details": [],
+    "software": [
+      "AE"
+    ],
+    "category": "liquid_organic",
+    "categoryName": "液態 / 有機",
+    "price": "付費",
+    "caveats": [
+      "價格：US$35 起（依授權類型）",
+      "需要 AE 2025 以上（macOS / Windows）",
+      "互動數剛好達追蹤帳號門檻，X 上還沒有使用回饋"
+    ],
+    "postUrl": "https://x.com/aescripts/status/2123119648925241408",
+    "author": "@aescripts",
+    "credit": [],
+    "links": [
+      "https://aescripts.com/branchify/"
+    ],
+    "likes": 50,
+    "bookmarks": 25,
+    "image": "res-x-2123119648925241408.jpg",
+    "added": "2026-11-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  },
+  {
+    "id": "yt-FRukXPBqlNo",
+    "type": "教學/技巧",
+    "title": "用 Claude 接 Higgsfield MCP 做電影級生物（四步流程）",
+    "summary": "用 Claude 接 Higgsfield MCP 做電影級生物的四步流程：1) 先用無色灰黏土胸像鎖定造型（Seedream 5.5 適合複雜解剖、Recraft 4.1 適合乾淨造型、Soul 2 適合臉）；2) 用 Soul 2 生成真實動物臉部參考；3) 用 Soul 2 做真實材質特寫庫（骨頭、皮毛、蟹殼等）；4) 把黏土、臉、材質圖一起交給 Seedream，用「化妝測試」的正面閃光灰背景照合成（無聊照片原則：生物越怪照片越平淡）。動畫用 Seedance 2.5，先出 480p 草稿（每秒 3 點數）再把選定的那條升 4K。場景則跳過黏土，直接用 Soul Cinema。影片說明欄有 creature、location、video 三個 Claude skill 和全部提示詞。",
+    "details": [
+      "YouTube 原片（Higgsfield AI 官方頻道，2026-11-14 上傳）：https://www.youtube.com/watch?v=FRukXPBqlNo ，完整標題 The Newest Workflow For Ultra Realistic AI Characters (Seedance 2.5 in 4K + Claude Fable 5.2)。講者 Adil。",
+      "說明欄「All Prompts + Claude Skills」短網址展開後是這篇已驗證的文章：https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-create-creatures-that-look-real-now-in-4k （標題 How to Create Creatures That Look Real (Now in 4K)）。頁面是動態載入，抓下來的 HTML 裡沒有再找到可下載的 skill 檔直連。",
+      "說明欄「Try Higgsfield MCP」展開為 https://higgsfield.ai/mcp 。「Up to 63% OFF」展開為價格頁 https://higgsfield.ai/pricing 。"
+    ],
+    "software": [
+      "Claude",
+      "Higgsfield"
+    ],
+    "category": null,
+    "categoryName": null,
+    "price": "付費",
+    "caveats": [
+      "需要付費的 Higgsfield 方案（影片是 Higgsfield 業配，宣傳黑五年約優惠）",
+      "4K 生成點數很貴，一定先出 480p 草稿",
+      "黏土→材質→閃光照的方法可套用到開源工具（例如 Freefield / ComfyUI）"
+    ],
+    "postUrl": "https://www.youtube.com/watch?v=FRukXPBqlNo",
+    "author": "Higgsfield AI",
+    "credit": [
+      "Adil（@adilinthewildtempo）"
+    ],
+    "links": [
+      "https://higgsfield.ai/@adilinthewildtempo/blogs/how-to-create-creatures-that-look-real-now-in-4k",
+      "https://higgsfield.ai/mcp"
+    ],
+    "likes": null,
+    "bookmarks": null,
+    "image": null,
+    "added": "2026-11-21",
+    "postedAt": "2026-11-14",
+    "trialStatus": "未試",
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
+  }
+]

@@ -1,0 +1,104 @@
+    return [{ value: "全部", label: "全部", count: CLIPS.length }, ...Object.keys(m).map((k) => ({ value: k, label: k, count: m[k] }))];
+  }, []);
+  const [cat, setCat] = useState<string>("全部");
+  const [query, setQuery] = useState<string>("");
+  const [openId, setOpenId] = useState<string>("");
+  const [picked, setPicked] = useState<Record<string, boolean>>({});
+  const [goal, setGoal] = useState<string>("30 秒產品介紹影片，16:9，科技感");
+  const [target, setTarget] = useState<string>("ae");
+
+  const open = CLIPS.find((c) => c.id === openId);
+  const shown = CLIPS.filter((c) => {
+    const q = query.trim().toLowerCase();
+    return (cat === "全部" || c.category === cat) && (!q || [c.title, c.summary, c.category, ...c.style, ...c.subTags].join(" ").toLowerCase().includes(q));
+  });
+  const chosen = CLIPS.filter((c) => picked[c.id]);
+
+  if (open) {
+    return (
+      <Page title={open.title} lang="zh-Hant" width="wide" summary={open.summary}>
+        <Section>
+          <Button label="← 回列表" onClick={() => setOpenId("")} />
+        </Section>
+        <Section heading="影片與重點">
+          <Grid columns={2}>
+            <Image src={open.image} alt={open.title + " 動態預覽"} ratio={open.ratio} />
+            <Properties items={[
+              { label: "分類", value: <Status tone="accent">{open.category}</Status> },
+              { label: "子分類", value: open.subTags.join("、") },
+              { label: "最適合", value: open.bestFor },
+              { label: "不適合", value: open.avoid },
+              { label: "風格", value: open.style.join("、") },
+              { label: "難度", value: "AE " + open.difficulty.ae + "/5 · Three.js " + open.difficulty.three + "/5 · AI 影片 " + open.difficulty.ai + "/5" },
+              { label: "來源", value: open.author + " · " + open.license + " · 分析於 " + open.date },
+              { label: "色票", value: (
+                <span style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+                  {open.palette.map((p) => (
+                    <span key={p} style={{ display: "inline-flex", alignItems: "center", gap: 4, color: theme.text.secondary }}>
+                      <span style={{ width: 14, height: 14, borderRadius: 4, background: p, border: "1px solid " + theme.border.default }} />{p}
+                    </span>
+                  ))}
+                </span>
+              ) }
+            ]} />
+          </Grid>
+        </Section>
+        <Section heading="AI 影片 prompt">
+          <CodeBlock>{open.promptEn}</CodeBlock>
+        </Section>
+        <Section heading="適合用途">
+          <Table columns={["用途", "契合度", "為什麼", "要怎麼改"]} align={["start", "end", "start", "start"]} rows={open.useCases.map((u) => [u.scenario, u.fit + "/5", u.why, u.adaptation])} />
+        </Section>
+        <Grid columns={2}>
+          <Section heading="節奏與緩動">
+            <NumberedList items={[...open.beats, ...open.easing]} />
+          </Section>
+          <Section heading="製作做法">
+            <Properties items={[{ label: "After Effects", value: open.ae }, { label: "Three.js", value: open.three }]} />
+          </Section>
+        </Grid>
+        <Section heading="原作">
+          <LinkCards links={[{ title: open.title, site: open.site, href: open.url }, ...(open.segmentUrl ? [{ title: "代表片段（時間點）", site: open.site === "Behance" ? "YouTube" : open.site, href: open.segmentUrl }] : [])]} />
+          {open.segmentNote ? <Text>{"代表片段：" + open.segmentNote}</Text> : null}
+        </Section>
+      </Page>
+    );
+  }
+
+  return (
+    <Page title="Motion Graphic 視覺庫" lang="zh-Hant" width="wide" summary="每天自動收集並分析的 motion graphic（本頁為 2026-11-29 至 12-01）。較早的作品在第 2–4 頁，工具與新知在另一頁。點「查看完整分析」看細節，或直接複製影片 prompt。">
+      <Section heading="分頁">
+        <LinkCards links={NAV} />
+        <Text>本頁是片庫第 1 頁，收錄 2026-11-29 至 12-01 的分析。較早的作品請到第 2–4 頁；工具、插件與新知請到「工具與新知」。</Text>
+      </Section>
+      <Section heading="分類">
+        <Segmented options={cats} value={cat} onChange={setCat} />
+        <Input label="搜尋" value={query} onChange={setQuery} placeholder="風格、關鍵字" />
+      </Section>
+
+      {shown.map((c) => (
+        <Section key={c.id} heading={c.title}>
+          <Grid columns={2}>
+            <Image src={c.image} alt={c.title + " 動態預覽"} ratio={c.ratio} />
+            <Section heading={c.category}>
+              <Text>{c.subTags.join("、")}</Text>
+              <Text>{c.short}</Text>
+              <CodeBlock maxHeight={160}>{c.promptEn}</CodeBlock>
+              <Button label="查看完整分析" variant="primary" onClick={() => setOpenId(c.id)} />
+              <Toggle label="加入組合指令" value={!!picked[c.id]} onChange={(v: boolean) => setPicked({ ...picked, [c.id]: v })} />
+            </Section>
+          </Grid>
+        </Section>
+      ))}
+
+      <Section heading="組合成 Claude 指令" collapsible defaultOpen={false}>
+        <Text>把上面想用的片段打開「加入組合指令」，填好作品與輸出目標，就能複製給 Claude。</Text>
+        <Grid columns={2} plain>
+          <Input label="我要做的作品" value={goal} onChange={setGoal} />
+          <Select label="輸出目標" options={TARGETS} value={target} onChange={setTarget} />
+        </Grid>
+        {chosen.length > 0 ? <CodeBlock maxHeight={420}>{buildPrompt(chosen, goal, target)}</CodeBlock> : <Callout tone="info">還沒選片段。</Callout>}
+      </Section>
+    </Page>
+  );
+}
