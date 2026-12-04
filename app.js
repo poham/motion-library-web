@@ -690,6 +690,16 @@
       </header>
 
       <section class="section-card">
+        <h2 class="section-heading">原作</h2>
+        <div class="link-cards">${linkCardsHtml}</div>
+        ${
+          clip.segment && clip.segment.reason
+            ? `<p class="segment-note"><strong>代表片段${segRange ? `（${escapeHtml(segRange)}）` : ""}：</strong>${escapeHtml(clip.segment.reason)}</p>`
+            : ""
+        }
+      </section>
+
+      <section class="section-card">
         <h2 class="section-heading">影片與重點</h2>
         <div class="detail-two-col">
           <div class="detail-media-box">
@@ -805,15 +815,6 @@
         </section>
       </div>
 
-      <section class="section-card">
-        <h2 class="section-heading">原作</h2>
-        <div class="link-cards">${linkCardsHtml}</div>
-        ${
-          clip.segment && clip.segment.reason
-            ? `<p class="segment-note"><strong>代表片段${segRange ? `（${escapeHtml(segRange)}）` : ""}：</strong>${escapeHtml(clip.segment.reason)}</p>`
-            : ""
-        }
-      </section>
     `;
   }
 
@@ -1285,5 +1286,37 @@
     }
   }
 
-  document.addEventListener("DOMContentLoaded", init);
+
+  function currentTheme() {
+    return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+  }
+
+  function applyTheme(theme) {
+    const next = theme === "dark" ? "dark" : "light";
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("motion-theme", next); } catch (e) {}
+    const btn = document.getElementById("theme-toggle");
+    if (!btn) return;
+    const dark = next === "dark";
+    btn.setAttribute("aria-pressed", dark ? "true" : "false");
+    btn.setAttribute("aria-label", dark ? "切換淺色模式" : "切換深色模式");
+    const icon = btn.querySelector(".theme-toggle-icon");
+    const label = btn.querySelector(".theme-toggle-label");
+    if (icon) icon.textContent = dark ? "☀" : "☾";
+    if (label) label.textContent = dark ? "淺色" : "深色";
+  }
+
+  function bindThemeToggle() {
+    applyTheme(currentTheme());
+    const btn = document.getElementById("theme-toggle");
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      applyTheme(currentTheme() === "dark" ? "light" : "dark");
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    bindThemeToggle();
+    init();
+  });
 })();

@@ -5,6 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Motion Graphic 視覺庫</title>
   <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("motion-theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
 </head>
 <body>
   <header class="topbar">
@@ -13,6 +26,7 @@
         <span class="brand-dot" aria-hidden="true"></span>
         <span class="brand-name">Motion Graphic 視覺庫</span>
       </div>
+      <div class="topbar-actions">
       <nav class="main-nav" aria-label="主要區塊切換">
         <button type="button" class="nav-tab is-active" data-view="clips" id="nav-clips">
           <span>片庫</span>
@@ -23,6 +37,11 @@
           <span class="nav-count" id="nav-resources-count">—</span>
         </button>
       </nav>
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="切換深色模式">
+        <span class="theme-toggle-icon" aria-hidden="true">☾</span>
+        <span class="theme-toggle-label">深色</span>
+      </button>
+      </div>
     </div>
   </header>
 
