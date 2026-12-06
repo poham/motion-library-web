@@ -1,5 +1,173 @@
 [
   {
+    "id": "x-2128476776074768684",
+    "type": "作品分享",
+    "title": "akella Codevember 2026 #24「Nest」：Three.js 程序化森林（362KB、500 萬三角面）",
+    "summary": "Shader 大師 akella 的 Codevember 第 24 天作品：瀏覽器裡的程序化山毛櫸森林，整包下載只有 362KB，畫面上同時有 500 萬個三角面，還有秋天和冬天版本。附可直接開的線上 demo，適合參考網頁 3D 背景與程序化植被。",
+    "details": [],
+    "software": [
+      "Three.js"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "只有線上 demo，貼文沒附原始碼或教學",
+      "500 萬三角面對低階手機／筆電顯卡可能吃力",
+      "回覆內容這次沒讀到（搜尋額度已用完）"
+    ],
+    "postUrl": "https://x.com/akella/status/2128476776074768684",
+    "author": "@akella",
+    "credit": [
+      "Three.js 官方帳號轉分享（1,208 讚）"
+    ],
+    "links": [
+      "https://akella.github.io/codevember-2026/24/"
+    ],
+    "likes": 508,
+    "bookmarks": 336,
+    "image": "res-x-2128476776074768684.jpg",
+    "added": "2026-12-06",
+    "postedAt": "2026-12-03T21:09:43+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2128429036737282090",
+    "type": "工具/腳本",
+    "title": "PartCrafter：單張圖一次生成「可拆部件」的 3D 模型或場景（開源）",
+    "summary": "NeurIPS 2025 論文的開源實作：給一張圖，一次生成多個分開的 3D 部件（例如角色的帽子、法杖、身體各自獨立），也能生成整個室內場景。可用視覺語言模型建議要拆幾塊，真實照片會先轉成 3D 渲染風格再生成。適合需要可拆解、可分別做動畫的 3D 素材。",
+    "details": [],
+    "software": [
+      "Python",
+      "PyTorch"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "需要 CUDA 顯卡、至少 8GB VRAM；官方只在 Linux 測試，Windows 要照社群 fork／PR 自己裝",
+      "MIT 授權；GitHub 最後更新 2026-04，dextune 是轉介不是作者",
+      "可先用 HuggingFace 線上 demo 試，不用裝"
+    ],
+    "postUrl": "https://x.com/dextune/status/2128429036737282090",
+    "author": "@dextune",
+    "credit": [
+      "wgsxm（Yuchen Lin 等，原作者）"
+    ],
+    "links": [
+      "https://github.com/wgsxm/PartCrafter",
+      "https://huggingface.co/spaces/alexnasa/PartCrafter",
+      "https://wgsxm.github.io/projects/partcrafter"
+    ],
+    "likes": 131,
+    "bookmarks": 173,
+    "image": "res-x-2128429036737282090.jpg",
+    "added": "2026-12-06",
+    "postedAt": "2026-12-03T18:00:01+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2128444142124695660",
+    "type": "插件",
+    "title": "Pixal3D-ComfyUI：在 ComfyUI 本機把圖片轉成帶貼圖的 3D 模型（支援 Windows）",
+    "summary": "TencentARC Pixal3D（SIGGRAPH 2026）的 ComfyUI 自訂節點：本機把一張圖轉成帶貼圖的 GLB 模型，支援 Windows，非正方形圖會補邊不拉伸，透明圖可跳過去背，能手動調相機、用完卸載模型。從 ComfyUI Manager 搜尋 Pixal3D by Saganaki22 安裝。",
+    "details": [],
+    "software": [
+      "ComfyUI"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "安裝時選 stable 版本，重開 ComfyUI 後先跑 Pixal3D Environment Check 再載模型",
+      "需要 NVIDIA 顯卡跑本機模型（貼文沒寫最低 VRAM）",
+      "MIT 授權；dextune 是轉介不是作者；回覆內容這次沒讀到"
+    ],
+    "postUrl": "https://x.com/dextune/status/2128444142124695660",
+    "author": "@dextune",
+    "credit": [
+      "Saganaki22（節點作者）",
+      "TencentARC（Pixal3D 模型）"
+    ],
+    "links": [
+      "https://github.com/Saganaki22/Pixal3D-ComfyUI",
+      "https://github.com/TencentARC/Pixal3D"
+    ],
+    "likes": 69,
+    "bookmarks": 86,
+    "image": "res-x-2128444142124695660.jpg",
+    "added": "2026-12-06",
+    "postedAt": "2026-12-03T19:00:02+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2128950005285163469",
+    "type": "教學/技巧",
+    "title": "在 After Effects 做 Dither（抖色網點）效果（Adobe Video 示範）",
+    "summary": "Adobe Video 官方帳號分享的 17 秒示範：教 motion designer 在 After Effects 裡做 dither（抖色／像素網點）質感，畫面作者是 IG 的 jestinwrks。適合做復古像素、低色階的動態畫面。",
+    "details": [],
+    "software": [
+      "AE"
+    ],
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "price": "免費",
+    "caveats": [
+      "貼文本身只有 17 秒示範影片，沒有附完整步驟連結；細節要去 IG 找 jestinwrks",
+      "回覆裡只有稱讚和一則抱怨 Premiere 拿掉 Lumetri 面板（與本技巧無關），沒有技術補充"
+    ],
+    "postUrl": "https://x.com/AdobeVideo/status/2128950005285163469",
+    "author": "@AdobeVideo",
+    "credit": [
+      "IG jestinwrks（畫面作者）"
+    ],
+    "links": [],
+    "likes": 105,
+    "bookmarks": 97,
+    "image": "res-x-2128950005285163469.jpg",
+    "added": "2026-12-05",
+    "postedAt": "2026-12-05T04:30:00+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2128672793286123701",
+    "type": "新聞/發布",
+    "title": "Lottie AI：把靜態插畫轉成可編輯的向量 Lottie 動畫（LottieFiles）",
+    "summary": "LottieFiles 宣傳自家 Lottie AI：同一張聖誕老人插畫，Lottie AI 用 5 點數（約 0.33 美元）做成動畫且保留陰影，對比用 Claude Opus 5.5 花約 2.5 美元、330 萬 token 卻掉了陰影。輸出是完整向量、可再編輯的 Lottie。",
+    "details": [],
+    "software": [
+      "Lottie"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "付費",
+    "caveats": [
+      "這是官方自家比較的宣傳，數字未經第三方驗證",
+      "按點數計費（範例 5 點數約 0.33 美元），免費額度未在貼文說明",
+      "回覆內容這次沒讀到（搜尋額度已用完）"
+    ],
+    "postUrl": "https://x.com/LottieFiles/status/2128672793286123701",
+    "author": "@LottieFiles",
+    "credit": [],
+    "links": [],
+    "likes": 113,
+    "bookmarks": 71,
+    "image": "res-x-2128672793286123701.jpg",
+    "added": "2026-12-05",
+    "postedAt": "2026-12-04T10:08:00+08:00",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2128244863556821147",
     "type": "工具/腳本",
     "title": "Open Story：瀏覽器裡的 3D 分鏡片場",
@@ -426,8 +594,8 @@
     "added": "2026-11-30",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2127076906780532782",
@@ -458,8 +626,8 @@
     "added": "2026-11-30",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126273322778493068",
@@ -489,8 +657,8 @@
     "added": "2026-11-30",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126441710268084325",
@@ -521,8 +689,8 @@
     "added": "2026-11-30",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2125986689978122728",
@@ -554,8 +722,8 @@
     "added": "2026-11-29",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2125970017896501568",
@@ -588,8 +756,8 @@
     "added": "2026-11-29",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126050862237638725",
@@ -622,8 +790,8 @@
     "added": "2026-11-29",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126028221850542511",
@@ -655,8 +823,8 @@
     "added": "2026-11-29",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2125567678152872165",
@@ -1023,8 +1191,8 @@
     "added": "2026-11-26",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125628582277840951",
@@ -1051,8 +1219,8 @@
     "added": "2026-11-26",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124865552090845666",
@@ -1082,8 +1250,8 @@
     "added": "2026-11-26",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125652982947586079",
@@ -1112,8 +1280,8 @@
     "added": "2026-11-26",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124475383735279922",
@@ -1597,8 +1765,8 @@
     "added": "2026-11-22",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123377273562857509",
@@ -1630,8 +1798,8 @@
     "added": "2026-11-22",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123423551386689762",
@@ -1663,8 +1831,8 @@
     "added": "2026-11-22",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "web-fc6adbadd79d",
@@ -1695,8 +1863,8 @@
     "added": "2026-11-22",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123362967286673791",

@@ -1,5 +1,5 @@
 {
-  "total": 70,
+  "total": 80,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -7,14 +7,18 @@
       "key": "kinetic_typography",
       "name": "文字動態",
       "nameEn": "Kinetic Typography",
-      "count": 7,
+      "count": 9,
       "subcategories": [
         {
-          "name": "大字排版",
-          "count": 4
+          "name": "字卡排版",
+          "count": 6
         },
         {
-          "name": "字卡排版",
+          "name": "大字排版",
+          "count": 5
+        },
+        {
+          "name": "逐字出現",
           "count": 4
         },
         {
@@ -22,15 +26,11 @@
           "count": 3
         },
         {
-          "name": "逐字出現",
-          "count": 2
+          "name": "圖形聚合",
+          "count": 3
         },
         {
           "name": "節目片頭",
-          "count": 2
-        },
-        {
-          "name": "圖形聚合",
           "count": 2
         },
         {
@@ -72,6 +72,10 @@
         {
           "name": "動態拼貼",
           "count": 1
+        },
+        {
+          "name": "漸層流動",
+          "count": 1
         }
       ]
     },
@@ -79,11 +83,11 @@
       "key": "logo_reveal",
       "name": "Logo 演繹",
       "nameEn": "Logo Reveal",
-      "count": 8,
+      "count": 9,
       "subcategories": [
         {
           "name": "形狀變形",
-          "count": 6
+          "count": 7
         },
         {
           "name": "圖形聚合",
@@ -91,6 +95,10 @@
         },
         {
           "name": "節目片頭",
+          "count": 3
+        },
+        {
+          "name": "品牌 logo 動畫",
           "count": 3
         },
         {
@@ -118,10 +126,6 @@
           "count": 2
         },
         {
-          "name": "品牌 logo 動畫",
-          "count": 2
-        },
-        {
           "name": "故障風",
           "count": 1
         },
@@ -131,6 +135,14 @@
         },
         {
           "name": "圓形動畫",
+          "count": 1
+        },
+        {
+          "name": "遮罩轉場",
+          "count": 1
+        },
+        {
+          "name": "混合媒材",
           "count": 1
         }
       ]
@@ -195,11 +207,11 @@
       "key": "data_visualization",
       "name": "資料視覺化",
       "nameEn": "Data Visualization",
-      "count": 2,
+      "count": 3,
       "subcategories": [
         {
           "name": "資訊圖表",
-          "count": 2
+          "count": 3
         },
         {
           "name": "3D 翻轉",
@@ -220,6 +232,14 @@
         {
           "name": "圖形聚合",
           "count": 1
+        },
+        {
+          "name": "網頁 hero 動畫",
+          "count": 1
+        },
+        {
+          "name": "產品介紹",
+          "count": 1
         }
       ]
     },
@@ -227,7 +247,7 @@
       "key": "geometric_abstract",
       "name": "幾何抽象",
       "nameEn": "Geometric / Abstract",
-      "count": 7,
+      "count": 8,
       "subcategories": [
         {
           "name": "形狀變形",
@@ -246,7 +266,15 @@
           "count": 2
         },
         {
+          "name": "材質光影",
+          "count": 2
+        },
+        {
           "name": "快節奏剪輯",
+          "count": 2
+        },
+        {
+          "name": "迴圈動畫",
           "count": 2
         },
         {
@@ -258,10 +286,6 @@
           "count": 1
         },
         {
-          "name": "材質光影",
-          "count": 1
-        },
-        {
           "name": "漸層流動",
           "count": 1
         },
@@ -270,15 +294,15 @@
           "count": 1
         },
         {
-          "name": "迴圈動畫",
-          "count": 1
-        },
-        {
           "name": "產品展示",
           "count": 1
         },
         {
           "name": "圖形聚合",
+          "count": 1
+        },
+        {
+          "name": "網頁 hero 動畫",
           "count": 1
         }
       ]
@@ -319,19 +343,19 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 22,
+      "count": 24,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 19
+          "count": 21
         },
         {
           "name": "鏡頭運動",
-          "count": 12
+          "count": 13
         },
         {
           "name": "產品展示",
-          "count": 9
+          "count": 10
         },
         {
           "name": "3D 翻轉",
@@ -343,7 +367,7 @@
         },
         {
           "name": "形狀變形",
-          "count": 4
+          "count": 5
         },
         {
           "name": "圖形聚合",
@@ -396,6 +420,18 @@
         {
           "name": "生長動畫",
           "count": 1
+        },
+        {
+          "name": "3D翻轉",
+          "count": 1
+        },
+        {
+          "name": "科技感",
+          "count": 1
+        },
+        {
+          "name": "產品介紹",
+          "count": 1
         }
       ]
     },
@@ -446,11 +482,11 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 13,
+      "count": 16,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 13
+          "count": 16
         },
         {
           "name": "快節奏剪輯",
@@ -470,14 +506,26 @@
         },
         {
           "name": "角色動作",
-          "count": 2
+          "count": 3
         },
         {
           "name": "手繪風",
+          "count": 3
+        },
+        {
+          "name": "扁平圖形",
           "count": 2
         },
         {
           "name": "插畫場景",
+          "count": 2
+        },
+        {
+          "name": "混合媒材",
+          "count": 2
+        },
+        {
+          "name": "動態拼貼",
           "count": 2
         },
         {
@@ -493,10 +541,6 @@
           "count": 1
         },
         {
-          "name": "扁平圖形",
-          "count": 1
-        },
-        {
           "name": "圖形聚合",
           "count": 1
         },
@@ -505,15 +549,15 @@
           "count": 1
         },
         {
-          "name": "混合媒材",
-          "count": 1
-        },
-        {
-          "name": "動態拼貼",
-          "count": 1
-        },
-        {
           "name": "3D 翻轉",
+          "count": 1
+        },
+        {
+          "name": "產品介紹",
+          "count": 1
+        },
+        {
+          "name": "說明動畫",
           "count": 1
         }
       ]
