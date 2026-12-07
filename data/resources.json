@@ -1,5 +1,134 @@
 [
   {
+    "id": "x-2128791425991283131",
+    "type": "工具/腳本",
+    "title": "MikuDanceStudio：開源的 MMD 3D 舞蹈動畫工作室（Windows）",
+    "summary": "以 MikuMikuDance 為基礎的開源動畫軟體：載入 PMD/PMX 模型，編骨架與表情軌，帶物理即時預覽；鏡頭、燈光、自陰影、配件共用一條時間軸，可讀寫 VMD 動作、匯出 VPD 姿勢、放 WAV、錄 AVI，內建 MikuMikuEffect，介面有英文與日文。",
+    "details": [],
+    "software": [
+      "MikuMikuDance"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "免費",
+    "caveats": [
+      "只支援 Windows",
+      "GitHub 約 151 星、MIT 授權，仍在積極更新（12/07 有推送），屬早期專案",
+      "dextune 是轉介不是作者；回覆內容這次沒讀到"
+    ],
+    "postUrl": "https://x.com/dextune/status/2128791425991283131",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/jstzwj/MikuDanceStudio"
+    ],
+    "likes": 1170,
+    "bookmarks": 1096,
+    "image": "res-x-2128791425991283131.jpg",
+    "added": "2026-12-07",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2129139715790049609",
+    "type": "插件",
+    "title": "PoseBridge：Blender 免費外掛，用 NVIDIA MotionBricks 在關鍵姿勢之間自動補動作",
+    "summary": "只要擺好幾個關鍵姿勢，外掛用 NVIDIA MotionBricks 模型在本機自動補出中間的動作，再一鍵重定向到 Mixamo 或 Rigify 骨架。作者示範只擺 10 個關鍵姿勢，全程用 CPU 跑、不花 AI 費用。",
+    "details": [],
+    "software": [
+      "Blender"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "不明",
+    "caveats": [
+      "Gumroad 頁面寫「Free」，但同時顯示自由定價 $5+，下載前先確認結帳頁能不能填 0",
+      "個人作者的外掛，貼文沒寫支援的 Blender 版本；回覆內容這次沒讀到"
+    ],
+    "postUrl": "https://x.com/Atomic0111/status/2129139715790049609",
+    "author": "@Atomic0111",
+    "credit": [],
+    "links": [
+      "https://atomic1111.gumroad.com/l/posebridge",
+      "https://x.com/Atomic0111/status/2129090117851594869"
+    ],
+    "likes": 529,
+    "bookmarks": 663,
+    "image": "res-x-2129139715790049609.jpg",
+    "added": "2026-12-07",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2128798974157193306",
+    "type": "工具/腳本",
+    "title": "Repaint123：一張圖約 2 分鐘生成帶貼圖的 3D 模型（開源）",
+    "summary": "北大團隊的 ECCV 2024 開源專案：先用 Gaussian Splatting 建出幾何，再用 Stable Diffusion 逐步重繪網格貼圖，讓各角度和參考圖一致；會自動去背置中，可匯出 OBJ／GLB，或直接輸出轉台影片。",
+    "details": [],
+    "software": [
+      "Python",
+      "Stable Diffusion"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "是研究用程式碼（2024 年論文），最後更新 2026-04，需要自己架 Python／CUDA 環境",
+      "需要 NVIDIA 顯卡（貼文沒寫最低 VRAM）",
+      "dextune 是轉介不是作者；回覆內容這次沒讀到"
+    ],
+    "postUrl": "https://x.com/dextune/status/2128798974157193306",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/PKU-YuanGroup/repaint123"
+    ],
+    "likes": 415,
+    "bookmarks": 506,
+    "image": "res-x-2128798974157193306.jpg",
+    "added": "2026-12-07",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2129714017442967946",
+    "type": "新聞/發布",
+    "title": "LichtFeld Studio：開源 3D Gaussian Splat 軟體示範即時 LiDAR SLAM 建 500 萬點 splat",
+    "summary": "作者示範在開源的 LichtFeld Studio 裡，把即時 LiDAR＋慣性 SLAM 資料直接建成約 500 萬個 splat 的寫實 3D Gaussian Splat 場景，全程在單張 GPU 本機跑。LichtFeld Studio 本身可訓練、檢視、編輯、自動化並匯出 3DGS 場景。",
+    "details": [],
+    "software": [
+      "LichtFeld Studio"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "要自備 LiDAR 掃描設備才能重現這段示範；一般用途是拿照片訓練 splat",
+      "GPL-3.0 授權；作者把連結放在留言，這次沒讀回覆，GitHub 連結是我依專案名稱查到的官方倉庫（約 4,100 星）",
+      "貼文開頭『XGRIDS is cooked』是對商業掃描產品的比較口吻，效果以實測為準"
+    ],
+    "postUrl": "https://x.com/janusch_patas/status/2129714017442967946",
+    "author": "@janusch_patas",
+    "credit": [],
+    "links": [
+      "https://github.com/MrNeRF/LichtFeld-Studio"
+    ],
+    "likes": 371,
+    "bookmarks": 301,
+    "image": "res-x-2129714017442967946.jpg",
+    "added": "2026-12-07",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2128476776074768684",
     "type": "作品分享",
     "title": "akella Codevember 2026 #24「Nest」：Three.js 程序化森林（362KB、500 萬三角面）",
@@ -461,8 +590,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126715239609889255",
@@ -495,8 +624,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126707694241517595",
@@ -529,8 +658,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126679302611837191",
@@ -562,8 +691,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2126390605810933796",
@@ -1031,8 +1160,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125683741590999321",
@@ -1060,8 +1189,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125242787478257794",
@@ -1094,8 +1223,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125175096323260773",
@@ -1127,8 +1256,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125197749364600927",
@@ -1161,8 +1290,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2124858003341894039",
@@ -1666,8 +1795,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123748194441933013",
@@ -1700,8 +1829,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2124599056617877950",
@@ -1731,8 +1860,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2123410151357178078",

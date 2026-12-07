@@ -1,5 +1,5 @@
 {
-  "total": 80,
+  "total": 85,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -7,11 +7,11 @@
       "key": "kinetic_typography",
       "name": "文字動態",
       "nameEn": "Kinetic Typography",
-      "count": 9,
+      "count": 10,
       "subcategories": [
         {
           "name": "字卡排版",
-          "count": 6
+          "count": 7
         },
         {
           "name": "大字排版",
@@ -19,7 +19,7 @@
         },
         {
           "name": "逐字出現",
-          "count": 4
+          "count": 5
         },
         {
           "name": "形狀變形",
@@ -247,7 +247,7 @@
       "key": "geometric_abstract",
       "name": "幾何抽象",
       "nameEn": "Geometric / Abstract",
-      "count": 8,
+      "count": 9,
       "subcategories": [
         {
           "name": "形狀變形",
@@ -262,19 +262,19 @@
           "count": 3
         },
         {
+          "name": "材質光影",
+          "count": 3
+        },
+        {
+          "name": "迴圈動畫",
+          "count": 3
+        },
+        {
           "name": "陣列重複",
           "count": 2
         },
         {
-          "name": "材質光影",
-          "count": 2
-        },
-        {
           "name": "快節奏剪輯",
-          "count": 2
-        },
-        {
-          "name": "迴圈動畫",
           "count": 2
         },
         {
@@ -303,6 +303,10 @@
         },
         {
           "name": "網頁 hero 動畫",
+          "count": 1
+        },
+        {
+          "name": "科技感",
           "count": 1
         }
       ]
@@ -343,11 +347,11 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 24,
+      "count": 25,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 21
+          "count": 22
         },
         {
           "name": "鏡頭運動",
@@ -355,7 +359,7 @@
         },
         {
           "name": "產品展示",
-          "count": 10
+          "count": 11
         },
         {
           "name": "3D 翻轉",
@@ -387,6 +391,10 @@
         },
         {
           "name": "角色動作",
+          "count": 2
+        },
+        {
+          "name": "科技感",
           "count": 2
         },
         {
@@ -426,10 +434,6 @@
           "count": 1
         },
         {
-          "name": "科技感",
-          "count": 1
-        },
-        {
           "name": "產品介紹",
           "count": 1
         }
@@ -446,22 +450,22 @@
       "key": "character_illustration",
       "name": "角色 / 插畫動畫",
       "nameEn": "Character / Illustration",
-      "count": 5,
+      "count": 7,
       "subcategories": [
         {
           "name": "角色動作",
-          "count": 5
+          "count": 7
         },
         {
           "name": "插畫場景",
-          "count": 4
-        },
-        {
-          "name": "手繪風",
-          "count": 2
+          "count": 5
         },
         {
           "name": "扁平圖形",
+          "count": 3
+        },
+        {
+          "name": "手繪風",
           "count": 2
         },
         {
@@ -474,6 +478,14 @@
         },
         {
           "name": "3D 翻轉",
+          "count": 1
+        },
+        {
+          "name": "材質光影",
+          "count": 1
+        },
+        {
+          "name": "迴圈動畫",
           "count": 1
         }
       ]
