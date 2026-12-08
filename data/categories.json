@@ -1,5 +1,5 @@
 {
-  "total": 85,
+  "total": 90,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -7,31 +7,31 @@
       "key": "kinetic_typography",
       "name": "文字動態",
       "nameEn": "Kinetic Typography",
-      "count": 10,
+      "count": 11,
       "subcategories": [
         {
           "name": "字卡排版",
-          "count": 7
+          "count": 8
+        },
+        {
+          "name": "逐字出現",
+          "count": 6
         },
         {
           "name": "大字排版",
           "count": 5
         },
         {
-          "name": "逐字出現",
-          "count": 5
+          "name": "形狀變形",
+          "count": 4
         },
         {
-          "name": "形狀變形",
+          "name": "節目片頭",
           "count": 3
         },
         {
           "name": "圖形聚合",
           "count": 3
-        },
-        {
-          "name": "節目片頭",
-          "count": 2
         },
         {
           "name": "標題字卡",
@@ -247,7 +247,7 @@
       "key": "geometric_abstract",
       "name": "幾何抽象",
       "nameEn": "Geometric / Abstract",
-      "count": 9,
+      "count": 10,
       "subcategories": [
         {
           "name": "形狀變形",
@@ -259,11 +259,11 @@
         },
         {
           "name": "扁平圖形",
-          "count": 3
+          "count": 4
         },
         {
           "name": "材質光影",
-          "count": 3
+          "count": 4
         },
         {
           "name": "迴圈動畫",
@@ -307,6 +307,14 @@
         },
         {
           "name": "科技感",
+          "count": 1
+        },
+        {
+          "name": "光效",
+          "count": 1
+        },
+        {
+          "name": "大字排版",
           "count": 1
         }
       ]
@@ -450,11 +458,11 @@
       "key": "character_illustration",
       "name": "角色 / 插畫動畫",
       "nameEn": "Character / Illustration",
-      "count": 7,
+      "count": 8,
       "subcategories": [
         {
           "name": "角色動作",
-          "count": 7
+          "count": 8
         },
         {
           "name": "插畫場景",
@@ -487,6 +495,18 @@
         {
           "name": "迴圈動畫",
           "count": 1
+        },
+        {
+          "name": "形狀變形",
+          "count": 1
+        },
+        {
+          "name": "漸層流動",
+          "count": 1
+        },
+        {
+          "name": "節目片頭",
+          "count": 1
         }
       ]
     },
@@ -494,11 +514,11 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 16,
+      "count": 18,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 16
+          "count": 18
         },
         {
           "name": "快節奏剪輯",
@@ -506,11 +526,11 @@
         },
         {
           "name": "鏡頭運動",
-          "count": 5
+          "count": 6
         },
         {
           "name": "材質光影",
-          "count": 5
+          "count": 6
         },
         {
           "name": "形狀變形",
@@ -525,6 +545,10 @@
           "count": 3
         },
         {
+          "name": "動態拼貼",
+          "count": 3
+        },
+        {
           "name": "扁平圖形",
           "count": 2
         },
@@ -534,10 +558,6 @@
         },
         {
           "name": "混合媒材",
-          "count": 2
-        },
-        {
-          "name": "動態拼貼",
           "count": 2
         },
         {
@@ -570,6 +590,14 @@
         },
         {
           "name": "說明動畫",
+          "count": 1
+        },
+        {
+          "name": "光效",
+          "count": 1
+        },
+        {
+          "name": "科技感",
           "count": 1
         }
       ]
