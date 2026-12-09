@@ -1,5 +1,141 @@
 [
   {
+    "id": "x-2129516214187610160",
+    "type": "工具/腳本",
+    "title": "SmartImposter WebGPU：瀏覽器裡畫整片森林與樹影（Rust/WASM）",
+    "summary": "用 Rust/WebAssembly＋WebGPU 寫的森林渲染器，可在瀏覽器裡畫上百萬棵樹：各距離層共用一個 G-buffer、深度緩衝與光照 pass，不需要光追硬體也能有樹影，並用樹冠模型模擬光穿過森林。可參考大量植被的 impostor 做法，用在 3D 網頁或即時場景。",
+    "details": [],
+    "software": [
+      "WebGPU",
+      "Rust",
+      "WebAssembly"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "示範只支援桌機有 WebGPU 的瀏覽器，要下載 420–730 MB",
+      "MIT 授權，GitHub 約 115 星；是技術示範，不是 AE／Blender 外掛",
+      "@dextune 是監看帳號（門檻 50 讚），這次沒讀回覆"
+    ],
+    "postUrl": "https://x.com/dextune/status/2129516214187610160",
+    "author": "@dextune",
+    "credit": [
+      "原作：SamG-Coder（GitHub）"
+    ],
+    "links": [
+      "https://github.com/SamG-Coder/SmartImposter-WebGPU"
+    ],
+    "likes": 214,
+    "bookmarks": 272,
+    "image": "res-x-2129516214187610160.jpg",
+    "added": "2026-12-09",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2129759578246238487",
+    "type": "工具/腳本",
+    "title": "Gaussian Splat Lite 2.0：Three.js 的開源 WebGPU 高斯潑濺渲染器（Bubble Portals 示範）",
+    "summary": "Gaussian Splat Lite 是給 Three.js 用的開源 3DGS 渲染器（WebGPU／WebGL2），可讀 PLY、SPZ，並支援 SOG、RAD、LCC2 的 LOD 串流，附 Node.js 轉檔工具。這則示範即將推出的 2.0 版 shader modifiers：程序化產生 splat、每顆 splat 的物理效果，以及可以看進另一個場景的「泡泡傳送門」。適合把掃描場景做成網頁互動或動態轉場。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU",
+      "Gaussian Splatting"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "示範的 shader modifiers 屬於「即將推出」的 2.0 版，目前是 preview 網站，正式版功能可能會變",
+      "GitHub 倉庫 WilliamLiu-1997/Gaussian-Splat-Lite（Apache-2.0，約 575 星）由示範網站連過去；@lyzzz97 與倉庫作者是否同一人沒有確認",
+      "6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/lyzzz97/status/2129759578246238487",
+    "author": "@lyzzz97",
+    "credit": [],
+    "links": [
+      "https://gaussian-splat-lite-preview.vercel.app/examples/#bubble-portals",
+      "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+      "https://gaussian-splat-lite.vercel.app/"
+    ],
+    "likes": 395,
+    "bookmarks": 244,
+    "image": "res-x-2129759578246238487.jpg",
+    "added": "2026-12-09",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2130313029870891341",
+    "type": "新聞/發布",
+    "title": "Blender 5.3.1 修正版：修了 5.3 初版 67 個問題",
+    "summary": "Blender 官方發布 5.3.1 corrective release，修正 5.3 初版發現的 67 個問題，官方強烈建議已升級 5.3 的人更新。做動態設計若已在用 5.3（幾何節點、EEVEE 等），建議直接換成 5.3.1 再開專案。",
+    "details": [],
+    "software": [
+      "Blender"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "只是錯誤修正版，沒有新功能；修了哪些問題要看官方 changelog",
+      "6 次搜尋額度用完，沒讀回覆；@Blender 是監看帳號（門檻 50 讚）"
+    ],
+    "postUrl": "https://x.com/Blender/status/2130313029870891341",
+    "author": "@Blender",
+    "credit": [],
+    "links": [
+      "https://developer.blender.org/docs/release_notes/5.3/corrective_releases/",
+      "https://www.blender.org/download/"
+    ],
+    "likes": 1526,
+    "bookmarks": 210,
+    "image": "res-x-2130313029870891341.jpg",
+    "added": "2026-12-09",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2129646305467379777",
+    "type": "作品分享",
+    "title": "Anamorph：Three.js 光線步進體積雲＋紀念碑谷風格小世界（Codevember 2026 第 26 天）",
+    "summary": "Yuri Artiukh（@akella）Codevember 2026 第 26 天作品：用 Three.js＋raymarching 做出體積雲，畫面裡一個小人在《紀念碑谷》風格的錯視建築間行走。有可直接在瀏覽器開的線上示範，適合參考體積雲、錯視（anamorphic）構圖與柔和配色，做 3D 網頁或錄成動態素材。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "GLSL"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "是作品示範，貼文沒附原始碼連結；體積雲 raymarching 很吃 GPU，手機或內顯可能會卡",
+      "6 次搜尋額度用完，沒讀回覆；@akella 是監看帳號（門檻 50 讚）"
+    ],
+    "postUrl": "https://x.com/akella/status/2129646305467379777",
+    "author": "@akella",
+    "credit": [],
+    "links": [
+      "https://akella.github.io/codevember-2026/26/"
+    ],
+    "likes": 297,
+    "bookmarks": 159,
+    "image": "res-x-2129646305467379777.jpg",
+    "added": "2026-12-09",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2129935394628378992",
     "type": "工具/腳本",
     "title": "H3 Image to Splat：ComfyUI 一鍵把單張圖變成 3D Gaussian Splat",
@@ -472,8 +608,8 @@
     "added": "2026-12-04",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128720807044255851",
@@ -504,8 +640,8 @@
     "added": "2026-12-04",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128731027623268860",
@@ -538,8 +674,8 @@
     "added": "2026-12-04",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128368640739176768",
@@ -574,8 +710,8 @@
     "added": "2026-12-04",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128166824932229432",
@@ -993,8 +1129,8 @@
     "added": "2026-11-29",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125970017896501568",
@@ -1027,8 +1163,8 @@
     "added": "2026-11-29",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2126050862237638725",
@@ -1061,8 +1197,8 @@
     "added": "2026-11-29",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2126028221850542511",
@@ -1094,8 +1230,8 @@
     "added": "2026-11-29",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125567678152872165",

@@ -13,11 +13,15 @@
       "role": "clips",
       "index": 1,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-      "imageCount": 15,
-      "itemCount": 15,
+      "imageCount": 14,
+      "itemCount": 14,
       "assetNaming": "mapped — see data/page/asset-map.json; cannot add new asset names (20/20 full)",
-      "analyzedOnOrAfter": "2026-12-06",
+      "analyzedOnOrAfter": "2026-12-07",
       "clipIds": [
+        "20261209-d7aa940c",
+        "20261209-a25ef7da",
+        "20261209-277d3b28",
+        "20261209-1cbdeffe",
         "20261208-e0619aa0",
         "20261208-c2151807",
         "20261208-a05b6077",
@@ -27,12 +31,7 @@
         "20261207-7241593b",
         "20261207-59e447b2",
         "20261207-59b35888",
-        "20261207-3eeadcd6",
-        "20261206-df6d68b3",
-        "20261206-b97c95e0",
-        "20261206-a0cfb564",
-        "20261206-87fde57e",
-        "20261206-601954a5"
+        "20261207-3eeadcd6"
       ]
     },
     {
@@ -41,12 +40,17 @@
       "role": "clips",
       "index": 2,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-      "imageCount": 14,
-      "itemCount": 14,
+      "imageCount": 15,
+      "itemCount": 15,
       "assetNaming": "mapped since 2026-11-28 — see asset-map.json page2 (names reused from clips moved to page 3)",
-      "analyzedOnOrAfter": "2026-12-03",
-      "analyzedBefore": "2026-12-06",
+      "analyzedOnOrAfter": "2026-12-04",
+      "analyzedBefore": "2026-12-07",
       "clipIds": [
+        "20261206-df6d68b3",
+        "20261206-b97c95e0",
+        "20261206-a0cfb564",
+        "20261206-87fde57e",
+        "20261206-601954a5",
         "20261205-ff355aef",
         "20261205-a96c66d3",
         "20261205-552e9988",
@@ -56,11 +60,7 @@
         "20261204-9495b018",
         "20261204-73eef4ad",
         "20261204-6ea6b461",
-        "20261204-5d1be0a6",
-        "20261203-cf514bfa",
-        "20261203-c391f063",
-        "20261203-9e7828ae",
-        "20261203-41a4bdcc"
+        "20261204-5d1be0a6"
       ]
     },
     {
@@ -69,12 +69,16 @@
       "role": "clips",
       "index": 3,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/44110a26-1958-43a2-8e55-f6d852e73699",
-      "imageCount": 15,
-      "itemCount": 15,
+      "imageCount": 14,
+      "itemCount": 14,
       "assetNaming": "clip-<shortid>.jpg or .gif",
-      "analyzedOnOrAfter": "2026-11-30",
-      "analyzedBefore": "2026-12-03",
+      "analyzedOnOrAfter": "2026-12-01",
+      "analyzedBefore": "2026-12-04",
       "clipIds": [
+        "20261203-cf514bfa",
+        "20261203-c391f063",
+        "20261203-9e7828ae",
+        "20261203-41a4bdcc",
         "20261202-8acf3e25",
         "20261202-80aa533f",
         "20261202-7ff561ee",
@@ -84,12 +88,7 @@
         "20261201-eaaf71d0",
         "20261201-b9bcb82e",
         "20261201-422ec15f",
-        "20261201-3dae6421",
-        "20261130-f32e5c1a",
-        "20261130-eca6ce2f",
-        "20261130-cfdd5a96",
-        "20261130-8b765f90",
-        "20261130-630b260e"
+        "20261201-3dae6421"
       ]
     },
     {
@@ -101,9 +100,14 @@
       "assetNaming": "mapped since 2026-12-04 — see asset-map.json page4",
       "itemCount": 15,
       "imageCount": 15,
-      "analyzedOnOrAfter": "2026-11-27",
-      "analyzedBefore": "2026-11-30",
+      "analyzedOnOrAfter": "2026-11-28",
+      "analyzedBefore": "2026-12-01",
       "clipIds": [
+        "20261130-f32e5c1a",
+        "20261130-eca6ce2f",
+        "20261130-cfdd5a96",
+        "20261130-8b765f90",
+        "20261130-630b260e",
         "20261129-bb694866",
         "20261129-99fc3653",
         "20261129-4d022117",
@@ -113,12 +117,7 @@
         "20261128-4de582b9",
         "20261128-2496b9f5",
         "20261128-1e768f85",
-        "20261128-1222817a",
-        "20261127-bfeb154a",
-        "20261127-a9780f46",
-        "20261127-86b5c12b",
-        "20261127-856985c1",
-        "20261127-24862039"
+        "20261128-1222817a"
       ]
     },
     {
@@ -128,11 +127,16 @@
       "index": 5,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/155ef52a-6e2a-4e82-9473-ee8b398721ab",
       "assetNaming": "clip-<shortid>.jpg or .gif",
-      "itemCount": 13,
-      "imageCount": 13,
+      "itemCount": 18,
+      "imageCount": 18,
       "analyzedOnOrAfter": "2026-11-24",
-      "analyzedBefore": "2026-11-27",
+      "analyzedBefore": "2026-11-28",
       "clipIds": [
+        "20261127-bfeb154a",
+        "20261127-a9780f46",
+        "20261127-86b5c12b",
+        "20261127-856985c1",
+        "20261127-24862039",
         "20261126-e7cb1e14",
         "20261126-6c304d2b",
         "20261126-6b706d9b",
@@ -188,8 +192,12 @@
       "imageCount": 17,
       "itemCount": 17,
       "assetNaming": "res-<resource_id>.jpg，但此頁資產名額已滿 20：新圖只能覆寫 asset-map.json 的 tools_page 對應或可回收檔名",
-      "addedOnOrAfter": "2026-12-04",
+      "addedOnOrAfter": "2026-12-05",
       "resourceIds": [
+        "x-2129516214187610160",
+        "x-2129759578246238487",
+        "x-2130313029870891341",
+        "x-2129646305467379777",
         "x-2129935394628378992",
         "x-2130026209698337095",
         "x-2129176457549058230",
@@ -202,11 +210,7 @@
         "x-2128429036737282090",
         "x-2128444142124695660",
         "x-2128950005285163469",
-        "x-2128672793286123701",
-        "x-2128244863556821147",
-        "x-2128720807044255851",
-        "x-2128731027623268860",
-        "x-2128368640739176768"
+        "x-2128672793286123701"
       ]
     },
     {
@@ -218,9 +222,13 @@
       "assetNaming": "res-<resource_id>.jpg，2026-11-28 起部分資源改用從第 3 頁移走資源空出的檔名（見 asset-map.json tools_page2）",
       "imageCount": 16,
       "itemCount": 16,
-      "addedOnOrAfter": "2026-11-29",
-      "addedBefore": "2026-12-04",
+      "addedOnOrAfter": "2026-11-30",
+      "addedBefore": "2026-12-05",
       "resourceIds": [
+        "x-2128244863556821147",
+        "x-2128720807044255851",
+        "x-2128731027623268860",
+        "x-2128368640739176768",
         "x-2128166824932229432",
         "x-2127467433858617355",
         "x-2127779211922301056",
@@ -232,11 +240,7 @@
         "x-2126390605810933796",
         "x-2127076906780532782",
         "x-2126273322778493068",
-        "x-2126441710268084325",
-        "x-2125986689978122728",
-        "x-2125970017896501568",
-        "x-2126050862237638725",
-        "x-2126028221850542511"
+        "x-2126441710268084325"
       ]
     },
     {
@@ -245,12 +249,16 @@
       "role": "resources",
       "index": 3,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/4367330f-e9ed-47db-8564-d9504a7e2327",
-      "imageCount": 14,
-      "itemCount": 14,
+      "imageCount": 18,
+      "itemCount": 18,
       "assetNaming": "res-<resource_id>.jpg",
       "addedOnOrAfter": "2026-11-26",
-      "addedBefore": "2026-11-29",
+      "addedBefore": "2026-11-30",
       "resourceIds": [
+        "x-2125986689978122728",
+        "x-2125970017896501568",
+        "x-2126050862237638725",
+        "x-2126028221850542511",
         "x-2125567678152872165",
         "x-2126133911755628838",
         "x-2125913091439497243",
@@ -306,9 +314,9 @@
       "index": 5,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/8f28c597-af75-4ab0-a0df-a7d37620956b",
       "assetNaming": "res-<resource_id>.jpg（12/08 新開）",
-      "addedBefore": "2026-11-22",
       "itemCount": 15,
       "imageCount": 7,
+      "addedBefore": "2026-11-22",
       "resourceIds": [
         "x-2123362967286673791",
         "x-2123674493541646397",

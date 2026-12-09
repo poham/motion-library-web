@@ -1,5 +1,5 @@
 {
-  "total": 90,
+  "total": 94,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -355,19 +355,19 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 25,
+      "count": 26,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 22
+          "count": 23
         },
         {
           "name": "鏡頭運動",
-          "count": 13
+          "count": 14
         },
         {
           "name": "產品展示",
-          "count": 11
+          "count": 12
         },
         {
           "name": "3D 翻轉",
@@ -402,6 +402,10 @@
           "count": 2
         },
         {
+          "name": "光效",
+          "count": 2
+        },
+        {
           "name": "科技感",
           "count": 2
         },
@@ -423,10 +427,6 @@
         },
         {
           "name": "粒子流",
-          "count": 1
-        },
-        {
-          "name": "光效",
           "count": 1
         },
         {
@@ -514,39 +514,43 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 18,
+      "count": 21,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 18
+          "count": 21
         },
         {
           "name": "快節奏剪輯",
-          "count": 7
+          "count": 8
         },
         {
           "name": "鏡頭運動",
-          "count": 6
+          "count": 7
         },
         {
           "name": "材質光影",
-          "count": 6
+          "count": 7
         },
         {
           "name": "形狀變形",
-          "count": 4
+          "count": 5
         },
         {
           "name": "角色動作",
-          "count": 3
+          "count": 4
+        },
+        {
+          "name": "動態拼貼",
+          "count": 4
         },
         {
           "name": "手繪風",
           "count": 3
         },
         {
-          "name": "動態拼貼",
-          "count": 3
+          "name": "故障風",
+          "count": 2
         },
         {
           "name": "扁平圖形",
@@ -561,15 +565,15 @@
           "count": 2
         },
         {
+          "name": "科技感",
+          "count": 2
+        },
+        {
           "name": "遮罩轉場",
           "count": 1
         },
         {
           "name": "大字排版",
-          "count": 1
-        },
-        {
-          "name": "故障風",
           "count": 1
         },
         {
@@ -597,7 +601,7 @@
           "count": 1
         },
         {
-          "name": "科技感",
+          "name": "環境意象",
           "count": 1
         }
       ]

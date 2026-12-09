@@ -1,5 +1,586 @@
 [
   {
+    "id": "20261209-d7aa940c",
+    "title": "WWF - In Hot Water",
+    "url": "https://vimeo.com/1028875237",
+    "site": "Vimeo",
+    "author": "NOMINT",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "熱感應風格人影在夜海中奔跑與潛水",
+    "summary": "一個白色人影在深夜的海面上奔跑跳躍，周圍伴隨熱感應風格的魚群與海洋生物，呈現夢幻且具環保寓意的動態影像。",
+    "bestFor": "最適合用於營造神祕、藝術感及環保永續主題的動態影像片頭。",
+    "avoid": "風格偏向沉靜詭譎，不適合快節奏的商業促銷或歡樂調性的影片。",
+    "style": [
+      "2.5D",
+      "Character Animation",
+      "Experimental",
+      "Thermal Imaging",
+      "Surreal",
+      "Minimalist",
+      "Glow Effect"
+    ],
+    "tags": [
+      "thermal-imaging",
+      "character-animation",
+      "surreal",
+      "marine-life",
+      "glowing-effect",
+      "looping-animation",
+      "atmospheric",
+      "environmental"
+    ],
+    "palette": [
+      {
+        "hex": "#1a0f40",
+        "role": "background"
+      },
+      {
+        "hex": "#ffeedd",
+        "role": "primary"
+      },
+      {
+        "hex": "#ff5500",
+        "role": "accent"
+      },
+      {
+        "hex": "#00ffff",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s - 4.5s",
+        "curve": "linear",
+        "evidence": "Constant running speed with steady horizontal movement across the screen."
+      },
+      {
+        "segment": "5.0s - 6.0s",
+        "curve": "ease-in-out",
+        "evidence": "Character slowly accelerates into the dive, curving downwards smoothly."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Figure starts running on the pier"
+      },
+      {
+        "t": 5.0,
+        "event": "Figure pauses and dives into the water"
+      },
+      {
+        "t": 8.0,
+        "event": "Fish disperse outward as figure sinks"
+      }
+    ],
+    "ae": {
+      "approach": "Layered 2.5D comp with animated puppet pins on character, glow effects, and particle systems for fish scattering.",
+      "plugins": [
+        "Trapcode Particular",
+        "Deep Glow"
+      ],
+      "nativeAlternative": "Use AE built-in Particle World and Glow effect with pre-composed shape layers."
+    },
+    "three": {
+      "approach": "Instanced meshes for fish swimming along a spline curve with custom thermal shader material.",
+      "keyApis": [
+        "THREE.InstancedMesh",
+        "THREE.ShaderMaterial",
+        "THREE.CatmullRomCurve3"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "12 秒內的敘事節奏完整，神祕的視覺風格極具吸引力，非常適合當作紀錄片或藝術短片的片頭。",
+        "adaptation": "可依影片主題調整色彩搭配，並在結尾處淡入片名文字。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "獨特的熱感應視覺與環保意象，能有效吸引觀眾目光並傳達強烈的品牌理念。",
+        "adaptation": "縮短至 6 秒版本，並在畫面末端加入品牌 logo 與核心標語。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "沉浸感強烈，適合用於強調永續發展或海洋保育主題的網站首頁背景。",
+        "adaptation": "改為無限循環的 WebGL 動畫，移除過於複雜的轉場鏡頭。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "作為環保議題或氣候變遷簡報的過場視覺，能營造深刻的情緒氛圍。",
+        "adaptation": "擷取精華 5 秒片段，並降低背景對比以利疊加文字。"
+      }
+    ],
+    "videoPromptEn": "A wide cinematic shot of a glowing white human figure running across a dark pier over a deep blue nocturnal sea, rendered in a thermal imaging style with orange and neon highlights. The character dives into the water, surrounded by swarming glowing fish that scatter outward. Surreal atmosphere, smooth snappy ease-out motion, 12 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "寬景電影鏡頭，一個發光的白色人影在深藍色夜海的木棧道上奔跑，採用帶有橘色與霓虹亮點的熱感應風格渲染。角色躍入水中，周圍環繞著向外散開的發光魚群。超現實氛圍，流暢且俐落的緩動效果，12秒，16:9比例。",
+    "analyzedDate": "2026-12-09",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "節目片頭",
+      "材質光影",
+      "角色動作",
+      "環境意象"
+    ],
+    "gif": null,
+    "durationSec": 12,
+    "media": "image",
+    "image": "20261209-d7aa940c.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://vimeo.com/1028875237",
+    "videoUrl": "https://player.vimeo.com/video/1028875237",
+    "segmentUrl": "https://vimeo.com/1028875237#t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 12.0,
+      "reason": "此段完整展現了角色奔跑、起跳與潛入水中的核心動作與獨特的熱感應視覺風格。"
+    },
+    "channel": "NOMINT",
+    "platform": "vimeo",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261209-a25ef7da",
+    "title": "Creativity Explained - What is Layout? With Nathalie Kirsheh",
+    "url": "https://www.youtube.com/watch?v=c7S58-Ix4bU",
+    "site": "YouTube",
+    "author": "Oddfellows",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "相機沿著 Z 軸穿梭多層幾何網格並收束至中央圖標。",
+    "summary": "這段動畫展示了幾何圖形與文字網格的精準對齊、縮放與透視推移，突顯平面設計的排版結構與動態平衡。",
+    "bestFor": "最適合用於設計風格強烈的影片片頭與品牌識別動態演繹。",
+    "avoid": "節奏強烈且具備強烈的幾何透視，不適合需要溫馨、柔和氛圍的生活或母嬰類影片。",
+    "style": [
+      "geometric_abstract",
+      "intro_outro",
+      "2.5D",
+      "minimalist",
+      "swiss_style",
+      "editorial"
+    ],
+    "tags": [
+      "grid-system",
+      "swiss-design",
+      "perspective-zoom",
+      "geometric-abstract",
+      "editorial-layout",
+      "dynamic-typography",
+      "motion-poster",
+      "multi-panel"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#0051FF",
+        "role": "primary"
+      },
+      {
+        "hex": "#00FF66",
+        "role": "accent"
+      },
+      {
+        "hex": "#FF3B30",
+        "role": "accent"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "secondary"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "100.0s to 104.5s",
+        "curve": "exponential-in-out",
+        "evidence": "Motion accelerates smoothly as it plunges into the tunnel center, then decelerates to a steady hold at 104.5s."
+      }
+    ],
+    "beats": [
+      {
+        "t": 100.0,
+        "event": "Tunnel zoom begins"
+      },
+      {
+        "t": 103.5,
+        "event": "Zoom peaks into central star icon"
+      },
+      {
+        "t": 105.0,
+        "event": "Transition to solid blue background"
+      }
+    ],
+    "ae": {
+      "approach": "Using 3D layers in After Effects with a camera moving along the Z-axis through nested pre-compositions containing grid layouts.",
+      "plugins": [
+        "Element 3D (optional for depth)",
+        "Motion Tile"
+      ],
+      "nativeAlternative": "Parenting multiple 2D planes to a 3D Null object with camera depth-of-field enabled."
+    },
+    "three": {
+      "approach": "Rendering textured planes in a 3D scene with orthographic or perspective camera moving forward along the z-axis.",
+      "keyApis": [
+        "PerspectiveCamera",
+        "PlaneGeometry",
+        "Vector3lerp"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 3,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4.5秒內的強烈透視穿梭與視覺收束，長度與節奏非常適合做為設計類頻道的動態片頭。",
+        "adaptation": "可將中央圖標替換為品牌標誌，周邊拼貼替換為專案截圖。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "透過相機往前推進穿梭的鏡頭語言，能自然地將觀眾從一個單元帶入下一個單元。",
+        "adaptation": "縮短至 2 秒，加快 Z 軸推進速度，並確保終點畫面與下個單元的第一幀對齊。"
+      },
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 4,
+        "why": "畫面最終收束至中央的圖形與純色背景，完美契合品牌標誌演繹的需求。",
+        "adaptation": "保留最後一秒的定格與標誌放大，前方可簡化拼貼元素以突顯識別。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "幾何網格與雜誌風格排版具備強烈的現代設計感，適合設計工作室的網站首頁。",
+        "adaptation": "需改用 WebGL 實作，讓滑鼠移動能即時影響視差與透視深度。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "嚴謹的網格系統與排版美學，適合用於介紹設計規範或品牌識別的簡報開場。",
+        "adaptation": "降低動態速度，減少同時出現的文字量，增加易讀性。"
+      }
+    ],
+    "videoPromptEn": "A dynamic 5-second 16:9 motion graphics sequence featuring a fast forward dolly shot through a perspective tunnel of nested multi-colored grid panels and editorial typography. Colors include stark black (#000000), vibrant blue (#0051FF), vivid green (#00FF66), and electric red (#FF3B30). Smooth exponential-in-out easing accelerates into the center, revealing a glowing star icon at the vanishing point, transitioning into a solid blue background. Clean Swiss design aesthetic, minimalist and professional.",
+    "videoPromptZh": "一段 5 秒的 16:9 動態圖形影片，呈現鏡頭快速向前穿梭於多層幾何網格與編輯排版組成的透視隧道中。色彩包含黑 (#000000)、亮藍 (#0051FF)、鮮綠 (#00FF66) 與電光紅 (#FF3B30)。流暢的指數緩動向中心加速，在消失點揭露發光的星形圖標，最後過場至純藍色背景。具備乾淨的瑞士設計美學與極簡專業感。",
+    "analyzedDate": "2026-12-09",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "節目片頭",
+      "形狀變形",
+      "鏡頭運動",
+      "科技感"
+    ],
+    "gif": null,
+    "durationSec": 5.0,
+    "media": "image",
+    "image": "20261209-a25ef7da.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=c7S58-Ix4bU",
+    "videoUrl": "https://www.youtube.com/watch?v=c7S58-Ix4bU",
+    "segmentUrl": "https://www.youtube.com/watch?v=c7S58-Ix4bU&t=100s",
+    "segment": {
+      "start": 100.0,
+      "end": 105.0,
+      "reason": "這段是整片中最具視覺衝擊力的 Z 軸透視穿梭，完美展現了網格排版與動態鏡頭的結合。"
+    },
+    "channel": "Oddfellows",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261209-277d3b28",
+    "title": "Coca-Cola Frozen: SIP. FREEZE. REPEAT. | Golden Wolf",
+    "url": "https://www.youtube.com/watch?v=gh6PEFedmLg",
+    "site": "YouTube",
+    "author": "Golden Wolf",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "強烈對比的普普拼貼與復古網格隧道快閃動畫",
+    "summary": "這是一段結合普普藝術、復古網格線條與人物拼貼的快節奏動態影像。畫面中充滿強烈色彩對比與幾何形變，以強烈的視覺衝擊展現冰涼飲料帶來的感官刺激。",
+    "bestFor": "最適合用於需要強烈視覺衝擊與快節奏潮流感的影片片頭或社群短影音。",
+    "avoid": "節奏極快且視覺資訊量大，不適合需要長時間專注、沈穩專業的形象影片。",
+    "style": [
+      "geometric_abstract",
+      "intro_outro",
+      "2.5D",
+      "pop art",
+      "retro",
+      "cyberpunk",
+      "collage"
+    ],
+    "tags": [
+      "kinetic-typography",
+      "pop-art",
+      "collage",
+      "retro-grid",
+      "fast-paced",
+      "glitch-effect",
+      "psychedelic",
+      "mixed-media"
+    ],
+    "palette": [
+      {
+        "hex": "#FFED00",
+        "role": "primary"
+      },
+      {
+        "hex": "#FF007F",
+        "role": "accent"
+      },
+      {
+        "hex": "#00F0FF",
+        "role": "highlight"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "background"
+      },
+      {
+        "hex": "#000000",
+        "role": "outline"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "21.0s - 21.3s",
+        "curve": "ease-out",
+        "evidence": "21.0s text scales up rapidly from center and decelerates sharply into final size within 0.3s, matching an expo-out curve."
+      },
+      {
+        "segment": "21.3s - 24.0s",
+        "curve": "linear",
+        "evidence": "Constant looping grid tunnel zoom with steady frame pacing."
+      }
+    ],
+    "beats": [
+      {
+        "t": 21.0,
+        "event": "First bold title card snaps in"
+      },
+      {
+        "t": 22.0,
+        "event": "Rapid text transition"
+      },
+      {
+        "t": 23.0,
+        "event": "Character collage explosion"
+      },
+      {
+        "t": 24.0,
+        "event": "Screen flash and reset"
+      }
+    ],
+    "ae": {
+      "approach": "Use 3D Camera and 3D layers for the wireframe tunnel. Apply Posterize Time and Match Move for character cutouts. Use text animators with wiggle selectors for typography distortion.",
+      "plugins": [
+        "Saber",
+        "Deep Glow",
+        "Universe"
+      ],
+      "nativeAlternative": "Use native CC Cylinder and Motion Tile for grid repetition, combined with Expression-driven wiggle and Posterize Time effect (set to 12fps)."
+    },
+    "three": {
+      "approach": "Construct an infinite wireframe tunnel using THREE.LineSegments with a custom vertex shader for perspective warp. Overlay sprite planes for 2D collages with chromatic aberration post-processing.",
+      "keyApis": [
+        "THREE.WireframeGeometry",
+        "THREE.ShaderMaterial",
+        "EffectComposer",
+        "GlitchPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 秒內完成高張力視覺集結，節奏明快且具強烈辨識度，非常適合當作潮流或音樂影片的片頭。",
+        "adaptation": "將尺寸改為 16:9 或 9:16，中央文字替換為頻道標題，保留網格背景與快閃拼貼。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 5,
+        "why": "高飽和度配色與快節奏畫面切換能有效抓住滑動用戶的注意力。",
+        "adaptation": "改為 9:16 垂直比例，縮短至 3 秒，字卡放大置中。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "強烈的推鏡與閃爍效果可以用作段落之間的強力轉場。",
+        "adaptation": "保留網格穿梭的動態，移除中間文字，作為過場銜接。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "強烈的視覺衝擊和普普藝術風格極具商業宣傳潛力。",
+        "adaptation": "將主色換成品牌色，保留拼貼與快閃節奏。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "無限延伸的網格背景很適合做為互動網頁的視覺背景。",
+        "adaptation": "改用 Three.js 實作網格無限縮放，文字改為網頁標語。"
+      }
+    ],
+    "videoPromptEn": "Fast-paced motion graphics, 4 seconds, 16:9. A dynamic push-in camera moving through an infinite retro perspective grid tunnel made of white lines on a bright magenta background. Bold yellow distorted sans-serif typography snaps to the center with snappy ease-out. Surrounding elements feature flashing pop-art photo collages and chromatic aberration glitch effects. High contrast, neon yellow (#FFED00) and magenta (#FF007F), vibrant and psychedelic aesthetic.",
+    "videoPromptZh": "快節奏動態圖形，4秒，16:9。動態推鏡穿梭於明亮洋紅色背景上的白色復古透視網格隧道。粗體黃色變形無襯線字體以迅捷的彈出緩動置中。周圍元素包含閃爍的普普藝術照片拼貼與色散故障效果。高對比度，霓虹黃與洋紅色，充滿活力與迷幻美感。",
+    "analyzedDate": "2026-12-09",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "節目片頭",
+      "快節奏剪輯",
+      "動態拼貼",
+      "故障風"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261209-277d3b28.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=gh6PEFedmLg",
+    "videoUrl": "https://www.youtube.com/watch?v=gh6PEFedmLg",
+    "segmentUrl": "https://www.youtube.com/watch?v=gh6PEFedmLg&t=21s",
+    "segment": {
+      "start": 21.0,
+      "end": 25.0,
+      "reason": "這段完美展現了復古網格隧道、變形字體快閃以及普普拼貼的視覺核心風格，動態節奏最強烈。"
+    },
+    "channel": "Golden Wolf",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261209-1cbdeffe",
+    "title": "HP Studio | HP Limited Edition Scuderia Ferrari AI PC",
+    "url": "https://www.youtube.com/watch?v=wM7IJaHOWnc",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "紅色光線穿梭描繪並帶出浮動開合的金屬筆電。",
+    "summary": "紅色光軌在暗色空間中快速穿梭並繪製形狀，隨後鏡頭展現一部特製紅色金屬筆記型電腦開合與懸浮的 3D 渲染畫面。",
+    "bestFor": "高科技硬體產品的外觀細節與品牌意象展現。",
+    "avoid": "溫馨親和或極簡純平面的品牌推廣。",
+    "style": [
+      "3D Product Visual",
+      "Motion Graphics",
+      "3D",
+      "Futuristic",
+      "Sleek",
+      "High-tech"
+    ],
+    "tags": [
+      "product-showcase",
+      "3d-reveal",
+      "light-streaks",
+      "metallic-render",
+      "tech-commercial"
+    ],
+    "palette": [
+      {
+        "hex": "#E50914",
+        "role": "primary"
+      },
+      {
+        "hex": "#0A0A0A",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "accent"
+      },
+      {
+        "hex": "#222222",
+        "role": "secondary"
+      }
+    ],
+    "easing": [],
+    "beats": [],
+    "ae": {
+      "approach": "Use CC Light Rays and Trapcode Particular for trailing particles, color grade black level contrast.",
+      "plugins": [
+        "Trapcode Particular",
+        "Optical Flares"
+      ],
+      "nativeAlternative": "Create shape layer paths with Echo and Glow effects for red light trails."
+    },
+    "three": {
+      "approach": "Import GLTF laptop model with MeshPhysicalMaterial for metallic finish, animate light trails with TubeGeometry and custom ShaderMaterial.",
+      "keyApis": [
+        "MeshPhysicalMaterial",
+        "TubeGeometry",
+        "ShaderMaterial",
+        "PerspectiveCamera"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "動態強調精緻金屬質感與流線細節，極適合硬體發表會。",
+        "adaptation": "替換為目標產品模型，調整光軌配色以符合品牌規範。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "高對比紅黑視覺具極強吸睛效果。",
+        "adaptation": "截取前3秒高潮畫面作為 9:16 短影音開場。"
+      }
+    ],
+    "videoPromptEn": "Cinematic 3d product commercial shot. Crimson glowing light trails sweep through dark space. The camera rotates, revealing a sleek red metallic laptop floating and smoothly opening its display, screen displaying red energy waves. Dark studio lighting with reflections on brushed aluminum surfaces, high-end sci-fi aesthetic, 5 seconds, 16:9.",
+    "videoPromptZh": "電影級 3D 產品廣告特寫。深紅發光軌跡穿過黑暗空間，鏡頭旋轉展示懸浮並展開的紅色金屬筆記型電腦，高階科技質感，5秒，16:9。",
+    "analyzedDate": "2026-12-09",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "產品展示",
+      "材質光影",
+      "鏡頭運動",
+      "光效"
+    ],
+    "gif": null,
+    "durationSec": 5.75,
+    "media": "image",
+    "image": "20261209-1cbdeffe.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=wM7IJaHOWnc",
+    "videoUrl": "https://www.youtube.com/watch?v=wM7IJaHOWnc",
+    "segmentUrl": "https://www.youtube.com/watch?v=wM7IJaHOWnc&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 5.8,
+      "reason": "此段落完整呈現光軌流動聚合至筆電開合懸浮的主視覺動態。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261208-e0619aa0",
     "title": "Mobilo Bold - Free Animated Typeface",
     "url": "https://www.youtube.com/watch?v=rJxh5KrdYFo",
@@ -1586,8 +2167,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261206-b97c95e0",
@@ -1740,8 +2321,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261206-a0cfb564",
@@ -1877,8 +2458,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261206-87fde57e",
@@ -2021,8 +2602,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261206-601954a5",
@@ -2152,8 +2733,8 @@
     },
     "channel": "BUCK",
     "platform": "vimeo",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261205-ff355aef",
@@ -3750,8 +4331,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261203-c391f063",
@@ -3885,8 +4466,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261203-9e7828ae",
@@ -4034,8 +4615,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261203-41a4bdcc",
@@ -4190,8 +4771,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261202-8acf3e25",
@@ -5788,8 +6369,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261130-eca6ce2f",
@@ -5931,8 +6512,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261130-cfdd5a96",
@@ -6078,8 +6659,8 @@
     },
     "channel": "Duncan Elms",
     "platform": "vimeo",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261130-8b765f90",
@@ -6229,8 +6810,8 @@
     },
     "channel": "Zhestkov",
     "platform": "vimeo",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261130-630b260e",
@@ -6380,8 +6961,8 @@
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261129-bb694866",
@@ -8052,8 +8633,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261127-a9780f46",
@@ -8190,8 +8771,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261127-86b5c12b",
@@ -8335,8 +8916,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261127-856985c1",
@@ -8487,8 +9068,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261127-24862039",
@@ -8641,8 +9222,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261126-e7cb1e14",
