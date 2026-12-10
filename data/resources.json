@@ -1,5 +1,185 @@
 [
   {
+    "id": "x-2129070614455501184",
+    "type": "工具/腳本",
+    "title": "Paper Terrain：把百年歷史地圖做成 3D 紙模型飛越動畫並匯出 MP4",
+    "summary": "Alexander Chen（@alexanderchen） 用 Antigravity＋Gemini 做的開源專案：把美國 USGS 歷史地形圖與高程資料變成 3D 紙張地形，可切換不同年代的地圖版本、播放帶生成音效的導覽飛行，並在瀏覽器 Export 面板選地標、設比例直接算出 MP4；附 Agent Skill，可讓 AI 代理產生新地點並用 CLI 批次輸出 1440p 影片。可當地圖／地理類資料視覺化動態的現成工具或參考。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGL",
+      "Node.js",
+      "Gemini",
+      "Antigravity"
+    ],
+    "category": "data_visualization",
+    "categoryName": "資料視覺化",
+    "price": "免費",
+    "caveats": [
+      "只有內建 28 個美國地點；新地點要用附的 Agent Skill 從 USGS 公有資料產生",
+      "本機執行要 Node.js 18 以上；程式碼 MIT，地圖與高程是 USGS 公有領域資料，使用時要註明 U.S. Geological Survey",
+      "AI（Gemini）寫的專案，GitHub 約 80 星、12/02 才建立；6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/alexanderchen/status/2129070614455501184",
+    "author": "@alexanderchen",
+    "credit": [
+      "經 @threejs 轉介（776 讚／447 書籤）"
+    ],
+    "links": [
+      "https://github.com/alexanderchen/paper-terrain",
+      "https://alexanderchen.github.io/paper-terrain/"
+    ],
+    "likes": 500,
+    "bookmarks": 486,
+    "image": "res-x-2129070614455501184.jpg",
+    "added": "2026-12-10",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2130763326577868831",
+    "type": "作品分享",
+    "title": "thomasma_labs Sand Sim Racing：瀏覽器即時沙地模擬與車轍（WebGPU＋three.js）",
+    "summary": "thomasma_labs 的第 6 個 WebGPU 研究：在瀏覽器裡即時模擬沙粒與車輛地面力學，車子開過會真的推擠、留下車轍，不是貼圖假裝；有可直接玩的技術示範頁。可參考 WebGPU compute 做顆粒／地形互動動態的做法，適合 3D 網頁或互動展示的靈感。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "示範頁要用 Chrome／Edge 或 Safari 26 以上，且要在 X App 外開啟",
+      "作者標明仍是 WIP，看不到原始碼或授權，只能參考做法",
+      "12/09 時才 254 讚未過門檻，今天 476 讚才收；6 次搜尋額度用完，沒讀回覆（48 則）"
+    ],
+    "postUrl": "https://x.com/thomasma_labs/status/2130763326577868831",
+    "author": "@thomasma_labs",
+    "credit": [],
+    "links": [
+      "https://thomasma-labs.com/experiments/sand-sim-racing/"
+    ],
+    "likes": 476,
+    "bookmarks": 208,
+    "image": "res-x-2130763326577868831.jpg",
+    "added": "2026-12-10",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2130727781424316539",
+    "type": "新聞/發布",
+    "title": "Spline 2.5：瀏覽器內路徑追蹤 Spline RT、Shader 節點、雲端算圖",
+    "summary": "Spline 官方發布 2.5：新增 Render 分頁，用 WebGPU 在瀏覽器裡做路徑追蹤（玻璃折射、焦散、景深、動態模糊、OpenVDB 體積雲煙），可邊算邊改，輸出 4K 靜態圖或整段時間軸的 MP4／WebM／圖片序列；另有 Shader 節點材質圖、時間軸多攝影機與音訊、大場景快 2–3 倍，AI 助理／MCP 也能操作算圖與動畫。適合直接在瀏覽器做 3D 產品動態、Logo 演繹的寫實成品。",
+    "details": [],
+    "software": [
+      "Spline"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "不明",
+    "caveats": [
+      "Spline 有免費方案，但影片匯出要 Pro（官網原價 US$25／人／月）、雲端算圖要付費方案且扣 credits；免費版網頁匯出有浮水印",
+      "路徑追蹤用自己電腦的 GPU（WebGPU），瀏覽器要支援 WebGPU",
+      "@splinetool 是監看帳號（門檻 50 讚）；6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/splinetool/status/2130727781424316539",
+    "author": "@splinetool",
+    "credit": [],
+    "links": [
+      "https://spline.design/blog/introducing-spline-2-5",
+      "https://spline.design/changelog/cascaded-shadows-area-lights-ik-and-more",
+      "https://spline.design/pricing"
+    ],
+    "likes": 156,
+    "bookmarks": 118,
+    "image": "res-x-2130727781424316539.jpg",
+    "added": "2026-12-10",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2129923891623510067",
+    "type": "工具/腳本",
+    "title": "cinematic-skills：讓 AI 代理用運鏡語言把靜態圖做成電影鏡頭",
+    "summary": "一組給 AI 代理用的 Agent Skills：把「拍什麼、為什麼這樣拍」的鏡頭規劃，和把靜態圖轉成影片鏡頭的腳本結合；運鏡指令會寫清楚從哪開始、怎麼移動、停在哪、哪些東西不能變。作者是在用 AI coding agent＋HyperFrames＋Blender 製作直式科幻短片 HOME 時整理出來的，不綁定特定廠商，可搭配既有的 HyperFrames／AI 影片流程。",
+    "details": [],
+    "software": [
+      "HyperFrames",
+      "Blender",
+      "Claude Code",
+      "AI影片"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "是 Agent Skill（提示與腳本），實際出片仍要接你自己的影像／影片生成服務，可能產生該服務的費用",
+      "MIT 授權，GitHub 約 266 星，最後更新 2026-11-13",
+      "@dextune 是監看帳號（門檻 50 讚）；6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/dextune/status/2129923891623510067",
+    "author": "@dextune",
+    "credit": [
+      "原作：AustinZ21（GitHub）"
+    ],
+    "links": [
+      "https://github.com/AustinZ21/cinematic-skills"
+    ],
+    "likes": 81,
+    "bookmarks": 112,
+    "image": "res-x-2129923891623510067.jpg",
+    "added": "2026-12-10",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2129946535177707792",
+    "type": "插件",
+    "title": "ComfyUI-Steppe：Wan 2.1／Qwen-Image 潛空間一步放大影片與補幀",
+    "summary": "ComfyUI 節點：在 Wan 2.1 與 Qwen-Image 的潛空間（latent）直接做 2×／4× 放大，一步補出細節後直接交給 VAE 解碼，不必再跑一次底模取樣、也不用寫 prompt 或 hires fix；同一個節點處理圖片與影片，還能潛空間補幀成 2 倍幀率，並可調銳利度。核心套件是純 PyTorch，不用 ComfyUI 也能跑。適合把 AI 生成的動態影片快速升解析度。",
+    "details": [],
+    "software": [
+      "ComfyUI",
+      "Wan 2.1",
+      "Qwen-Image",
+      "PyTorch"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "只支援 Wan 2.1 與 Qwen-Image 的潛空間，其他模型（如 Wan 2.2、Flux）不適用",
+      "MIT 授權，GitHub 約 216 星，12/08 仍在更新；裝進 ComfyUI Desktop 前建議用 pip constraints 避免動到既有套件版本",
+      "@dextune 是監看帳號（門檻 50 讚）；6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/dextune/status/2129946535177707792",
+    "author": "@dextune",
+    "credit": [
+      "原作：tensorforger（GitHub）"
+    ],
+    "links": [
+      "https://github.com/tensorforger/ComfyUI-Steppe"
+    ],
+    "likes": 87,
+    "bookmarks": 102,
+    "image": "res-x-2129946535177707792.jpg",
+    "added": "2026-12-10",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2129516214187610160",
     "type": "工具/腳本",
     "title": "SmartImposter WebGPU：瀏覽器裡畫整片森林與樹影（Rust/WASM）",
@@ -437,8 +617,8 @@
     "added": "2026-12-06",
     "postedAt": "2026-12-03T21:09:43+08:00",
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128429036737282090",
@@ -474,8 +654,8 @@
     "added": "2026-12-06",
     "postedAt": "2026-12-03T18:00:01+08:00",
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128444142124695660",
@@ -510,8 +690,8 @@
     "added": "2026-12-06",
     "postedAt": "2026-12-03T19:00:02+08:00",
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128950005285163469",
@@ -541,8 +721,8 @@
     "added": "2026-12-05",
     "postedAt": "2026-12-05T04:30:00+08:00",
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128672793286123701",
@@ -571,8 +751,8 @@
     "added": "2026-12-05",
     "postedAt": "2026-12-04T10:08:00+08:00",
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128244863556821147",
@@ -1001,8 +1181,8 @@
     "added": "2026-11-30",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2127076906780532782",
@@ -1033,8 +1213,8 @@
     "added": "2026-11-30",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2126273322778493068",
@@ -1064,8 +1244,8 @@
     "added": "2026-11-30",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2126441710268084325",
@@ -1096,8 +1276,8 @@
     "added": "2026-11-30",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2125986689978122728",
@@ -1598,8 +1778,8 @@
     "added": "2026-11-26",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2125628582277840951",
@@ -1626,8 +1806,8 @@
     "added": "2026-11-26",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2124865552090845666",
@@ -1657,8 +1837,8 @@
     "added": "2026-11-26",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2125652982947586079",
@@ -1687,8 +1867,8 @@
     "added": "2026-11-26",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2124475383735279922",
@@ -2172,8 +2352,8 @@
     "added": "2026-11-22",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2123377273562857509",
@@ -2205,8 +2385,8 @@
     "added": "2026-11-22",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2123423551386689762",
@@ -2238,8 +2418,8 @@
     "added": "2026-11-22",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "web-fc6adbadd79d",
@@ -2270,8 +2450,8 @@
     "added": "2026-11-22",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2123362967286673791",

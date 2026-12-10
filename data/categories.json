@@ -1,5 +1,5 @@
 {
-  "total": 94,
+  "total": 99,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -355,15 +355,15 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 26,
+      "count": 29,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 23
+          "count": 25
         },
         {
           "name": "鏡頭運動",
-          "count": 14
+          "count": 15
         },
         {
           "name": "產品展示",
@@ -382,6 +382,10 @@
           "count": 5
         },
         {
+          "name": "角色動作",
+          "count": 4
+        },
+        {
           "name": "圖形聚合",
           "count": 3
         },
@@ -394,11 +398,15 @@
           "count": 2
         },
         {
+          "name": "扁平圖形",
+          "count": 2
+        },
+        {
           "name": "線條動畫",
           "count": 2
         },
         {
-          "name": "角色動作",
+          "name": "3D 文字",
           "count": 2
         },
         {
@@ -410,19 +418,15 @@
           "count": 2
         },
         {
+          "name": "產品介紹",
+          "count": 2
+        },
+        {
           "name": "迴圈動畫",
           "count": 1
         },
         {
           "name": "液體流動",
-          "count": 1
-        },
-        {
-          "name": "扁平圖形",
-          "count": 1
-        },
-        {
-          "name": "3D 文字",
           "count": 1
         },
         {
@@ -442,7 +446,7 @@
           "count": 1
         },
         {
-          "name": "產品介紹",
+          "name": "3D動畫",
           "count": 1
         }
       ]
@@ -458,11 +462,11 @@
       "key": "character_illustration",
       "name": "角色 / 插畫動畫",
       "nameEn": "Character / Illustration",
-      "count": 8,
+      "count": 9,
       "subcategories": [
         {
           "name": "角色動作",
-          "count": 8
+          "count": 9
         },
         {
           "name": "插畫場景",
@@ -507,6 +511,14 @@
         {
           "name": "節目片頭",
           "count": 1
+        },
+        {
+          "name": "產品展示",
+          "count": 1
+        },
+        {
+          "name": "資訊圖表",
+          "count": 1
         }
       ]
     },
@@ -514,11 +526,11 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 21,
+      "count": 22,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 21
+          "count": 22
         },
         {
           "name": "快節奏剪輯",
@@ -526,7 +538,7 @@
         },
         {
           "name": "鏡頭運動",
-          "count": 7
+          "count": 8
         },
         {
           "name": "材質光影",
@@ -602,6 +614,10 @@
         },
         {
           "name": "環境意象",
+          "count": 1
+        },
+        {
+          "name": "線條動畫",
           "count": 1
         }
       ]
