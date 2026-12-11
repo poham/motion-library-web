@@ -1,5 +1,146 @@
 [
   {
+    "id": "x-2130641844153508136",
+    "type": "工具/腳本",
+    "title": "ultra-text：把 HTML／CSS 文字直接變成 three.js WebGPU 3D 文字",
+    "summary": "David Ronai（@makio64）開源的 three.js 文字函式庫：直接用網頁的 HTML／CSS 與網頁字型排版，渲染成清晰的 3D WebGPU 文字（SDF 或 Slug 向量曲線，放大不糊），一次 draw call、支援陰影、外框、表情符號與 TSL shader 動態效果，也有給 Claude Code／Cursor／Antigravity 用的 Agent Skill（npx skills add Makio64/ultra-text）。適合用程式做 3D 文字動態、網頁 kinetic typography。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU",
+      "R3F",
+      "TresJS"
+    ],
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "price": "免費",
+    "caveats": [
+      "只支援 Three.js r187 的 WebGPURenderer，舊的 WebGLRenderer 不能用；WebGL2 只能退回 SDF",
+      "不支援 CSS 漸層、濾鏡、遮罩、transform、邊框與圖片；直排文字不會重新排版",
+      "Windfoil 模式是實驗功能，上游註明有專利風險；貼文時說『明天上線』，現已在 npm 1.3.0（MIT）",
+      "6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/makio64/status/2130641844153508136",
+    "author": "@makio64",
+    "credit": [],
+    "links": [
+      "https://github.com/Makio64/ultra-text",
+      "https://ultra-text.makio.io/docs",
+      "https://www.npmjs.com/package/ultra-text"
+    ],
+    "likes": 356,
+    "bookmarks": 278,
+    "image": "res-x-2130641844153508136.jpg",
+    "added": "2026-12-11",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2130271187179815124",
+    "type": "工具/腳本",
+    "title": "Spellcast3d：本機批次產生遊戲 3D 資產（生圖→3D→重拓樸→貼圖）",
+    "summary": "免費開源的本機瀏覽器 App，把多個資產一起跑「生圖 → 生成 3D → 自動重拓樸 → 貼圖投影」整條流程；每個階段整批處理完才換下一個模型，4 個資產只要載入 3 次模型而不是 12 次，省時省 VRAM。適合需要大量 3D 道具、背景物件做動態場景時快速出初稿。",
+    "details": [],
+    "software": [
+      "Spellcast3d",
+      "NVIDIA GPU"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "需要 NVIDIA 顯卡且至少 8 GB VRAM（PohamOffice 的 4090 沒問題）",
+      "倉庫授權是 AGPL-3.0，且部分內附模型限非商業用途，賣資產或商案前要逐一查授權",
+      "@dextune 是監看帳號（門檻 50 讚，轉介他人作品）；6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/dextune/status/2130271187179815124",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/IgorAherne/Spellcast3d"
+    ],
+    "likes": 119,
+    "bookmarks": 145,
+    "image": "res-x-2130271187179815124.jpg",
+    "added": "2026-12-11",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2130513566826660059",
+    "type": "作品分享",
+    "title": "Impossible Portal Station：旋轉門連接東京夜與京都秋的 three.js WebGPU 場景（附 8 個 3D Agent Skills）",
+    "summary": "Felix Yang 用 Gemini＋Antigravity 做的 three.js WebGPU＋TSL 即時場景：雨夜日本車站裡一扇轉動的黃銅門，一面通往午夜東京、一面是秋天京都，可在瀏覽器 360° 拖曳觀看並切 4 個鏡頭。同倉庫開源了 8 個 Agent Skills（美術指導、LookDev、無頭 Blender 5 流程、Three.js WebGPU／TSL、程序音效、截圖驗收、60fps 虛擬運鏡）。適合參考「門／入口」雙世界轉場與用 AI 代理做 3D 場景的流程。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU",
+      "TSL",
+      "Blender",
+      "Antigravity"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "連結放在作者自己的討論串回覆；倉庫 MIT，但 12/07 才建立、約 9 星，還很新",
+      "最好用 Chrome／Edge 開（WebGPU），否則自動退回 WebGL2",
+      "主要是 AI 代理（Gemini／Antigravity）生成的作品，Skills 品質要自己試；6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/gofelixpy/status/2130513566826660059",
+    "author": "@gofelixpy",
+    "credit": [],
+    "links": [
+      "https://felixpy.com/vitrine/scenes/three-impossible-portals",
+      "https://github.com/felixpy/vitrine"
+    ],
+    "likes": 389,
+    "bookmarks": 106,
+    "image": "res-x-2130513566826660059.jpg",
+    "added": "2026-12-11",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2130246024526721324",
+    "type": "作品分享",
+    "title": "Codevember 2026 #20 Cocoon：mrdoob 的 three.js 繭與苔蘚光影場景",
+    "summary": "Three.js 作者 mrdoob 的 Codevember 第 20 天作品：程序生成的繭裡放膠囊面光源，配 GPU 剔除的大量實例化苔蘚、薄透鏡景深與生成式環境音，可在瀏覽器直接開來看。可參考 HDR 光源＋景深做出柔和微距感，適合有機、自然系 3D 動態的打光靈感。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "是網頁即時作品，不是可下載的工具；原始碼可在頁面看，但沒另外標授權",
+      "作者標了 #claude，可能有用 AI 協作寫程式",
+      "@mrdoob 是監看帳號（門檻 50 讚），@threejs 也轉介（351 讚）；6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/mrdoob/status/2130246024526721324",
+    "author": "@mrdoob",
+    "credit": [],
+    "links": [
+      "https://mrdoob.github.io/codevember-2026/20/"
+    ],
+    "likes": 226,
+    "bookmarks": 63,
+    "image": "res-x-2130246024526721324.jpg",
+    "added": "2026-12-11",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2129070614455501184",
     "type": "工具/腳本",
     "title": "Paper Terrain：把百年歷史地圖做成 3D 紙模型飛越動畫並匯出 MP4",
@@ -486,8 +627,8 @@
     "added": "2026-12-07",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2129139715790049609",
@@ -518,8 +659,8 @@
     "added": "2026-12-07",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128798974157193306",
@@ -551,8 +692,8 @@
     "added": "2026-12-07",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2129714017442967946",
@@ -583,8 +724,8 @@
     "added": "2026-12-07",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2128476776074768684",
@@ -1048,8 +1189,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2126715239609889255",
@@ -1082,8 +1223,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2126707694241517595",
@@ -1116,8 +1257,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2126679302611837191",
@@ -1149,8 +1290,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2126390605810933796",
@@ -1618,8 +1759,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2125683741590999321",
@@ -1647,8 +1788,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2125242787478257794",
@@ -1681,8 +1822,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2125175096323260773",
@@ -1714,8 +1855,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2125197749364600927",
@@ -1748,8 +1889,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2124858003341894039",
@@ -2253,8 +2394,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2123748194441933013",
@@ -2287,8 +2428,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2124599056617877950",
@@ -2318,8 +2459,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2123410151357178078",

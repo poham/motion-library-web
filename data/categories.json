@@ -1,5 +1,5 @@
 {
-  "total": 99,
+  "total": 104,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -83,10 +83,14 @@
       "key": "logo_reveal",
       "name": "Logo 演繹",
       "nameEn": "Logo Reveal",
-      "count": 9,
+      "count": 13,
       "subcategories": [
         {
           "name": "形狀變形",
+          "count": 11
+        },
+        {
+          "name": "品牌 logo 動畫",
           "count": 7
         },
         {
@@ -95,10 +99,14 @@
         },
         {
           "name": "節目片頭",
+          "count": 5
+        },
+        {
+          "name": "材質光影",
           "count": 3
         },
         {
-          "name": "品牌 logo 動畫",
+          "name": "字卡排版",
           "count": 3
         },
         {
@@ -115,14 +123,6 @@
         },
         {
           "name": "鏡頭運動",
-          "count": 2
-        },
-        {
-          "name": "材質光影",
-          "count": 2
-        },
-        {
-          "name": "字卡排版",
           "count": 2
         },
         {
@@ -143,6 +143,14 @@
         },
         {
           "name": "混合媒材",
+          "count": 1
+        },
+        {
+          "name": "3D動畫",
+          "count": 1
+        },
+        {
+          "name": "角色動作",
           "count": 1
         }
       ]
@@ -247,7 +255,7 @@
       "key": "geometric_abstract",
       "name": "幾何抽象",
       "nameEn": "Geometric / Abstract",
-      "count": 10,
+      "count": 11,
       "subcategories": [
         {
           "name": "形狀變形",
@@ -255,7 +263,7 @@
         },
         {
           "name": "線條動畫",
-          "count": 4
+          "count": 5
         },
         {
           "name": "扁平圖形",
@@ -274,7 +282,15 @@
           "count": 2
         },
         {
+          "name": "漸層流動",
+          "count": 2
+        },
+        {
           "name": "快節奏剪輯",
+          "count": 2
+        },
+        {
+          "name": "光效",
           "count": 2
         },
         {
@@ -283,10 +299,6 @@
         },
         {
           "name": "鏡頭運動",
-          "count": 1
-        },
-        {
-          "name": "漸層流動",
           "count": 1
         },
         {
@@ -307,10 +319,6 @@
         },
         {
           "name": "科技感",
-          "count": 1
-        },
-        {
-          "name": "光效",
           "count": 1
         },
         {
