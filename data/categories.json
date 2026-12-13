@@ -1,5 +1,5 @@
 {
-  "total": 104,
+  "total": 112,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -331,8 +331,24 @@
       "key": "liquid_organic",
       "name": "液態 / 有機",
       "nameEn": "Liquid / Organic",
-      "count": 2,
+      "count": 4,
       "subcategories": [
+        {
+          "name": "液體流動",
+          "count": 2
+        },
+        {
+          "name": "形狀變形",
+          "count": 2
+        },
+        {
+          "name": "材質光影",
+          "count": 2
+        },
+        {
+          "name": "漸層流動",
+          "count": 2
+        },
         {
           "name": "黏稠融合",
           "count": 1
@@ -346,15 +362,15 @@
           "count": 1
         },
         {
-          "name": "液體流動",
-          "count": 1
-        },
-        {
-          "name": "形狀變形",
-          "count": 1
-        },
-        {
           "name": "形變轉場",
+          "count": 1
+        },
+        {
+          "name": "環境意象",
+          "count": 1
+        },
+        {
+          "name": "鏡頭運動",
           "count": 1
         }
       ]
@@ -363,11 +379,11 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 29,
+      "count": 32,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 25
+          "count": 27
         },
         {
           "name": "鏡頭運動",
@@ -382,11 +398,15 @@
           "count": 7
         },
         {
+          "name": "形狀變形",
+          "count": 7
+        },
+        {
           "name": "節目片頭",
           "count": 5
         },
         {
-          "name": "形狀變形",
+          "name": "產品介紹",
           "count": 5
         },
         {
@@ -394,7 +414,15 @@
           "count": 4
         },
         {
+          "name": "3D動畫",
+          "count": 4
+        },
+        {
           "name": "圖形聚合",
+          "count": 3
+        },
+        {
+          "name": "科技感",
           "count": 3
         },
         {
@@ -422,14 +450,6 @@
           "count": 2
         },
         {
-          "name": "科技感",
-          "count": 2
-        },
-        {
-          "name": "產品介紹",
-          "count": 2
-        },
-        {
           "name": "迴圈動畫",
           "count": 1
         },
@@ -454,7 +474,7 @@
           "count": 1
         },
         {
-          "name": "3D動畫",
+          "name": "粒子聚合",
           "count": 1
         }
       ]
@@ -470,19 +490,19 @@
       "key": "character_illustration",
       "name": "角色 / 插畫動畫",
       "nameEn": "Character / Illustration",
-      "count": 9,
+      "count": 10,
       "subcategories": [
         {
           "name": "角色動作",
-          "count": 9
+          "count": 10
         },
         {
           "name": "插畫場景",
-          "count": 5
+          "count": 6
         },
         {
           "name": "扁平圖形",
-          "count": 3
+          "count": 4
         },
         {
           "name": "手繪風",
@@ -534,15 +554,15 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 22,
+      "count": 24,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 22
+          "count": 24
         },
         {
           "name": "快節奏剪輯",
-          "count": 8
+          "count": 9
         },
         {
           "name": "鏡頭運動",
@@ -550,7 +570,7 @@
         },
         {
           "name": "材質光影",
-          "count": 7
+          "count": 8
         },
         {
           "name": "形狀變形",
@@ -569,6 +589,14 @@
           "count": 3
         },
         {
+          "name": "科技感",
+          "count": 3
+        },
+        {
+          "name": "遮罩轉場",
+          "count": 2
+        },
+        {
           "name": "故障風",
           "count": 2
         },
@@ -583,14 +611,6 @@
         {
           "name": "混合媒材",
           "count": 2
-        },
-        {
-          "name": "科技感",
-          "count": 2
-        },
-        {
-          "name": "遮罩轉場",
-          "count": 1
         },
         {
           "name": "大字排版",
@@ -626,6 +646,10 @@
         },
         {
           "name": "線條動畫",
+          "count": 1
+        },
+        {
+          "name": "3D動畫",
           "count": 1
         }
       ]
