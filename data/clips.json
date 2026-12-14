@@ -1,5 +1,299 @@
 [
   {
+    "id": "20261214-5a876a05",
+    "title": "shanef3d：夜色螢光蘑菇與瀑布像素風 diorama 動畫",
+    "url": "https://x.com/shanef3d/status/2131470277506724169",
+    "site": "X",
+    "author": "@shanef3d",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "發光蘑菇森林與流動瀑布的夜間像素動畫",
+    "summary": "一個以像素風格呈現的奇幻蘑菇森林場景，畫面中包含流動的瀑布、發光的植物以及繞場飛行的光點精靈，營造出寧靜且神祕的夜間氛圍。",
+    "bestFor": "最適合用於獨立遊戲背景、奇幻主題網頁 hero 區塊或氛圍營造的動態桌布。",
+    "avoid": "節奏舒緩且無強烈視覺張力，不適合快節奏的商業廣告或資訊量大的資料視覺化。",
+    "style": [
+      "2D",
+      "Pixel Art",
+      "Landscape",
+      "pixel-art",
+      "fantasy",
+      "nocturnal",
+      "mystical"
+    ],
+    "tags": [
+      "pixel-art",
+      "fantasy-forest",
+      "ambient-animation",
+      "magical-glow",
+      "waterfall",
+      "night-scene",
+      "looping-animation",
+      "pixel-landscape"
+    ],
+    "palette": [
+      {
+        "hex": "#0a0a12",
+        "role": "background"
+      },
+      {
+        "hex": "#12233f",
+        "role": "secondary"
+      },
+      {
+        "hex": "#6b5ce7",
+        "role": "primary"
+      },
+      {
+        "hex": "#74b9ff",
+        "role": "accent"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "Light orb ascent and descent",
+        "curve": "easeInOutQuad",
+        "evidence": "0.6s 升起時速度漸增，頂點 0.3s 內減速懸停，符合 ease-in-out 的平滑曲線"
+      }
+    ],
+    "beats": [
+      {
+        "t": 6.5,
+        "event": "Light orb reaches peak height and illumination"
+      },
+      {
+        "t": 10.5,
+        "event": "Light orb returns to the lower base and settles"
+      }
+    ],
+    "ae": {
+      "approach": "Constructed using nested pre-compositions for individual pixel-art assets, applying frame-by-frame cell animation techniques for the waterfall and standard position keyframing with ease handles for the floating light orb.",
+      "plugins": [],
+      "nativeAlternative": "Use Posterize Time effect on smooth vector shapes and gradients to achieve a simulated pixel art look, combined with manual mask animation for the waterfall flow."
+    },
+    "three": {
+      "approach": "Render a low-resolution orthographic camera scene with pixelated render targets, mapping animated texture sprites for the waterfall and positioning glowing point lights for the floating orbs.",
+      "keyApis": [
+        "WebGLRenderer",
+        "OrthographicCamera",
+        "Vector2",
+        "PointLight"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 3,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "8 秒內循環播放且氛圍神祕，非常適合作為獨立遊戲或奇幻主題網站的頁首視覺。",
+        "adaptation": "改為橫向 16:9 比例，兩側延伸背景暗色空間以適應不同螢幕尺寸。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 3,
+        "why": "沈穩的節奏與精緻的像素質感適合奇幻或復古風格頻道的開場背景。",
+        "adaptation": "截取前 5 秒作為動態背景，中央疊加品牌標誌或頻道名稱。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "方形構圖直接符合部分社群平台版型，神祕視覺能吸引觀眾停留。",
+        "adaptation": "調整時長至 15 秒以上以符合短影音循環播放需求。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 2,
+        "why": "風格強烈，僅適合特定遊戲周邊或復古軟體產品的發表情境。",
+        "adaptation": "縮小場景比例放置於畫面角落，主視覺改為產品本身。"
+      }
+    ],
+    "videoPromptEn": "A charming 16-bit pixel art animation of a magical nocturnal fantasy forest. A central dark hill features glowing purple mushrooms and a shimmering cyan waterfall cascading down into a pool. A bright white glowing light orb floats in a smooth arc upward into the dark starry sky and returns. The color palette consists of deep dark blue #0a0a12, midnight blue #12233f, vibrant purple #6b5ce7, and bright cyan #74b9ff. Calm, slow, ambient pacing with smooth easing. 8 seconds duration, 1:1 aspect ratio.",
+    "videoPromptZh": "迷人的 16 位元像素藝術動畫，描繪神祕的夜間奇幻森林。中央的暗色山丘上有著發光的紫色蘑菇與閃爍的青色瀑布流向水潭。一顆明亮的白色發光光球以平滑的弧線向上飄向黑暗的星空並返回。色彩包含深藍色 #0a0a12、午夜藍 #12233f、鮮豔紫 #6b5ce7 與亮青色 #74b9ff。節奏緩慢平穩，帶有流暢的緩動感。時長 8 秒，1:1 比例。",
+    "analyzedDate": "2026-12-14",
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "subcategories": [
+      "線條動畫",
+      "環境意象",
+      "迴圈動畫"
+    ],
+    "gif": null,
+    "durationSec": 8.0,
+    "media": "image",
+    "image": "20261214-5a876a05.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://x.com/shanef3d/status/2131470277506724169",
+    "videoUrl": "https://x.com/shanef3d/status/2131470277506724169",
+    "segmentUrl": null,
+    "segment": {
+      "start": 6.0,
+      "end": 14.0,
+      "reason": "此區段完整展示了光點精靈自草叢升空、繞行至高點再落回地面的完整軌跡，是畫面中最具動態焦點的片段。"
+    },
+    "channel": "@shanef3d",
+    "platform": "x",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261214-57c756a9",
+    "title": "HP Studio | HP Limited Edition Scuderia Ferrari AI PC",
+    "url": "https://www.youtube.com/watch?v=pRbHNCxzaXU",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "高速光軌穿梭轉入金屬產品特寫的科技感動畫。",
+    "summary": "流暢的光軌線條在暗色空間中高速穿梭，隨後轉入筆電產品的細節特寫，呈現精緻的金屬材質與紅色光影交織。",
+    "bestFor": "最適合用於科技產品發表會與高端消費性電子的形象宣傳短片。",
+    "avoid": "不適合溫馨、手繪或步調緩慢的生活風格內容，因為高對比與快節奏會顯得過於侵略。",
+    "style": [
+      "Product",
+      "Sci-Fi",
+      "Dynamic",
+      "3D",
+      "sleek",
+      "high-tech",
+      "futuristic"
+    ],
+    "tags": [
+      "light-trails",
+      "product-showcase",
+      "high-tech",
+      "3d-animation",
+      "dynamic-camera",
+      "metallic",
+      "glowing",
+      "futuristic",
+      "red-accents"
+    ],
+    "palette": [
+      {
+        "hex": "#0a0a0a",
+        "role": "background"
+      },
+      {
+        "hex": "#e60012",
+        "role": "primary"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "accent"
+      },
+      {
+        "hex": "#222222",
+        "role": "surface"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "4.0s - 5.0s",
+        "curve": "ease-out",
+        "evidence": "The laptop smoothly decelerates into place, matching the momentum of the opening action."
+      },
+      {
+        "segment": "8.5s - 9.5s",
+        "curve": "linear",
+        "evidence": "Constant speed camera slide across the hardware vents."
+      }
+    ],
+    "beats": [
+      {
+        "t": 4.0,
+        "event": "Laptop opens up and reveals the glowing screen"
+      },
+      {
+        "t": 8.5,
+        "event": "Close up pan across the keyboard and vents"
+      },
+      {
+        "t": 10.0,
+        "event": "Final logo reveal on carbon fiber texture"
+      }
+    ],
+    "ae": {
+      "approach": "Use 3D camera tracker and Particular plugin for light trails, combined with track mattes for logo reveals.",
+      "plugins": [
+        "Trapcode Particular",
+        "Optical Flares"
+      ],
+      "nativeAlternative": "Use native 3D layers with Stroke effect on custom paths and glow filters."
+    },
+    "three": {
+      "approach": "Load a detailed GLTF 3D model of the laptop, apply custom metal roughness shaders, and use particle systems for the light streaks.",
+      "keyApis": [
+        "GLTFLoader",
+        "OrbitControls",
+        "MeshStandardMaterial",
+        "Points"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "利用光軌引導視線並自然過渡到產品特寫，11秒內完整展示外觀質感，非常適合科技產品發表。",
+        "adaptation": "改 16:9 比例，將中心模型替換為自家產品，主色調改為品牌相應色彩。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "快節奏的光軌穿梭與動態轉場具有強烈的視覺張力，能迅速吸引觀眾注意力。",
+        "adaptation": "縮短至 5 秒，尾聲直接收束至品牌標誌而不是產品全貌。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "質感精緻、光影流動感強，符合高端消費性電子產品的宣傳調性。",
+        "adaptation": "配合廣告秒數剪輯，保留前段光軌和後段核心特寫。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "3D 產品展示適合放在首頁吸引互動，但需要轉為 WebGL 即時渲染。",
+        "adaptation": "簡化光軌特效以優化網頁載入效能，改用互動式滑鼠旋轉視角。"
+      }
+    ],
+    "videoPromptEn": "A cinematic 3D product showcase animation, starting with glowing red light streaks flying through a dark void at high velocity, transitioning smoothly into macro close-ups of a sleek red metallic laptop on a reflective surface. Dynamic fast camera pans reveal carbon fiber textures, glowing keyboard details, and sharp corner edges. Sleek lighting, high contrast, futuristic aesthetic, red color #e60012 and dark charcoal background #0a0a0a, snappy ease-out motion, 11 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "電影級 3D 產品展示動畫，開場為發光的紅色光軌在黑暗空間中高速穿梭，流暢過渡至具反射性表面上、流線型紅色金屬筆電的微距特寫。動態快速運鏡揭示碳纖維紋理、發光的鍵盤細節與銳利的邊角。流暢光影、高對比、未來感美學、紅色 #e60012 與深炭色背景 #0a0a0a，俐落的緩出動態，11秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-14",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "產品介紹",
+      "3D動畫",
+      "光效",
+      "節目片頭"
+    ],
+    "gif": null,
+    "durationSec": 11.0,
+    "media": "image",
+    "image": "20261214-57c756a9.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=pRbHNCxzaXU",
+    "videoUrl": "https://www.youtube.com/watch?v=pRbHNCxzaXU",
+    "segmentUrl": "https://www.youtube.com/watch?v=pRbHNCxzaXU&t=4s",
+    "segment": {
+      "start": 4.0,
+      "end": 15.0,
+      "reason": "這段完整呈現了從抽象光軌收束、筆電展開到各細節特寫的精華過程，最能體現整支作品的動態設計與材質質感。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261213-f23e2b10",
     "title": "Evening exploration：AE 噪波與反射效果實驗",
     "url": "https://x.com/SeterMD/status/2130761344895131863",

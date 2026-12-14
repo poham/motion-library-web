@@ -1,5 +1,5 @@
 {
-  "total": 112,
+  "total": 114,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -255,7 +255,7 @@
       "key": "geometric_abstract",
       "name": "幾何抽象",
       "nameEn": "Geometric / Abstract",
-      "count": 11,
+      "count": 12,
       "subcategories": [
         {
           "name": "形狀變形",
@@ -263,7 +263,7 @@
         },
         {
           "name": "線條動畫",
-          "count": 5
+          "count": 6
         },
         {
           "name": "扁平圖形",
@@ -275,7 +275,7 @@
         },
         {
           "name": "迴圈動畫",
-          "count": 3
+          "count": 4
         },
         {
           "name": "陣列重複",
@@ -323,6 +323,10 @@
         },
         {
           "name": "大字排版",
+          "count": 1
+        },
+        {
+          "name": "環境意象",
           "count": 1
         }
       ]
@@ -554,11 +558,11 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 24,
+      "count": 25,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 24
+          "count": 25
         },
         {
           "name": "快節奏剪輯",
@@ -613,6 +617,18 @@
           "count": 2
         },
         {
+          "name": "產品介紹",
+          "count": 2
+        },
+        {
+          "name": "光效",
+          "count": 2
+        },
+        {
+          "name": "3D動畫",
+          "count": 2
+        },
+        {
           "name": "大字排版",
           "count": 1
         },
@@ -629,15 +645,7 @@
           "count": 1
         },
         {
-          "name": "產品介紹",
-          "count": 1
-        },
-        {
           "name": "說明動畫",
-          "count": 1
-        },
-        {
-          "name": "光效",
           "count": 1
         },
         {
@@ -646,10 +654,6 @@
         },
         {
           "name": "線條動畫",
-          "count": 1
-        },
-        {
-          "name": "3D動畫",
           "count": 1
         }
       ]

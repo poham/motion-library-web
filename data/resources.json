@@ -1,5 +1,77 @@
 [
   {
+    "id": "x-2131336546087514294",
+    "type": "作品分享",
+    "title": "Three.js 小星球 BMX：滾動世界、賽道無限循環的互動 3D 動畫",
+    "summary": "設計師兼開發者 @loouis___ 用 Three.js 做的互動小品：BMX 車手在一顆小星球上騎，滾動整個世界讓賽道一直循環，結尾還有後空翻。示範了「小星球（tiny planet）」球面座標配置、跟隨鏡頭與循環賽道的做法，風格乾淨、色塊簡潔，可作為網頁 3D 互動、無限循環動態與 low-poly 場景的參考。Three.js 官方帳號轉分享後獲得大量互動（官方轉貼約 8,400 讚）。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGL"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "目前只有影片示範，作者說還在早期階段，沒有公開可玩的連結或原始碼",
+      "作者是接案設計師（簡介寫接 AU/UK/US 案子），貼文本身不是接案廣告",
+      "今天 6 次搜尋額度用完，沒讀回覆"
+    ],
+    "postUrl": "https://x.com/loouis___/status/2131336546087514294",
+    "author": "@loouis___",
+    "credit": [],
+    "links": [
+      "https://x.com/threejs/status/2131348620851159376"
+    ],
+    "likes": 380,
+    "bookmarks": 198,
+    "image": "res-x-2131336546087514294.jpg",
+    "added": "2026-12-14",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2131403381457535280",
+    "type": "工具/腳本",
+    "title": "PixelForge AI：本機優先的像素美術工作室（AI 代理同畫布協作、244 種程序化像素特效）",
+    "summary": "桌面版／本機網頁版的像素美術與動畫工具：繪圖、圖層、調色盤、影格動畫、圖塊（tileset）都在同一個畫布完成，內建 244 種 pixelfx 程序化像素特效，可匯出 PNG 影格、sprite sheet、GIF，以及 Unity／Godot 4／Phaser／Aseprite 格式。可透過 MCP 接 Cursor、Claude Code、Codex，讓 AI 代理跟你共用圖層、調色盤與復原紀錄一起畫；不接 AI 也能當一般像素編輯器用，手動或 AI 繪製過程還能輸出成 speedpaint 縮時。適合做像素風動態素材、角色循環與遊戲 UI 小動效。",
+    "details": [],
+    "software": [
+      "Windows",
+      "macOS",
+      "Linux",
+      "MCP",
+      "Cursor",
+      "Claude Code",
+      "Codex"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "免費",
+    "caveats": [
+      "AGPL-3.0 授權：改程式碼後若對外提供服務需開源，商用整合前要留意",
+      "倉庫很新（2026-11-25 建立，約 47 星，最後更新 12/08），穩定度未知",
+      "AI 協作要另外接自己的 AI IDE／模型額度；@dextune 是監看帳號（門檻 50 讚，轉介他人專案）",
+      "今天 6 次搜尋額度用完，沒讀回覆；和 12/13 的 Pixel Studio 定位相近，可擇一試"
+    ],
+    "postUrl": "https://x.com/dextune/status/2131403381457535280",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/Suturobery/pixelforge-ai"
+    ],
+    "likes": 147,
+    "bookmarks": 132,
+    "image": "res-x-2131403381457535280.jpg",
+    "added": "2026-12-14",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2130973300377395215",
     "type": "工具/腳本",
     "title": "Pixel Studio：開源 AI 像素美術工作室（遮罩外像素一格不動、可只重生指定影格）",
