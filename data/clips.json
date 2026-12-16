@@ -1,5 +1,596 @@
 [
   {
+    "id": "20261216-e753fd1d",
+    "title": "Eddie Lee：森林巨石頭像與時鐘機關像素風 diorama 動畫",
+    "url": "https://x.com/eddietree/status/2131158936925708439",
+    "site": "X",
+    "author": "@eddietree",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "超現實森林巨石機械雕像的緩慢循環微動態",
+    "summary": "在充滿綠意與機械結構的超現實場景中，一顆巨大的半剖面雕像靜靜立於森林，內部齒輪與時鐘微幅運轉，微小的人物順著梯子向上攀爬。",
+    "bestFor": "最適合用於需要濃厚藝術感與沈浸式氛圍的網頁背景、藝術短片片頭或循環動態視覺。",
+    "avoid": "節奏極為緩慢且無明確快節奏訊息，不適合需要快速傳遞資訊的廣告或快剪社群短影音。",
+    "style": [
+      "3D",
+      "Geometric/Abstract",
+      "surreal",
+      "detailed",
+      "isometric",
+      "vintage",
+      "pixelated"
+    ],
+    "tags": [
+      "surreal",
+      "isometric",
+      "3d-animation",
+      "mechanical",
+      "looping",
+      "fantasy",
+      "detailed",
+      "environment"
+    ],
+    "palette": [
+      {
+        "hex": "#3b4d3c",
+        "role": "background foliage"
+      },
+      {
+        "hex": "#d6d2c4",
+        "role": "primary statue"
+      },
+      {
+        "hex": "#e0a96d",
+        "role": "accent wood and gears"
+      },
+      {
+        "hex": "#d86b72",
+        "role": "accent pink flower"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "mechanical rotation",
+        "curve": "linear",
+        "evidence": "0.0s to 10.0s gear rotation maintains a constant angular velocity suitable for seamless looping."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "loop start"
+      },
+      {
+        "t": 5.0,
+        "event": "midpoint ambient sway peak"
+      },
+      {
+        "t": 10.0,
+        "event": "loop end"
+      }
+    ],
+    "ae": {
+      "approach": "Assemble rendered 3D passes, apply adjustment layers for color grading, and loop pre-composed gear rotation layers.",
+      "plugins": [],
+      "nativeAlternative": "Use native time remapping and expression loops for animated texture layers."
+    },
+    "three": {
+      "approach": "Load a detailed 3D GLTF scene with stipple shader materials, animate gear rotation matrices in requestAnimationFrame loop.",
+      "keyApis": [
+        "WebGLRenderer",
+        "AnimationMixer",
+        "ShaderMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 5,
+        "why": "10秒內無縫循環，精緻的微動態與獨特視覺風格非常適合當作沈浸式網站的背景或主視覺。",
+        "adaptation": "改為響應式比例，將主視覺置中並確保檔案大小優化以利網頁載入。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "細膩的奇幻氛圍與緩慢節奏，營造神祕感，適合作為藝術或文藝類影片的開場。",
+        "adaptation": "時長維持 10 秒，前後可加入淡入淡出遮罩並預留疊加標題字卡的位置。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "靜止中有微動態，適合作為哲學、藝術或創意主題簡報的過場或背景循環。",
+        "adaptation": "調整尺寸為 16:9，降低周圍樹葉對文字閱讀的干擾。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 2,
+        "why": "風格強烈但缺乏直接的產品關聯，僅適合特定文創或設計類產品的形象襯托。",
+        "adaptation": "將產品融入畫面中央或替換部分機械結構為產品特徵。"
+      }
+    ],
+    "videoPromptEn": "A detailed 3D surreal isometric animation of a massive bisected stone statue in a lush forest, featuring rotating golden gears inside, a blooming pink flower with an eye, and dense green trees swaying gently. Vintage stippled graphic texture style, muted earthy color palette with moss green (#3b4d3c), stone gray (#d6d2c4), and warm gold (#e0a96d). Slow ambient motion, seamless loop, 10 seconds, 1:1 aspect ratio.",
+    "videoPromptZh": "精細的 3D 超現實等距視角動畫，巨大的半剖面石雕立於茂密森林中，內部有金色旋轉齒輪、帶有眼睛的粉紅開花植物，以及微幅搖曳的濃密綠樹。復古點描繪畫質感，低彩度大地色系包含苔綠色（#3b4d3c）、石灰色（#d6d2c4）與暖金色（#e0a96d）。緩慢的環境動態、無縫循環，10 秒，1:1 畫面比例。",
+    "analyzedDate": "2026-12-16",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "環境意象",
+      "迴圈動畫",
+      "材質光影"
+    ],
+    "gif": null,
+    "durationSec": 10.0,
+    "media": "image",
+    "image": "20261216-e753fd1d.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://x.com/eddietree/status/2131158936925708439",
+    "videoUrl": "https://x.com/eddietree/status/2131158936925708439",
+    "segmentUrl": null,
+    "segment": {
+      "start": 0.0,
+      "end": 10.0,
+      "reason": "整段 10 秒為完整的環境微動態循環，完美展現超現實場景中各個細節的動態與氛圍。"
+    },
+    "channel": "@eddietree",
+    "platform": "x",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261216-7d6d4abd",
+    "title": "Vicente - Animated Typeface",
+    "url": "https://www.youtube.com/watch?v=iiflSZIT584",
+    "site": "YouTube",
+    "author": "Animography",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "幾何圖形拼貼組合而成的動態字體排版",
+    "summary": "幾何結構的字體在畫面中逐字組合拼貼，伴隨豐富的色彩替換與形狀變形，展現富有律動感的動態排版風格。",
+    "bestFor": "最適合用於需要強烈視覺節奏與幾何美感的標題字卡與片頭動畫。",
+    "avoid": "不適合長篇敘事或需要大量細節說明的資訊圖表動畫。",
+    "style": [
+      "kinetic typography",
+      "geometric abstract",
+      "2D",
+      "flat design",
+      "geometric",
+      "colorful"
+    ],
+    "tags": [
+      "kinetic-typography",
+      "geometric-shapes",
+      "flat-design",
+      "color-blocking",
+      "vector-animation",
+      "dynamic-layout",
+      "clean-motion"
+    ],
+    "palette": [
+      {
+        "hex": "#FFB703",
+        "role": "background"
+      },
+      {
+        "hex": "#1D3557",
+        "role": "primary"
+      },
+      {
+        "hex": "#E63946",
+        "role": "accent"
+      },
+      {
+        "hex": "#F1FAEE",
+        "role": "secondary"
+      },
+      {
+        "hex": "#2A9D8F",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "Letter scale and appearance",
+        "curve": "cubic-bezier(0.1, 0.9, 0.2, 1)",
+        "evidence": "Letters snap into final scale quickly with a sharp deceleration at the end of the motion."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Background wipe and start of letter assembly"
+      },
+      {
+        "t": 2.0,
+        "event": "Full word formation and color stabilization"
+      },
+      {
+        "t": 4.0,
+        "event": "Transition wipe to next scene"
+      }
+    ],
+    "ae": {
+      "approach": "Vector shape layers animated with scale and position keyframes, utilizing track mattes for geometric reveals and solid color background wipes.",
+      "plugins": [],
+      "nativeAlternative": "Use native After Effects shape layer animators and expression-driven loops for modular letter construction."
+    },
+    "three": {
+      "approach": "Orthographic camera setup rendering 2D canvas textures or SVG shape geometries mapped with flat shader materials.",
+      "keyApis": [
+        "SVGLoader",
+        "OrthographicCamera",
+        "Tween.js"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 3,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4秒內完成精準的文字聚合與背景轉換，節奏明快且視覺強烈，非常適合作為短片或頻道的開場字卡。",
+        "adaptation": "將文字內容替換為品牌名稱或影片標題，時長維持4秒，配色改用品牌指定色組。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 4,
+        "why": "幾何美學與清晰的排版能有效吸引觀眾目光，適合用來展示核心標題或章節名稱。",
+        "adaptation": "改為 16:9 簡報比例，降低背景色彩對比度以突顯可讀性，並延長停格時間。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "吸睛的色彩與動態節奏極具停留率，能在前三秒抓住觀看者的注意力。",
+        "adaptation": "將畫面比例裁切為 9:16，字體縮放比例放大 1.2 倍以適應手機螢幕。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 3,
+        "why": "適合用來強調產品特色字句，但需要搭配實際產品畫面交替使用。",
+        "adaptation": "保留前 2 秒的字體動畫作為轉場過場，後續銜接產品特寫鏡頭。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 3,
+        "why": "利用色塊橫向滑動與幾何變形，可以自然地帶出下一個章節的主題。",
+        "adaptation": "縮短整體動畫至 2 秒，強化側向滑動的速度感與覆蓋率。"
+      }
+    ],
+    "videoPromptEn": "Flat vector animation, 4 seconds, 16:9 aspect ratio. A custom geometric display typography piece assembles from individual vector lines, arcs, and circles in the center of the frame. Snappy ease-out motion with dynamic scaling. Solid background transitions from bright yellow #FFB703 to deep blue #1D3557 via horizontal color wipes. Vibrant color palette including coral red #E63946, mint green #2A9D8F, and off-white #F1FAEE. Clean design, minimal aesthetic, high contrast.",
+    "videoPromptZh": "平面向量動畫，4 秒，16:9 比例。畫面中央由獨立的向量線條、圓弧與圓形組合拼貼成幾何裝飾字體。具備俐落緩動與動態縮放效果。背景透過橫向色塊擦除，從明亮黃色 #FFB703 轉換為深藍色 #1D3557。鮮豔配色包含珊瑚紅 #E63946、薄荷綠 #2A9D8F 與米白色 #F1FAEE。簡潔設計，極簡美學，高對比度。",
+    "analyzedDate": "2026-12-16",
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "subcategories": [
+      "字卡排版",
+      "幾何形狀",
+      "向量動畫",
+      "色彩替換"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261216-7d6d4abd.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=iiflSZIT584",
+    "videoUrl": "https://www.youtube.com/watch?v=iiflSZIT584",
+    "segmentUrl": "https://www.youtube.com/watch?v=iiflSZIT584&t=4s",
+    "segment": {
+      "start": 4.0,
+      "end": 8.0,
+      "reason": "這段完整展示了幾何字體從零組裝、色彩變化到背景色塊轉場的標準流程，動態節奏與視覺風格最為集中典型。"
+    },
+    "channel": "Animography",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261216-55df3279",
+    "title": "Crazy Enough - Title Sequence",
+    "url": "https://www.youtube.com/watch?v=GrTbTzcZgrc",
+    "site": "YouTube",
+    "author": "Jorge R. Canedo E.",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "雙色圓形彈跳碰撞並沿幾何細線旋轉轉場。",
+    "summary": "雙色圓形在深色背景上進行節奏性彈跳碰撞，搭配斜向細線進行旋轉與軌道擺動，最後銜接幾何圖形與文字彈出。",
+    "bestFor": "適合簡潔俐落的幾何風格開場、動態字卡與章節轉場。",
+    "avoid": "不適合需要複雜 3D 材質光影或沉浸式實拍場景的專案。",
+    "style": [
+      "Geometric Abstract",
+      "Flat Motion",
+      "2D",
+      "Minimalist",
+      "Playful",
+      "Vector"
+    ],
+    "tags": [
+      "geometric-abstract",
+      "kinetic-typography",
+      "flat-design",
+      "2d-animation",
+      "circle-motion",
+      "minimalist"
+    ],
+    "palette": [
+      {
+        "hex": "#1B2A32",
+        "role": "background"
+      },
+      {
+        "hex": "#F3BE36",
+        "role": "primary"
+      },
+      {
+        "hex": "#16325C",
+        "role": "secondary"
+      },
+      {
+        "hex": "#E6DFC8",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "17.5s - 21.0s",
+        "curve": "cubic-bezier(0.175, 0.885, 0.32, 1.275)",
+        "evidence": "畫面中圓形碰撞後快速彈開並迅速減速停駐，具備顯著回彈特性，符合 back-out / elastic 緩動。"
+      },
+      {
+        "segment": "21.5s - 24.0s",
+        "curve": "cubic-bezier(0.77, 0, 0.175, 1)",
+        "evidence": "斜線出現後加速旋轉，在接近水平位置時顯著減速，呈現典型的 fast-in slow-out 曲線。"
+      },
+      {
+        "segment": "25.5s - 27.5s",
+        "curve": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "evidence": "方塊與文字在 3-4 個影格內快速跳出並迅速安定，屬於強烈 ease-out。"
+      }
+    ],
+    "beats": [
+      {
+        "t": 17.5,
+        "event": "Blue and yellow circles enter screen and begin colliding"
+      },
+      {
+        "t": 20.5,
+        "event": "Typography 'ANAGABY' pops out adjacent to circles"
+      },
+      {
+        "t": 21.5,
+        "event": "Thin line slashes across diagonally"
+      },
+      {
+        "t": 23.5,
+        "event": "Line rotates 360 degrees sweeping shapes"
+      },
+      {
+        "t": 25.5,
+        "event": "Square grid transitions in revealing 'MUSIC BY'"
+      }
+    ],
+    "ae": {
+      "approach": "Animate Shape Layer positions, scales, and trim paths. Apply layer parenting and snappy graph editor keyframe speed curves.",
+      "plugins": [],
+      "nativeAlternative": "Fully achievable using native AE shape layers and parenting."
+    },
+    "three": {
+      "approach": "Render 2D planar meshes with CircleGeometry and BufferGeometry lines, animating transforms via GSAP easing curves.",
+      "keyApis": [
+        "THREE.Mesh",
+        "THREE.CircleGeometry",
+        "THREE.BufferGeometry",
+        "GSAP Timeline"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 3,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "簡報",
+        "fit": 5,
+        "why": "極簡幾何圖形搭配文字彈出，長度與節奏適合當章節切換頁。",
+        "adaptation": "將寬高比改為 16:9，換上簡報主題文字與品牌主色。"
+      },
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 4,
+        "why": "雙色圓形的碰撞與軌道幾何感能明確引導視覺聚焦到中央。",
+        "adaptation": "將最後出現的圖形替換為品牌 Logo 圖標與標準字。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "線條旋轉與圖形開合的動態具備良好視覺遮蔽效果。",
+        "adaptation": "增加全螢幕形變遮罩，將影片下一個畫面接在線條旋轉之後。"
+      }
+    ],
+    "videoPromptEn": "Static medium shot of clean minimalist 2D geometric animation on dark teal background (#1b2a32). At 0-2s, a vibrant yellow circle (#f3be36) and dark blue circle (#16325c) collide and bounce rhythmically. At 2-4s, a thin cream line (#e6dfc8) slashes across, rotating smoothly like a pendulum to guide circles in orbital motion. Crisp flat vector style, snappy ease-out bounce motion, high contrast composition, 16:9 aspect ratio, 10 seconds duration.",
+    "videoPromptZh": "深青色背景（#1b2a32）上的極簡 2D 幾何動態中景。0-2 秒亮黃圓形（#f3be36）與深藍圓形（#16325c）進行有節奏的彈跳碰撞；2-4 秒奶白細線（#e6dfc8）劃過並旋轉，引導圓形做軌道繞行。向量扁平風格，活潑彈跳緩動，16:9 比例，時長 10 秒。",
+    "analyzedDate": "2026-12-16",
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "subcategories": [
+      "形狀變形",
+      "扁平圖形",
+      "線條動畫",
+      "字卡排版"
+    ],
+    "gif": null,
+    "durationSec": 10.0,
+    "media": "image",
+    "image": "20261216-55df3279.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=GrTbTzcZgrc",
+    "videoUrl": "https://www.youtube.com/watch?v=GrTbTzcZgrc",
+    "segmentUrl": "https://www.youtube.com/watch?v=GrTbTzcZgrc&t=17s",
+    "segment": {
+      "start": 17.5,
+      "end": 27.5,
+      "reason": "此段集中展現了雙色圓形與幾何線條的物理碰撞、擺動與旋轉轉場，極具代表性地呈現了整體的流暢手繪感與俐落幾何動態風格。"
+    },
+    "channel": "Jorge R. Canedo E.",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261216-0220a324",
+    "title": "Hublot MP-10 Tourbillon | Launch Film",
+    "url": "https://www.youtube.com/watch?v=KWU10cweRl4",
+    "site": "YouTube",
+    "author": "Tendril Studio",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "黑白極簡風格的 3D 精密機械機芯拆解與運轉展示。",
+    "summary": "以極簡黑白高質感風格展示精密腕錶內部的 3D 機芯零件拆解與機械運轉過程。",
+    "bestFor": "高端精品或硬體科技產品的精密構造與材質展示。",
+    "avoid": "快節奏促銷廣告或色彩活潑繽紛的平價消費品。",
+    "style": [
+      "3d",
+      "product_display",
+      "monochrome",
+      "3D",
+      "futuristic",
+      "minimalist",
+      "luxurious",
+      "industrial"
+    ],
+    "tags": [
+      "mechanical-watch",
+      "3d-product",
+      "cad-explode",
+      "blueprint",
+      "monochrome",
+      "luxury-animation"
+    ],
+    "palette": [
+      {
+        "hex": "#FFFFFF",
+        "role": "background / lighting"
+      },
+      {
+        "hex": "#000000",
+        "role": "primary subject / shadow"
+      },
+      {
+        "hex": "#808080",
+        "role": "secondary metal / midtone"
+      },
+      {
+        "hex": "#D6D6D6",
+        "role": "glass outline / blueprint line"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "00:08.000 - 00:10.500",
+        "curve": "ease-out",
+        "evidence": "零件進場時速度逐漸放緩並精準停留定位。"
+      },
+      {
+        "segment": "00:10.500 - 00:13.500",
+        "curve": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "evidence": "線性重錘滑動呈現極順暢的加速與減速停頓。"
+      }
+    ],
+    "beats": [
+      {
+        "t": 8.0,
+        "event": "Roller mechanism components lock into exploded perspective over blueprint background."
+      },
+      {
+        "t": 10.5,
+        "event": "Camera tilts to focus on linear weight module with text annotation."
+      },
+      {
+        "t": 12.5,
+        "event": "Linear weights perform reciprocating sliding movement."
+      },
+      {
+        "t": 15.0,
+        "event": "Components settle into final integrated layout."
+      }
+    ],
+    "ae": {
+      "approach": "3D 渲染圖層合成，加上向量藍圖線條 Reveal、深層景深 Blur 與色階調整。",
+      "plugins": [
+        "Frischluft Lenscare",
+        "Red Giant Optics Compensation"
+      ],
+      "nativeAlternative": "使用 AE 內建 Camera Lens Blur 搭配 Depth Map 做景深切換。"
+    },
+    "three": {
+      "approach": "載入 GLTF 3D 模型，設定 MeshPhysicalMaterial (transmission, roughness, metalness)，並透過 GSAP 綁定運鏡與零件位移。",
+      "keyApis": [
+        "THREE.MeshPhysicalMaterial",
+        "THREE.GLTFLoader",
+        "GSAP Timeline"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 5,
+      "ai": 4
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "高精度展示產品內部精密構造與工藝細節，深具專業與高端感。",
+        "adaptation": "替換為自家的 3D 機械或電子產品模型，修改藍圖標註文字。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "黑白極簡與玻璃金屬質感適合高端奢華品牌宣傳片段。",
+        "adaptation": "裁切為 9:16，縮短單一畫面時長以提升剪輯節奏。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "斜視角與技術圖紙背景適合在網頁中結合滾動控制作動。",
+        "adaptation": "輸出為 WebGL 3D 場景或 Lottie/MP4 綁定頁面 scroll 進度。"
+      }
+    ],
+    "videoPromptEn": "Macro 3D render animation of an intricate mechanical watch movement, transparent glass and polished black steel components, sliding linear weights and spinning gears over a minimalist white technical blueprint background, soft studio lighting, ultra-realistic textures, smooth diagonal camera motion, monochrome black and white palette (#000000, #FFFFFF, #808080), 8 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "控制說明：微距 3D 機械機芯特寫，透明玻璃與黑色金屬零件在白色技術藍圖背景上滑動運轉，棚拍光影與逼真材質，流暢斜角運鏡，黑白配色（#000000, #FFFFFF），長度 8 秒，16:9 畫面。",
+    "analyzedDate": "2026-12-16",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "材質光影",
+      "產品展示",
+      "3D動畫",
+      "圖形聚合"
+    ],
+    "gif": null,
+    "durationSec": 8.0,
+    "media": "image",
+    "image": "20261216-0220a324.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=KWU10cweRl4",
+    "videoUrl": "https://www.youtube.com/watch?v=KWU10cweRl4",
+    "segmentUrl": "https://www.youtube.com/watch?v=KWU10cweRl4&t=8s",
+    "segment": {
+      "start": 8.0,
+      "end": 16.0,
+      "reason": "展現精密的 3D 機械零件拆解與作動細節，結合極簡線條藍圖與高質感金屬/玻璃材質渲染，最具代表性。"
+    },
+    "channel": "Tendril Studio",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261214-5a876a05",
     "title": "shanef3d：夜色螢光蘑菇與瀑布像素風 diorama 動畫",
     "url": "https://x.com/shanef3d/status/2131470277506724169",
@@ -1635,8 +2226,8 @@
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261211-b2a30d61",
@@ -1792,8 +2383,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261211-5b58857a",
@@ -1950,8 +2541,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261211-350561fe",
@@ -2089,8 +2680,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261211-28a8ad2f",
@@ -2250,8 +2841,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261210-e4be08f6",
@@ -3706,8 +4297,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261208-c2151807",
@@ -3865,8 +4456,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261208-a05b6077",
@@ -4016,8 +4607,8 @@
     },
     "channel": "Ordinary Folk",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261208-a0024324",
@@ -4173,8 +4764,8 @@
     },
     "channel": "Ordinary Folk",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261208-4ae8040a",
@@ -4321,8 +4912,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261207-acd7d4da",
@@ -5862,8 +6453,8 @@
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261205-a96c66d3",
@@ -6000,8 +6591,8 @@
     },
     "channel": "@eddietree",
     "platform": "x",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261205-552e9988",
@@ -6139,8 +6730,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261205-31a81660",
@@ -6290,8 +6881,8 @@
     },
     "channel": "@GoogleDesign",
     "platform": "x",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261205-0d7d4a54",
@@ -6445,8 +7036,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261204-c7590e7b",
@@ -7902,8 +8493,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261202-80aa533f",
@@ -8058,8 +8649,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261202-7ff561ee",
@@ -8211,8 +8802,8 @@
     },
     "channel": "@akella",
     "platform": "x",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261202-6583961e",
@@ -8360,8 +8951,8 @@
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261202-4a418977",
@@ -8501,8 +9092,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261201-ec18cee4",
@@ -10092,8 +10683,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261129-99fc3653",
@@ -10247,8 +10838,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261129-4d022117",
@@ -10386,8 +10977,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261129-4c5e1bce",
@@ -10539,8 +11130,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261129-175157c5",
@@ -10692,8 +11283,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261128-af0db6b7",
@@ -12360,8 +12951,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261126-6c304d2b",
@@ -12504,8 +13095,8 @@
     },
     "channel": "@akella",
     "platform": "x",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261126-6b706d9b",
@@ -12658,8 +13249,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261126-1b5715bc",
@@ -12797,8 +13388,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261125-ed125774",
