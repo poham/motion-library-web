@@ -1,5 +1,190 @@
 [
   {
+    "id": "x-2133273784983355654",
+    "type": "插件",
+    "title": "Physika：給 Blender 與 AI 代理用的開源剛體／破壞物理引擎，烘焙快 2.4–22 倍",
+    "summary": "Ravi Parikh／Voyager 發布的免費開源物理引擎，以遊戲引擎 Jolt（《地平線 西域禁地》用的那套）取代 Blender 內建 Bullet。Blender 外掛在場景屬性加一顆 Bake 鍵，沿用 Blender 自己的剛體設定；也能用指令列（uvx physika）或純 Python 建場景、匯出 USD／Alembic 給 Houdini、Unreal、C4D 流程。支援混凝土、石、木、玻璃的真實碎裂、受力斷裂與粉塵。官方基準：14.5 萬骨牌 2 分 14 秒（Blender 49 分）、10 萬顆落石 5 分 10 秒（Blender 53 分）。適合做大樓爆破、骨牌、落石崩塌這類大量剛體 motion 鏡頭，也能讓 Claude Code 等代理用文字描述生成破壞鏡頭。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Python",
+      "USD",
+      "Alembic",
+      "Claude Code"
+    ],
+    "category": "particles_fx",
+    "categoryName": "粒子 / 特效",
+    "price": "免費",
+    "caveats": [
+      "只支援 Blender 4.5 以上（不支援 4.2 LTS）",
+      "0.2.0 版只有剛體與碎裂（含粉塵），全部跑 CPU；布料、煙、水還在路線圖（回覆區有人特別在等布料）",
+      "移動物件用凸包碰撞，小於物件約 1% 的縫隙會被合起來；碎裂切面是平面",
+      "引擎 MIT／Apache-2.0，Blender 外掛是 GPL-3.0",
+      "剛發布（12/16），加速倍數是作者自己的基準測試"
+    ],
+    "postUrl": "https://x.com/ravisparikh/status/2133273784983355654",
+    "author": "@ravisparikh",
+    "credit": [],
+    "links": [
+      "https://github.com/voyager-so/physika",
+      "https://tympanus.net/codrops/discover/physika/"
+    ],
+    "likes": 1588,
+    "bookmarks": 1828,
+    "image": "res-x-2133273784983355654.jpg",
+    "added": "2026-12-17",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2132485780388073814",
+    "type": "教學/技巧",
+    "title": "norio：用 AI 代理 38 分鐘生成鎌倉高校前踏切的寫實 Three.js 場景（附完整 prompt）",
+    "summary": "日本開發者 norio 公開完整 prompt（日文），讓 GPT-6.3 Astra（max）花 38 分鐘寫出可在瀏覽器即時跑的寫實 Three.js 場景：鎌倉高校前 1 號踏切、江之電、夕陽逆光的相模湾，含 HDR 全域光照、海面高光、潮霧體積光、一人稱步行鏡頭（頭部晃動、自動曝光、鏡頭變形、底片顆粒）。prompt 的寫法很值得參考：分「舞台／光線與大氣／鏡頭體驗／開發流程」四段，要求代理自己截圖檢查並反覆調光（look dev）、用子代理分工。Three.js 官方轉分享。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGL",
+      "GPT-6.3 Astra"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "只有影片和 prompt，沒有公開可玩的網址或原始碼（回覆裡有人問連結，作者沒回）",
+      "用的是付費模型最高檔（max）跑 38 分鐘，token 成本高",
+      "回覆串裡別人貼的「伊斯坦堡版」被質疑是既有實拍影片，非本作"
+    ],
+    "postUrl": "https://x.com/norio/status/2132485780388073814",
+    "author": "@norio",
+    "credit": [],
+    "links": [
+      "https://x.com/threejs/status/2132517980106113184"
+    ],
+    "likes": 1922,
+    "bookmarks": 1698,
+    "image": "res-x-2132485780388073814.jpg",
+    "added": "2026-12-17",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2132612851642827213",
+    "type": "工具/腳本",
+    "title": "Reverse Animate Anything：把現成角色動畫轉到 AI 生成的 3D 模型上（重建骨架＋腳步 IK）",
+    "summary": "開源的動畫重定向引擎與 CLI：給它一個已綁骨的來源角色或生物、它的動畫片段，加上一個 AI 生成的目標模型（沒骨架也可以），就會自動重建骨架、把動作轉過去，並做腳步 IK 防滑，輸出無損 GLB。附離線檢查工具：時間軸拖拉、關節疊圖、追蹤缺口與「最差影格」連結，還能和上一版逐鏡頭比對骨骼方向做回歸檢查。適合 Meshy、Tripo 等生成的角色快速套走路、跑步動作做 3D 角色 motion。",
+    "details": [],
+    "software": [
+      "GLB",
+      "Python",
+      "CLI",
+      "Meshy",
+      "Blender"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "免費",
+    "caveats": [
+      "不含角色、動畫片段與貼圖，要自備已綁骨的來源角色與動畫",
+      "倉庫 2026-12-11 才建立（約 100 星，MIT），很新、穩定度未知",
+      "@dextune 是轉介帳號，不是作者本人；回覆區只有 4 則，沒有實測回饋"
+    ],
+    "postUrl": "https://x.com/dextune/status/2132612851642827213",
+    "author": "@dextune",
+    "credit": [
+      "GameFXAI（GitHub 專案作者）"
+    ],
+    "links": [
+      "https://github.com/GameFXAI/reverse-animate-anything"
+    ],
+    "likes": 604,
+    "bookmarks": 819,
+    "image": "res-x-2132612851642827213.jpg",
+    "added": "2026-12-17",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2132460607932866623",
+    "type": "插件",
+    "title": "Patinel Shader：124 種免貼圖的 Blender 程序化 PBR 材質，附邊緣磨損與一鍵烘焙",
+    "summary": "Blender 外掛，內建 124 種程序化 PBR 材質（不用任何圖檔，搬 .blend 不會掉貼圖），可一次套到所有選取物件；Box mapping 讓沒有 UV 的模型也能直接用。邊緣磨損依模型幾何自動產生、不用手畫遮罩，還有重力方向的底部髒污遮罩。可把 Base Color、Roughness、Metallic、OpenGL Normal 烘成各物件的貼圖組，方便帶到其他軟體。適合 3D motion 快速做金屬、塗裝、舊化質感。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Cycles"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "烘焙貼圖需要用 Cycles",
+      "GPL-3.0 授權；倉庫 2026-12-08 建立（約 130 星），很新",
+      "@dextune 是監看帳號（門檻 50 讚）、轉介他人專案；回覆區沒有實測回饋",
+      "程序化材質在複雜場景可能比貼圖慢，需要時再烘成貼圖"
+    ],
+    "postUrl": "https://x.com/dextune/status/2132460607932866623",
+    "author": "@dextune",
+    "credit": [
+      "egenbearo1986（GitHub 專案作者）"
+    ],
+    "links": [
+      "https://github.com/egenbearo1986/patinel-shader"
+    ],
+    "likes": 71,
+    "bookmarks": 103,
+    "image": "res-x-2132460607932866623.jpg",
+    "added": "2026-12-17",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2132490544903499852",
+    "type": "工具/腳本",
+    "title": "Live2D Agent Kit：一張動漫插畫自動拆層、綁定，做成可拖拉的 Live2D 風 WebGL 角色",
+    "summary": "開源工作流：從單張動漫插畫對齊生成圖、自動拆出圖層並做視覺品質檢查，再綁進 WebGL2 網格檢視器即時預覽。頭髮與衣服有彈簧物理與風的模擬，拖動身體時頭頸會保持相連。附給 Antigravity、Claude Code、Cursor、Codex 用的綁定 skill，檢視器不用打包或 build 就能跑，內含 5 個示範角色。適合做 Live2D 風的角色待機、擺動動畫或互動角色原型。",
+    "details": [],
+    "software": [
+      "WebGL2",
+      "Claude Code",
+      "Cursor",
+      "Antigravity",
+      "Codex"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "免費",
+    "caveats": [
+      "不是官方 Live2D Cubism，輸出是自家 WebGL2 檢視器格式，不能直接進 Cubism Editor",
+      "倉庫 2026-12-10 建立後只有一次推送（約 8 星，MIT），維護狀況未知",
+      "@dextune 是監看帳號（門檻 50 讚），回覆區 0 則"
+    ],
+    "postUrl": "https://x.com/dextune/status/2132490544903499852",
+    "author": "@dextune",
+    "credit": [
+      "dongpen-max（GitHub 專案作者）"
+    ],
+    "links": [
+      "https://github.com/dongpen-max/live2d-agent-kit"
+    ],
+    "likes": 60,
+    "bookmarks": 73,
+    "image": "res-x-2132490544903499852.jpg",
+    "added": "2026-12-17",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2132294232258023530",
     "type": "作品分享",
     "title": "Woolgathering：拉一片雲就變成綿羊的 Three.js 黃昏草原互動小品",
@@ -463,8 +648,8 @@
     "added": "2026-12-11",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2130271187179815124",
@@ -496,8 +681,8 @@
     "added": "2026-12-11",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2130513566826660059",
@@ -533,8 +718,8 @@
     "added": "2026-12-11",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2130246024526721324",
@@ -566,8 +751,8 @@
     "added": "2026-12-11",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2129070614455501184",
@@ -1056,8 +1241,8 @@
     "added": "2026-12-07",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2129139715790049609",
@@ -1088,8 +1273,8 @@
     "added": "2026-12-07",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2128798974157193306",
@@ -1121,8 +1306,8 @@
     "added": "2026-12-07",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2129714017442967946",
@@ -1153,8 +1338,8 @@
     "added": "2026-12-07",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2128476776074768684",
@@ -1618,8 +1803,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2126715239609889255",
@@ -1652,8 +1837,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2126707694241517595",
@@ -1686,8 +1871,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2126679302611837191",
@@ -1719,8 +1904,8 @@
     "added": "2026-12-01",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2126390605810933796",
@@ -2188,8 +2373,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2125683741590999321",
@@ -2217,8 +2402,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2125242787478257794",
@@ -2251,8 +2436,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2125175096323260773",
@@ -2284,8 +2469,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2125197749364600927",
@@ -2318,8 +2503,8 @@
     "added": "2026-11-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2124858003341894039",
@@ -2823,8 +3008,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
-    "canvasTitle": "Motion 工具與新知 第 5 頁"
+    "canvasPage": "6d6ed24a-4e64-434b-9322-14846f8f298a",
+    "canvasTitle": "Motion 工具與新知 第 6 頁"
   },
   {
     "id": "x-2123748194441933013",
@@ -2857,8 +3042,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
-    "canvasTitle": "Motion 工具與新知 第 5 頁"
+    "canvasPage": "6d6ed24a-4e64-434b-9322-14846f8f298a",
+    "canvasTitle": "Motion 工具與新知 第 6 頁"
   },
   {
     "id": "x-2124599056617877950",
@@ -2888,8 +3073,8 @@
     "added": "2026-11-23",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
-    "canvasTitle": "Motion 工具與新知 第 5 頁"
+    "canvasPage": "6d6ed24a-4e64-434b-9322-14846f8f298a",
+    "canvasTitle": "Motion 工具與新知 第 6 頁"
   },
   {
     "id": "x-2123410151357178078",

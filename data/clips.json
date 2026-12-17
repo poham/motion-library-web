@@ -1,5 +1,741 @@
 [
   {
+    "id": "20261217-dfca28c3",
+    "title": "Unveiling the next generation of OneDrive",
+    "url": "https://www.youtube.com/watch?v=DzXBdc8Dfmg",
+    "site": "YouTube",
+    "author": "Microsoft Design",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "3D玻璃質感圖標在柔和背景中聚合成企業標誌。",
+    "summary": "3D玻璃質感介面元件與彩色的資料夾圖標在柔和背景中飄浮聚合，最後組合並收束成企業標誌。",
+    "bestFor": "最適合用於科技軟體或雲端服務的品牌標誌演繹與產品功能介紹。",
+    "avoid": "節奏舒緩優雅，不適合快節奏、強烈視覺刺激的電商促銷廣告。",
+    "style": [
+      "logo_reveal",
+      "3D",
+      "glassmorphism",
+      "clean",
+      "modern 3d"
+    ],
+    "tags": [
+      "glassmorphism",
+      "logo-reveal",
+      "ui-animation",
+      "3d-graphics",
+      "pastel-colors",
+      "floating-elements",
+      "clean-aesthetic"
+    ],
+    "palette": [
+      {
+        "hex": "#F0F4F8",
+        "role": "background"
+      },
+      {
+        "hex": "#00A4EF",
+        "role": "primary"
+      },
+      {
+        "hex": "#F25022",
+        "role": "accent"
+      },
+      {
+        "hex": "#7FBA00",
+        "role": "accent"
+      },
+      {
+        "hex": "#FFB900",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "Initial float and convergence",
+        "curve": "exponential ease out",
+        "evidence": "48.0s to 50.0s shows smooth deceleration as folders settle into the grid."
+      }
+    ],
+    "beats": [
+      {
+        "t": 48.0,
+        "event": "Folders start gathering from background"
+      },
+      {
+        "t": 50.0,
+        "event": "Folders snap into a grid layout"
+      },
+      {
+        "t": 56.0,
+        "event": "Grid collapses and transforms into four colored squares"
+      },
+      {
+        "t": 58.0,
+        "event": "Logo text appears"
+      }
+    ],
+    "ae": {
+      "approach": "Use Element 3D or Cinema 4D Lite to import glass UI models, apply fractal noise for floating motion, and CC Glass for refraction effects.",
+      "plugins": [
+        "Element 3D",
+        "Particular"
+      ],
+      "nativeAlternative": "Use AE shape layers with inner shadows, fast blur, and parenting for layered pseudo-3D glass UI simulation."
+    },
+    "three": {
+      "approach": "Render glass meshes using MeshPhysicalMaterial with transmission, roughness, and dispersion properties inside a React Three Fiber scene.",
+      "keyApis": [
+        "MeshPhysicalMaterial",
+        "GLTFLoader",
+        "gsap"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 5,
+        "why": "結尾完美收束成四色方塊與標誌，7 秒長度剛好適合作為品牌形象影片的結尾。",
+        "adaptation": "改 16:9 比例，將中央聚集的圖標換成自家產品 icon，最後換上自己品牌的標準字與色塊。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 4,
+        "why": "畫面中展示了介面面板、檔案夾與游標互動，非常適合拿來展示軟體或雲端服務的功能。",
+        "adaptation": "截取 48 秒到 58 秒段落，將面板上的文字與縮圖替換為自家 App 的截圖。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "開場的 3D 浮動元素與柔和漸層光影具有極高的視覺質感，能迅速吸引觀眾注意力。",
+        "adaptation": "縮短至 5 秒，加快元素聚合的速度，保留毛玻璃質感與漂浮特效。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "科技感與介面元素的結合很適合放在科技產品的網頁首屏。",
+        "adaptation": "改用 Three.js 互動渲染，讓使用者滑鼠移動時游標跟著偏移。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "柔和的色彩與整理文件的意象適合用在商務簡報的過場或開場。",
+        "adaptation": "簡化 3D 材質以符合投影片播放效能，調整背景色以適應簡報模板。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 2,
+        "why": "橫式構圖在手機上顯示範圍較小，且節奏偏慢。",
+        "adaptation": "改 9:16 直式構圖，放大中央的圖標格線，加快整體動態速度。"
+      }
+    ],
+    "videoPromptEn": "A close-up cinematic tracking shot of 3D frosted glass UI folders and colorful pastel icons floating and converging smoothly into a 4x5 grid on a soft white and light blue gradient background, transmission glass material with soft refraction, gentle ease-out motion, premium corporate aesthetic, 7 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "近景電影感追蹤鏡頭，3D毛玻璃介面資料夾與粉嫩色彩圖標在柔和白藍漸層背景中流暢漂浮並聚合為 4x5 格線，透光玻璃材質帶有柔和折射，平滑減速動態，高級企業美學，7秒，16:9畫面比例。",
+    "analyzedDate": "2026-12-17",
+    "category": "logo_reveal",
+    "categoryName": "Logo 演繹",
+    "subcategories": [
+      "品牌 logo 動畫",
+      "材質光影",
+      "圖形聚合",
+      "產品介紹"
+    ],
+    "gif": null,
+    "durationSec": 7.0,
+    "media": "image",
+    "image": "20261217-dfca28c3.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=DzXBdc8Dfmg",
+    "videoUrl": "https://www.youtube.com/watch?v=DzXBdc8Dfmg",
+    "segmentUrl": "https://www.youtube.com/watch?v=DzXBdc8Dfmg&t=48s",
+    "segment": {
+      "start": 48.0,
+      "end": 58.0,
+      "reason": "這段完整展示了 3D 玻璃質感圖標從四周漂浮、聚合為網格，再轉化為企業標誌的核心過程。"
+    },
+    "channel": "Microsoft Design",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261217-a0096cde",
+    "title": "SAAB S9",
+    "url": "https://www.youtube.com/watch?v=ooFtBKGA3us",
+    "site": "YouTube",
+    "author": "ASH THORP",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "3D賽車骨架高速旋轉拆解與組裝",
+    "summary": "全黑背景中，3D賽車骨架與輪胎零件快速旋轉並進行爆炸分解與重組，伴隨高科技賽博風格的雜訊與掃描線特效，最後收束成品牌標誌字卡。",
+    "bestFor": "最適合用於強調科技感、機械結構與速度感的車輛或工業產品形象短片。",
+    "avoid": "節奏極快且風格強烈，不適合溫馨、文青或步調緩慢的紀實類影片。",
+    "style": [
+      "3D",
+      "sci-fi",
+      "cyberpunk",
+      "industrial",
+      "glitch"
+    ],
+    "tags": [
+      "3d-animation",
+      "automotive",
+      "glitch-art",
+      "cyberpunk",
+      "wireframe",
+      "logo-reveal",
+      "tech-hud",
+      "fast-paced"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#E0E8E8",
+        "role": "primary"
+      },
+      {
+        "hex": "#202828",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "3.0s to 3.5s",
+        "curve": "exponential-in-out",
+        "evidence": "Motion starts with a fast burst of speed and decelerates smoothly into a controlled rotation."
+      }
+    ],
+    "beats": [
+      {
+        "t": 3.0,
+        "event": "Car model fully assembled"
+      },
+      {
+        "t": 3.5,
+        "event": "Wheel close-up rotation peak"
+      },
+      {
+        "t": 5.0,
+        "event": "Cut to glitch transition"
+      }
+    ],
+    "ae": {
+      "approach": "Import 3D model passes, apply chromatic aberration, displacement map for glitch effect, and add fast camera zoom transitions.",
+      "plugins": [
+        "Trapcode Particular",
+        "Sapphire Glitch"
+      ],
+      "nativeAlternative": "Use adjustment layers with Expression-driven Displacement Map and noise loops for glitch."
+    },
+    "three": {
+      "approach": "Load GLTF car model, animate part coordinates along vectors using GSAP, apply custom wireframe materials with post-processing glitch passes.",
+      "keyApis": [
+        "GLTFLoader",
+        "GSAP",
+        "EffectComposer",
+        "GlitchPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "5 秒內完成高張力物件組合與節奏點，長度與視覺衝擊力非常適合當作科技或車輛主題的頻道片頭。",
+        "adaptation": "改 16:9，中央加入專屬標誌；維持 5 秒長度；配色可依品牌識別調整。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 4,
+        "why": "透過零件拆解與組合的動畫方式，完美展現工業產品的結構與精密感。",
+        "adaptation": "將車體模型替換為自家產品 3D 檔；延長至 8 秒以便加入規格文字說明。"
+      },
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 4,
+        "why": "尾聲的收束與字卡出現乾淨俐落，帶有強烈的科技感與現代感。",
+        "adaptation": "擷取最後 2 秒做為 logo 露出；主色調換成企業標準色。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "快節奏與強烈視覺特效能吸引滑動用戶的注意力，但需要調整畫面比例。",
+        "adaptation": "裁切為 9:16 垂直比例；將主體放大置中；加快開頭第一秒的節奏。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "3D 組合動態適合放在科技或汽車官網首頁作為視覺焦點。",
+        "adaptation": "轉為 WebGL 即時渲染格式；縮減檔案大小並簡化雜訊特效。"
+      }
+    ],
+    "videoPromptEn": "A cinematic 3D motion design sequence of a racing car wireframe exploding and reassembling its parts against a pitch black background. The camera orbits rapidly around the metallic vehicle. Digital glitch artifacts, vertical scanlines, and high-tech HUD overlays flicker across the frame. Monochromatic industrial color palette with primary silver #E0E8E8 and dark charcoal #202828. Fast-paced snappy easing, high contrast, 5 seconds duration, 16:9 aspect ratio.",
+    "videoPromptZh": "全黑背景中，3D賽車骨架與零件進行爆炸分解與重組的電影級動態設計序列。相機快速環繞金屬車體。畫面中閃爍著數位雜訊、垂直掃描線與高科技介面疊加。單色工業色彩配置，主色為銀色 #E0E8E8 與深碳灰色 #202828。快節奏、高對比，時長 5 秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-17",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "材質光影",
+      "科技感",
+      "形狀變形",
+      "3D動畫"
+    ],
+    "gif": null,
+    "durationSec": 5.0,
+    "media": "image",
+    "image": "20261217-a0096cde.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=ooFtBKGA3us",
+    "videoUrl": "https://www.youtube.com/watch?v=ooFtBKGA3us",
+    "segmentUrl": "https://www.youtube.com/watch?v=ooFtBKGA3us&t=3s",
+    "segment": {
+      "start": 3.0,
+      "end": 8.0,
+      "reason": "此段落完整呈現了 3D 賽車零件的旋轉、分解與組合，視覺特效與節奏最具代表性。"
+    },
+    "channel": "ASH THORP",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261217-38a1cb30",
+    "title": "Animated History of the WCW title from NWO to Goldberg",
+    "url": "https://www.youtube.com/watch?v=WnmygKVzaaY",
+    "site": "YouTube",
+    "author": "Cub Studio",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "3D 摔角擂台角色動作與舞台燈光展示",
+    "summary": "這是一段 3D 摔角擂台場景動畫，畫面中央有 3D 角色模型進行摔角動作，背景為充滿光點的體育場觀眾席，並伴隨舞台燈光與火花特效。",
+    "bestFor": "適合需要強烈視覺張力、動態豐富的 3D 角色動作展示與影片片頭。",
+    "avoid": "不適合風格簡約、需要傳達冷靜專業感的企業形象或正式簡報。",
+    "style": [
+      "3D",
+      "Character",
+      "3D rendering",
+      "stadium lighting",
+      "toy figurine style"
+    ],
+    "tags": [
+      "3d-animation",
+      "wrestling",
+      "character-animation",
+      "stadium-lighting",
+      "action-scene",
+      "volumetric-light",
+      "3d-modeling"
+    ],
+    "palette": [
+      {
+        "hex": "#1a1a2e",
+        "role": "background"
+      },
+      {
+        "hex": "#e94560",
+        "role": "accent"
+      },
+      {
+        "hex": "#fcd303",
+        "role": "primary"
+      },
+      {
+        "hex": "#0f3460",
+        "role": "secondary"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "Wrestler jump",
+        "curve": "ease-out",
+        "evidence": "0.8s jump starts fast and decelerates smoothly upon landing on the ropes."
+      }
+    ],
+    "beats": [
+      {
+        "t": 8.0,
+        "event": "Wrestler jumps on ropes"
+      },
+      {
+        "t": 10.0,
+        "event": "Wrestler poses on ropes"
+      },
+      {
+        "t": 13.0,
+        "event": "Camera cuts to three wrestlers standing"
+      }
+    ],
+    "ae": {
+      "approach": "Compositing 3D renders with adjustment layers for depth of field, glow effects on lights, and color grading.",
+      "plugins": [
+        "Optical Flares",
+        "Deep Glow"
+      ],
+      "nativeAlternative": "Use native Glow and Camera Lens Blur effects with animated masks for light flares."
+    },
+    "three": {
+      "approach": "Rendering 3D rigged character models inside a stylized ring geometry with Three.js WebGLRenderer, using point lights and volumetric light cone shaders.",
+      "keyApis": [
+        "WebGLRenderer",
+        "PerspectiveCamera",
+        "AnimationMixer",
+        "PointLight"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "6 秒內的動態節奏明快、視覺張力強，非常適合做為動態主題影片的開場。",
+        "adaptation": "改為 16:9 比例，中央放入品牌標誌或主題文字；時長截取前 4 秒；主色調替換為品牌識別色。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 3,
+        "why": "聚焦中央主體的運鏡方式適合展示特定產品，但需要將摔角擂台置換為產品展示台。",
+        "adaptation": "保留相機運鏡與燈光特效，將 3D 摔角手模型替換為 3D 產品模型，背景燈光改為呼應產品的色系。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "具備強烈的視覺焦點與動態感，能吸引觀眾目光。",
+        "adaptation": "將畫面比例改為 9:16，調整 3D 鏡頭高度以符合垂直構圖，加快動作剪輯節奏。"
+      }
+    ],
+    "videoPromptEn": "A medium shot of a 3D stylized wrestling ring inside a massive stadium with blurred purple and pink glowing audience dots in the background. Dramatic volumetric light rays sweep across the scene from top left (#ffffff). A 3D toy-figurine style wrestler in red and yellow outfit jumps onto the ring ropes with a dynamic, snappy ease-out motion. Cinematic depth of field, vibrant colors, professional 3D render look, 8 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "一個中景鏡頭，拍攝 3D 風格的摔角擂台，背景是巨大的體育場，佈滿模糊的紫粉色發光觀眾光點。戲劇性的體積光束從左上方（#ffffff）掃過場景。一個紅黃配色、3D 玩具公仔風格的摔角手跳上擂台繩圈，動作俐落且帶有流暢的緩動效果。具電影感的景深、鮮明色彩、專業 3D 渲染質感，時長 8 秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-17",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "角色動作",
+      "節目片頭",
+      "材質光影"
+    ],
+    "gif": null,
+    "durationSec": 6.0,
+    "media": "image",
+    "image": "20261217-38a1cb30.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=WnmygKVzaaY",
+    "videoUrl": "https://www.youtube.com/watch?v=WnmygKVzaaY",
+    "segmentUrl": "https://www.youtube.com/watch?v=WnmygKVzaaY&t=8s",
+    "segment": {
+      "start": 8.0,
+      "end": 14.0,
+      "reason": "此段完整呈現 3D 摔角手跳上擂台、擺出招牌動作的過程，運鏡流暢且燈光與角色動態最具代表性。"
+    },
+    "channel": "Cub Studio",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261217-369b269c",
+    "title": "The DixonBaxi Way | Clients To Colleagues",
+    "url": "https://www.youtube.com/watch?v=3m3-wIre-R0",
+    "site": "YouTube",
+    "author": "DixonBaxi",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "簡潔大字排版以滑動與漸變淡入呈現。",
+    "summary": "本片段展示了簡潔的大字排版與動態圖形的結合，文字以流暢的位移與漸變色彩淡入淡出，營造出俐落現代的視覺美感。",
+    "bestFor": "最適合用於需要強烈視覺焦點的標題字卡與影片片頭動畫。",
+    "avoid": "不適合資訊量過大或需要複雜敘事的長篇解說影片。",
+    "style": [
+      "kinetic_typography",
+      "minimalist",
+      "2D",
+      "modern",
+      "clean",
+      "bold"
+    ],
+    "tags": [
+      "kinetic-typography",
+      "bold-text",
+      "minimalist",
+      "clean-animation",
+      "title-card",
+      "modern-design",
+      "vector-graphics"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "primary"
+      },
+      {
+        "hex": "#4A90E2",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "text entry",
+        "curve": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "evidence": "motion starts quickly and decelerates smoothly to a complete stop within 0.4 seconds"
+      }
+    ],
+    "beats": [
+      {
+        "t": 34.0,
+        "event": "title text appears"
+      },
+      {
+        "t": 37.0,
+        "event": "text transitions to next line"
+      }
+    ],
+    "ae": {
+      "approach": "animated text layer with position and opacity keyframes, utilizing easy ease on keyframes for smooth deceleration.",
+      "plugins": [],
+      "nativeAlternative": "use AE native text animators with a range selector and smooth expression."
+    },
+    "three": {
+      "approach": "render text as 2D canvas textures mapped to HTML elements or use Troika-three-text for high-performance vector-like text rendering.",
+      "keyApis": [
+        "THREE.CanvasTexture",
+        "GSAP for easing"
+      ]
+    },
+    "difficulty": {
+      "ae": 1,
+      "three": 2,
+      "ai": 1
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "在 5 秒內完成大字排版的進場與收束，長度與節奏非常適合作為影片的標題開場。",
+        "adaptation": "改 16:9 或 9:16，字體縮放至畫面中心；截取前 3 秒；主色換成品牌專屬色。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 5,
+        "why": "乾淨的排版與流暢的進場動畫能有效吸引觀眾目光，傳達核心標題。",
+        "adaptation": "改為單色背景，字體放大並置中，調整時長至 2 秒內完成。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "醒目的字體與流暢動態適合無聲觀看時的標題強調。",
+        "adaptation": "改 9:16 直式比例，文字位置上移以避開底部 UI。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "簡潔風格適合網站首頁的主標題動態展示。",
+        "adaptation": "改用 CSS 或 Three.js 實現文字逐字淡入效果。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "強烈的文字對比能夠快速傳達產品或活動標語。",
+        "adaptation": "搭配快節奏剪輯，縮短每個字卡停留時間。"
+      }
+    ],
+    "videoPromptEn": "A clean 16:9 minimalist motion graphic video featuring bold sans-serif typography sliding up and fading in smoothly against a solid dark background #000000, white text #FFFFFF with subtle blue accents #4A90E2, smooth snappy ease-out motion, professional and modern aesthetic, 5 seconds duration.",
+    "videoPromptZh": "乾淨的 16:9 簡潔動態圖形影片，以深色背景 #000000 為底，粗體無襯線文字 #FFFFFF 伴隨細緻藍色點綴 #4A90E2 平滑向上滑動並淡入，呈現專業且現代的美感，時長 5 秒。",
+    "analyzedDate": "2026-12-17",
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "subcategories": [
+      "字卡排版",
+      "標題字卡",
+      "逐字出現",
+      "向量動畫"
+    ],
+    "gif": null,
+    "durationSec": 5.0,
+    "media": "image",
+    "image": "20261217-369b269c.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=3m3-wIre-R0",
+    "videoUrl": "https://www.youtube.com/watch?v=3m3-wIre-R0",
+    "segmentUrl": "https://www.youtube.com/watch?v=3m3-wIre-R0&t=34s",
+    "segment": {
+      "start": 34.0,
+      "end": 39.0,
+      "reason": "這段是全片中最具代表性的動態字卡排版，完美展現了簡潔俐落的文字進場與緩動效果。"
+    },
+    "channel": "DixonBaxi",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261217-11078c96",
+    "title": "Logitech G3 Power Up Campaign | Laundry",
+    "url": "https://www.youtube.com/watch?v=h7I0uHcgI1E",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "白色滑鼠在霓虹賽道上高速狂飆的高燃 3D 動態。",
+    "summary": "白色無線滑鼠在賽道上高速滑行，伴隨強烈的鏡頭晃動與動態模糊，前方迎面而來鍵盤等周邊設備，最後在夕陽背景下停格展示。",
+    "bestFor": "最適合用於 3C 產品的快節奏科技感宣傳片與動態展示。",
+    "avoid": "節奏極快且晃動劇烈，不適合需要長篇大論或緩慢溫馨調性的內容。",
+    "style": [
+      "3D",
+      "cyberpunk",
+      "futuristic",
+      "3d-render"
+    ],
+    "tags": [
+      "3d-animation",
+      "product-showcase",
+      "futuristic-track",
+      "high-speed",
+      "motion-blur",
+      "cyberpunk",
+      "camera-shake",
+      "dynamic-lighting"
+    ],
+    "palette": [
+      {
+        "hex": "#ffffff",
+        "role": "primary"
+      },
+      {
+        "hex": "#a355ff",
+        "role": "accent"
+      },
+      {
+        "hex": "#00f0ff",
+        "role": "accent"
+      },
+      {
+        "hex": "#303030",
+        "role": "background"
+      },
+      {
+        "hex": "#ff9030",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0s to 1s",
+        "curve": "exponential-out",
+        "evidence": "Mouse accelerates rapidly from a dead stop, slowing down as it reaches the cruising speed on the track."
+      },
+      {
+        "segment": "1s to 5s",
+        "curve": "linear / snappy",
+        "evidence": "Consistent high-speed motion with abrupt camera turns and sudden dodges matching fast-paced music cues."
+      }
+    ],
+    "beats": [
+      {
+        "t": 1.0,
+        "event": "Mouse starts rapid movement from keyboard platform"
+      },
+      {
+        "t": 3.0,
+        "event": "Explosion / fast dodge action on the track"
+      },
+      {
+        "t": 5.0,
+        "event": "Camera sweeps forward rapidly"
+      }
+    ],
+    "ae": {
+      "approach": "Composite 3D render passes with CC Vector Blur, Sapphire plugins for high-speed camera shake, and adjustment layers for chromatic aberration.",
+      "plugins": [
+        "Sapphire (S_Shake)",
+        "RSMB (RE:Vision Motion Blur)"
+      ],
+      "nativeAlternative": "Use native Wiggle expressions on camera position and apply directional blur with high shutter angle emulation."
+    },
+    "three": {
+      "approach": "Render a high-poly mouse and track in Blender/C4D, export to Three.js with custom post-processing shaders for velocity-based motion blur and bloom.",
+      "keyApis": [
+        "WebGLRenderer",
+        "EffectComposer",
+        "UnrealBloomPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 5,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "5 秒內的動態節奏緊湊，完美展現產品流線型外觀與科技感，非常適合 3C 產品發表。",
+        "adaptation": "改 16:9 橫式，保留產品特寫運鏡；主色可依產品外觀調整；截取 1 到 5 秒精華段落。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "具備強烈的視覺張力和動態軌跡，能在前幾秒迅速抓住觀眾目光。",
+        "adaptation": "在結尾加入標題字卡或品牌 logo；調整時長至 5 秒；保持快節奏的鏡頭運動。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "快節奏、具衝擊力的視覺呈現方式符合現代短廣告的需求。",
+        "adaptation": "縮短至 5 秒精華；後半段加入產品購買導流文字；增強打光對比。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "動態豐富且吸引人，但需要調整畫面比例以適應直式播放。",
+        "adaptation": "改 9:16 直式比例，將滑鼠置於畫面中央；加快剪接節奏以符合短影音習慣。"
+      }
+    ],
+    "videoPromptEn": "A dynamic 3D tracking shot following a sleek white wireless mouse racing forward on a futuristic neon-lit track. High-speed motion blur, camera shake, purple and cyan neon lights reflecting on the metallic surface, dramatic lighting, sunset sky in the background, 8 seconds, 16:9 aspect ratio, snappy ease-out.",
+    "videoPromptZh": "動態 3D 追蹤鏡頭，跟隨流線型白色無線滑鼠在未來霓虹賽道上向前狂飆。具備高速動態模糊、鏡頭晃動、金屬表面反射紫色與青色霓虹光，戲劇化光影，背景為夕陽天空，8秒，16:9比例，俐落緩出動態。",
+    "analyzedDate": "2026-12-17",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "產品介紹",
+      "3D動畫",
+      "科技感"
+    ],
+    "gif": null,
+    "durationSec": 5.0,
+    "media": "image",
+    "image": "20261217-11078c96.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=h7I0uHcgI1E",
+    "videoUrl": "https://www.youtube.com/watch?v=h7I0uHcgI1E",
+    "segmentUrl": "https://www.youtube.com/watch?v=h7I0uHcgI1E&t=1s",
+    "segment": {
+      "start": 1.0,
+      "end": 6.0,
+      "reason": "此段落展現了整支影片中最流暢且最具張力的賽道追蹤運鏡與產品移動質感。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261216-e753fd1d",
     "title": "Eddie Lee：森林巨石頭像與時鐘機關像素風 diorama 動畫",
     "url": "https://x.com/eddietree/status/2131158936925708439",
@@ -1471,8 +2207,8 @@
     },
     "channel": "@etherriv",
     "platform": "x",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261212-a296ee0b",
@@ -1634,8 +2370,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261212-a22e9b88",
@@ -1772,8 +2508,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261212-6ec3be4b",
@@ -1927,8 +2663,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261212-5d804248",
@@ -2073,8 +2809,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261211-c7fa58b3",
@@ -3717,8 +4453,8 @@
     },
     "channel": "NOMINT",
     "platform": "vimeo",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261209-a25ef7da",
@@ -3871,8 +4607,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261209-277d3b28",
@@ -4037,8 +4773,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261209-1cbdeffe",
@@ -4148,8 +4884,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261208-e0619aa0",
@@ -5738,8 +6474,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261206-b97c95e0",
@@ -5892,8 +6628,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261206-a0cfb564",
@@ -6029,8 +6765,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261206-87fde57e",
@@ -6173,8 +6909,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261206-601954a5",
@@ -6304,8 +7040,8 @@
     },
     "channel": "BUCK",
     "platform": "vimeo",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261205-ff355aef",
@@ -7902,8 +8638,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261203-c391f063",
@@ -8037,8 +8773,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261203-9e7828ae",
@@ -8186,8 +8922,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261203-41a4bdcc",
@@ -8342,8 +9078,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261202-8acf3e25",
@@ -9940,8 +10676,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261130-eca6ce2f",
@@ -10083,8 +10819,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261130-cfdd5a96",
@@ -10230,8 +10966,8 @@
     },
     "channel": "Duncan Elms",
     "platform": "vimeo",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261130-8b765f90",
@@ -10381,8 +11117,8 @@
     },
     "channel": "Zhestkov",
     "platform": "vimeo",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261130-630b260e",
@@ -10532,8 +11268,8 @@
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261129-bb694866",
@@ -12204,8 +12940,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261127-a9780f46",
@@ -12342,8 +13078,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261127-86b5c12b",
@@ -12487,8 +13223,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261127-856985c1",
@@ -12639,8 +13375,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261127-24862039",
@@ -12793,8 +13529,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261126-e7cb1e14",
@@ -14809,8 +15545,8 @@
     },
     "channel": "@nomoreluca",
     "platform": "x",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261123-4d6ec853",
@@ -14961,8 +15697,8 @@
     },
     "channel": "Ordinary Folk",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261123-35ebf0e8",
@@ -15108,8 +15844,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261123-15722129",
@@ -15251,8 +15987,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261123-029b0d75",
@@ -15392,8 +16128,8 @@
     },
     "channel": "@grgrdvrt",
     "platform": "x",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261122-ec789e44",
