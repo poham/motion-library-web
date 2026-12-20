@@ -1,5 +1,1736 @@
 [
   {
+    "id": "20261220-c8fda660",
+    "title": "STOP and THINK",
+    "url": "https://www.youtube.com/watch?v=deckU7X0POY",
+    "site": "YouTube",
+    "author": "Jorge R. Canedo E.",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "黑白動態文字環形旋轉與聚合",
+    "summary": "黑白動態文字影像片段，人物剪影與打字機字體交錯出現，字體透過旋轉、縮放與形變聚集成圓形或發散排列。",
+    "bestFor": "最適合用於議題探討或紀錄片風格的動態文字標題與片頭。",
+    "avoid": "節奏沉穩且色彩單一，不適合歡樂節慶或快節奏商業促銷廣告。",
+    "style": [
+      "kinetic_typography",
+      "2.5D",
+      "minimalist",
+      "monochrome",
+      "industrial",
+      "documentary"
+    ],
+    "tags": [
+      "kinetic-typography",
+      "monochrome",
+      "minimalist",
+      "text-animation",
+      "circular-layout",
+      "silhouette",
+      "documentary-style",
+      "typewriter"
+    ],
+    "palette": [
+      {
+        "hex": "#1a1a1a",
+        "role": "background"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "primary"
+      },
+      {
+        "hex": "#888888",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "Text expansion at 4.75s",
+        "curve": "ease-out",
+        "evidence": "Rapid outward burst that decelerates smoothly to a stop over 0.3s."
+      }
+    ],
+    "beats": [
+      {
+        "t": 4.5,
+        "event": "Text circles expand rapidly around character silhouette"
+      },
+      {
+        "t": 7.0,
+        "event": "Text rearranges into new word clusters"
+      }
+    ],
+    "ae": {
+      "approach": "Text layers driven by circular paths and expression-based rotation offsets, combined with track mattes and depth-of-field camera blur.",
+      "plugins": [
+        "Trapcode Particular",
+        "Element 3D"
+      ],
+      "nativeAlternative": "Use native AE text animators with path options and camera depth of field enabled."
+    },
+    "three": {
+      "approach": "Render 3D text meshes using Troika-three-text positioned along a circular curve in vertex shaders.",
+      "keyApis": [
+        "THREE.TextGeometry",
+        "THREE.InstancedMesh"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 到 10 秒內完成文字聚合與風格建立，長度與節奏極適合當作議題型影片或紀錄片的片頭。",
+        "adaptation": "改為 16:9 比例，中央文字替換為節目名稱，維持黑白高對比色調。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 4,
+        "why": "字體清晰、資訊傳遞明確，能有效引導觀眾視覺焦點。",
+        "adaptation": "縮短動畫時長至 3 秒，字體改為亮色系以便在淺色背景上辨識。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "動態文字具強烈視覺衝擊，能在前幾秒抓住觀眾注意力。",
+        "adaptation": "改為 9:16 直式比例，將文字與剪影置於畫面中央上下排列。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "黑白極簡風格適合強調思想性或嚴肅議題的宣傳廣告。",
+        "adaptation": "加入品牌專屬色作為點綴，並在結尾加上品牌標誌。"
+      }
+    ],
+    "videoPromptEn": "A cinematic monochrome motion graphic featuring a dark profile silhouette on the left and swirling kinetic typography expanding on the right. The words spin, scale up smoothly with a snappy ease-out curve, and form circular geometric arrays against a moody dark gray background #1a1a1a with pure white text #ffffff. High contrast lighting, shallow depth of field, documentary style, 10 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "電影感單色動態圖形，左側為暗色人物側影，右側為旋轉擴散的動態文字。文字以輕快彈出的緩動曲線平順縮放並旋轉，在深灰色背景 #1a1a1a 上組合成圓形幾何陣列，文字為純白色 #ffffff。高對比光影、淺景深、紀錄片風格，10 秒，16:9 比例。",
+    "analyzedDate": "2026-12-20",
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "subcategories": [
+      "字卡排版",
+      "程式碼動畫",
+      "節目片頭",
+      "線條動畫"
+    ],
+    "gif": null,
+    "durationSec": 10.0,
+    "media": "image",
+    "image": "20261220-c8fda660.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=deckU7X0POY",
+    "videoUrl": "https://www.youtube.com/watch?v=deckU7X0POY",
+    "segmentUrl": "https://www.youtube.com/watch?v=deckU7X0POY&t=4s",
+    "segment": {
+      "start": 4.5,
+      "end": 14.5,
+      "reason": "此段落完整呈現了文字環形展開、字體交錯縮放與剪影互動的核心視覺技法，最具代表性。"
+    },
+    "channel": "Jorge R. Canedo E.",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261220-b79a3684",
+    "title": "Every Heavyweight Champion of the WCW Era '91 - '01",
+    "url": "https://www.youtube.com/watch?v=ZjuDfiXAWCU",
+    "site": "YouTube",
+    "author": "Cub Studio",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "3D 玩具模型滑入與動態數據卡片展示",
+    "summary": "3D 角色模型在灰白網格背景前滑動出場，伴隨動態年份數字與摔角選手資料面板，呈現定格動畫風格的資訊排版動畫。",
+    "bestFor": "適合需要結合 3D 模型與結構化數據展示的產品介紹或人物檔案短片。",
+    "avoid": "不適合情感內斂、需要寫實或沈穩氛圍的紀實影像。",
+    "style": [
+      "3D",
+      "intro_outro",
+      "3D render",
+      "toy figurine",
+      "clean minimal"
+    ],
+    "tags": [
+      "3d-character",
+      "stop-motion",
+      "product-showcase",
+      "data-visualization",
+      "sports-graphics",
+      "clean-minimal",
+      "toy-style",
+      "ui-card"
+    ],
+    "palette": [
+      {
+        "hex": "#FFFFFF",
+        "role": "background"
+      },
+      {
+        "hex": "#EAEAEA",
+        "role": "surface"
+      },
+      {
+        "hex": "#222222",
+        "role": "primary"
+      },
+      {
+        "hex": "#FFC107",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "Figurine entry",
+        "curve": "expo-out",
+        "evidence": "Rapid deceleration upon entering the center of the frame within 0.3 seconds."
+      }
+    ],
+    "beats": [
+      {
+        "t": 5.0,
+        "event": "Figurine slides into center frame"
+      },
+      {
+        "t": 6.0,
+        "event": "Info card and year number fully revealed"
+      },
+      {
+        "t": 8.5,
+        "event": "Figurine slides out to the left"
+      }
+    ],
+    "ae": {
+      "approach": "Import 3D character renders as image sequences, parented to null objects with posterize time applied for stop-motion frame rate reduction. UI text panels built using shape layers with track mattes.",
+      "plugins": [
+        "Element 3D",
+        "Universe"
+      ],
+      "nativeAlternative": "Use native Cinema 4D Lite renderer for 3D elements and basic keyframe animation with Hold Keyframes for stop-motion feel."
+    },
+    "three": {
+      "approach": "Load glTF 3D toy models into a Three.js scene, applying toon or matte materials. Use Tween.js for character sliding transitions and CSS2Drenderer for floating UI panels.",
+      "keyApis": [
+        "GLTFLoader",
+        "CSS2DRenderer",
+        "AnimationMixer"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "3D 模型置中展示且搭配左側規格卡片，結構清晰，能在 4 秒內完整交代產品特徵與數據，非常適合產品規格解說。",
+        "adaptation": "將摔角選手模型替換為自家產品 3D 模型；左側文字面板改為產品規格數據；主色換成品牌識別色。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "動態節奏明快且具備強烈的角色視覺與大字排版，開場即能吸引注意力。",
+        "adaptation": "縮短至 3 秒內；將中央角色改為品牌 Logo 或吉祥物；背景改為品牌色系。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 4,
+        "why": "人物模型與數據卡片的組合極具資訊傳遞效率，適合商業簡報中的人物或特色介紹頁面。",
+        "adaptation": "改為 16:9 簡報尺寸；字體放大以便觀眾閱讀；精簡文字區塊。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "視覺風格強烈且節奏明快，但原始比例為 16:9，需調整構圖方能適應直式短影音。",
+        "adaptation": "改為 9:16 垂直比例；將 3D 模型放大置於畫面中段；文字卡片上下排列。"
+      }
+    ],
+    "videoPromptEn": "A studio product shot featuring a 3D vinyl toy figurine of a muscular character standing on a clean white reflective surface, soft studio lighting. The figurine slides into frame from left with a stop-motion stutter. In the background, large translucent white numbers '91' and a clean minimal text information card slide in alongside the character. Clean minimal aesthetic, macro lens, shallow depth of field, smooth snappy easing, 8 seconds, 16:9 aspect ratio, hex colors white #FFFFFF, grey #EAEAEA, dark charcoal #222222, gold accent #FFC107.",
+    "videoPromptZh": "一個攝影棚產品鏡頭，主角是一個站在乾淨白色反光面上的肌肉角色 3D 搪膠玩具公仔，柔和棚燈。公仔以定格動畫的頓挫感從左側滑入畫面。背景中，大型半透明白色數字『91』與簡約乾淨的文字資訊卡片一同滑入。乾淨極簡美學、微距鏡頭、淺景深、流暢俐落的緩動，8 秒，16:9 比例，Hex 色彩為白色 #FFFFFF、灰色 #EAEAEA、深碳灰 #222222、金色點綴 #FFC107。",
+    "analyzedDate": "2026-12-20",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "產品介紹",
+      "字卡排版"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261220-b79a3684.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=ZjuDfiXAWCU",
+    "videoUrl": "https://www.youtube.com/watch?v=ZjuDfiXAWCU",
+    "segmentUrl": "https://www.youtube.com/watch?v=ZjuDfiXAWCU&t=5s",
+    "segment": {
+      "start": 5.0,
+      "end": 9.0,
+      "reason": "此段完整展現 3D 公仔進場、定格展示與文字面板彈出的核心視覺風格與動態節奏。"
+    },
+    "channel": "Cub Studio",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261220-7f7f2436",
+    "title": "Unsung Heroes | Zelig Sound, Air Max Dn8 for Nike",
+    "url": "https://www.youtube.com/watch?v=Jcn5KmTdR8k",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "高科技流體金屬交織與鞋履 3D 演繹",
+    "summary": "全片呈現高科技運動鞋的流體變形與金屬紅色液體質感交織，畫面從液態金屬管道穿越過渡到鞋履輪廓的凝聚與水波漣漪。",
+    "bestFor": "最適合用於強調科技感與流體美學的高端產品開箱或形象廣告。",
+    "avoid": "節奏強烈且缺乏文字解說，不適合需要傳達大量資訊或理性規格的教學影片。",
+    "style": [
+      "3D",
+      "Liquid / Organic",
+      "科技感",
+      "材質光影",
+      "液體流動"
+    ],
+    "tags": [
+      "product-reveal",
+      "fluid-simulation",
+      "3d-animation",
+      "metallic-shader",
+      "macro-shot",
+      "high-tech",
+      "red-aesthetic",
+      "dynamic-pacing"
+    ],
+    "palette": [
+      {
+        "hex": "#0f0f11",
+        "role": "background"
+      },
+      {
+        "hex": "#1c1c1e",
+        "role": "primary"
+      },
+      {
+        "hex": "#d6001c",
+        "role": "accent"
+      },
+      {
+        "hex": "#e5e5ea",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s - 2.5s",
+        "curve": "exponential-in-out",
+        "evidence": "Camera accelerates smoothly through the metallic tunnel, starting slow and ramping up velocity before cutting."
+      },
+      {
+        "segment": "3.0s - 7.0s",
+        "curve": "elastic-out",
+        "evidence": "Red fluid and mesh ripple with organic bounce and surface tension settling into place."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Tunnel zoom start"
+      },
+      {
+        "t": 3.0,
+        "event": "Fluid transition to red mesh"
+      },
+      {
+        "t": 9.5,
+        "event": "Shoe reveal and ripple splash"
+      }
+    ],
+    "ae": {
+      "approach": "Compositing 3D renders with adjustment layers for chromatic aberration, glow, and fast camera blur transitions.",
+      "plugins": [
+        "Sapphire",
+        "Trapcode Particular",
+        "Element 3D"
+      ],
+      "nativeAlternative": "Use native directional blur, glow, and adjustment layers with turbulent displacement for liquid distortion."
+    },
+    "three": {
+      "approach": "Building a custom WebGL scene with Three.js utilizing MeshPhysicalMaterial for glass and liquid shaders, combined with post-processing bloom and chromatic aberration passes.",
+      "keyApis": [
+        "WebGLRenderer",
+        "MeshPhysicalMaterial",
+        "EffectComposer",
+        "ShaderPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 5,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "以極具張力的流體與金屬材質突顯鞋款細節與科技感，10 秒長度非常適合用作重點產品展示。",
+        "adaptation": "改 1:1 或 9:16 比例，將主角換成自家鞋款或包款 3D 模型，主色調替換為品牌識別色。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "快節奏的鏡頭穿越與強烈視覺衝擊，能在開場幾秒內迅速抓住觀眾目光。",
+        "adaptation": "縮短至 5 秒內，結尾處加入品牌 Logo 浮現與發光特效。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "高端的材質質感與流暢運鏡符合商業廣告規格，能營造高級感。",
+        "adaptation": "搭配快節奏節拍剪輯，結尾預留畫面空間放置促銷文案或官網資訊。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "視覺張力強，但需要轉化為 WebGL 效能友善的模型與材質。",
+        "adaptation": "簡化材質反射計算，縮減時長為無縫循環動畫作為背景。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "吸睛度高，適合 IG Reels 或 TikTok 形式的快節奏短片。",
+        "adaptation": "裁切為 9:16 直式構圖，加快畫面切換頻率以適應短影音習慣。"
+      }
+    ],
+    "videoPromptEn": "A macro shot in 16:9 aspect ratio, 10 seconds duration. Camera moves forward through a dark reflective metallic tunnel, transitioning into dynamic crimson red fluid and translucent bubbles that morph into an athletic shoe silhouette. High-gloss chrome reflections, deep black negative space, and energetic snappy ease-out movements. Photorealistic 3D render with dramatic ray-traced lighting.",
+    "videoPromptZh": "16:9 比例，時長 10 秒的微距鏡頭。攝影機向前穿越黑暗的反光金屬隧道，過渡為動態的深紅色流體與半透明氣泡，最終凝聚成運動鞋輪廓。具有高光澤鍍鉻反射、深黑色負空間以及充滿張力的彈性緩動。具備戲劇性光影追蹤的高寫實 3D 渲染。",
+    "analyzedDate": "2026-12-20",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "材質光影",
+      "產品介紹",
+      "液體流動",
+      "科技感"
+    ],
+    "gif": null,
+    "durationSec": 10.0,
+    "media": "image",
+    "image": "20261220-7f7f2436.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=Jcn5KmTdR8k",
+    "videoUrl": "https://www.youtube.com/watch?v=Jcn5KmTdR8k",
+    "segmentUrl": "https://www.youtube.com/watch?v=Jcn5KmTdR8k&t=3s",
+    "segment": {
+      "start": 3.0,
+      "end": 10.0,
+      "reason": "此段落展示了紅黑流體交織、網狀結構擴散與鞋履 3D 模型的最終凝聚，最具視覺震撼力與動態代表性。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261220-62775a7e",
+    "title": "Explodots - Animated Typeface",
+    "url": "https://www.youtube.com/watch?v=cA28ic1Wgkg",
+    "site": "YouTube",
+    "author": "Animography",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "橘色圓點與黑體字筆劃彈跳聚合為標題文字",
+    "summary": "全螢幕排版的無襯線黑體字元由橘色圓點與圓柱體筆劃聚合成型，並進行流暢的彈性縮放與旋轉排列。",
+    "bestFor": "最適合用於現代感強烈的標題字卡與動態識別片頭。",
+    "avoid": "節奏明快且字數較多，不適合需要長時間閱讀長篇句子的旁白字幕。",
+    "style": [
+      "kinetic_typography",
+      "2D",
+      "minimalist",
+      "modern",
+      "bold"
+    ],
+    "tags": [
+      "kinetic-typography",
+      "bold-type",
+      "dot-assembly",
+      "geometric",
+      "minimalist",
+      "motion-design",
+      "type-animation"
+    ],
+    "palette": [
+      {
+        "hex": "#F0F0F0",
+        "role": "background"
+      },
+      {
+        "hex": "#000000",
+        "role": "primary"
+      },
+      {
+        "hex": "#FF6600",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s to 1.5s",
+        "curve": "ease-out",
+        "evidence": "Letter parts drop rapidly from top and decelerate smoothly into place within 0.3 seconds, matching a standard bounce ease-out curve."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "letters start dropping and scattering"
+      },
+      {
+        "t": 2.0,
+        "event": "maximum density of character formation"
+      },
+      {
+        "t": 4.0,
+        "event": "fully assembled word settled in center"
+      }
+    ],
+    "ae": {
+      "approach": "Using expression-driven text animators combined with shape layers for point-to-stroke morphing.",
+      "plugins": [
+        "None required"
+      ],
+      "nativeAlternative": "Use native After Effects shape layers with repeater and path interpolation keyframes."
+    },
+    "three": {
+      "approach": "Instanced meshes with custom vertex shaders handling individual dot trajectories toward target letter coordinates.",
+      "keyApis": [
+        "THREE.InstancedMesh",
+        "THREE.BufferGeometry"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 秒內完成字元聚合與定位，長度剛好且視覺張力強，非常適合當作主題片頭。",
+        "adaptation": "將文字內容改為頻道名稱，時長縮短至 3 秒，主色對應品牌識別色。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "快節奏且高對比的視覺能在前兩秒抓住目光，適合短影音開場。",
+        "adaptation": "畫面改為 9:16 垂直比例，字級放大 1.5 倍以適應手機螢幕。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "黑白極簡搭配亮橘重點色，能讓重點標題瞬間聚焦。",
+        "adaptation": "將背景改為透明或配合簡報主色系，字數精簡至四個字以內。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "動態俐落且具有現代感，適合時尚或科技類產品的短秒數宣傳。",
+        "adaptation": "搭配產品核心標語，結尾加上產品去背圖裝。"
+      }
+    ],
+    "videoPromptEn": "Clean 16:9 minimalist motion graphic animation, static center shot. At 0.0 seconds, bright orange dots (#FF6600) and black cylindrical strokes (#000000) scatter across an off-white background (#F0F0F0). From 1.0 to 3.0 seconds, the elements smoothly bounce and assemble into bold sans-serif capital typography spelling EXPLODOTS with snappy ease-out curves. Modern typographic design, crisp vector style, high contrast, smooth 60fps pacing, duration 4 seconds.",
+    "videoPromptZh": "乾淨的 16:9 極簡動態圖形動畫，固定置中鏡頭。0.0 秒時，亮橘色圓點（#FF6600）與黑色圓柱筆劃（#000000）在米白色背景（#F0F0F0）上散落。1.0 至 3.0 秒間，元素流暢地彈跳並聚合為粗體無襯線大寫標題文字 EXPLODOTS，具有俐落的緩出曲線。現代排版設計、清晰向量風格、高對比、流暢 60fps 節奏，時長 4 秒。",
+    "analyzedDate": "2026-12-20",
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "subcategories": [
+      "字卡排版",
+      "逐字出現",
+      "圖形聚合",
+      "大字排版"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261220-62775a7e.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=cA28ic1Wgkg",
+    "videoUrl": "https://www.youtube.com/watch?v=cA28ic1Wgkg",
+    "segmentUrl": "https://www.youtube.com/watch?v=cA28ic1Wgkg&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 4.0,
+      "reason": "這段完整展示了從零散圓點與筆劃聚合為精準排版文字的核心動態與視覺風格。"
+    },
+    "channel": "Animography",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261220-3734f4e8",
+    "title": "McLAREN 750s",
+    "url": "https://www.youtube.com/watch?v=siQVwK_-bjo",
+    "site": "YouTube",
+    "author": "ASH THORP",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "3D 車體模型與線框結構的高速光影交替展示",
+    "summary": "高質感汽車模型與線框結構的交替展示，伴隨俐落的快節奏切換與光效點綴。",
+    "bestFor": "高科技質感的高階產品宣傳與細節展示。",
+    "avoid": "節奏過於緩慢或需要溫馨感性的生活化內容。",
+    "style": [
+      "3d",
+      "3D",
+      "科技感",
+      "材質光影"
+    ],
+    "tags": [
+      "3d-animation",
+      "automotive-showcase",
+      "tech-hud",
+      "wireframe",
+      "fast-cuts",
+      "cyber-aesthetic",
+      "product-reveal"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "primary"
+      },
+      {
+        "hex": "#3883FF",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "48.0s - 52.0s",
+        "curve": "exponential-in-out",
+        "evidence": "Motion accelerates sharply from stationary and decelerates smoothly into the final frame."
+      }
+    ],
+    "beats": [
+      {
+        "t": 48.0,
+        "event": "Rapid structural expansion"
+      },
+      {
+        "t": 52.0,
+        "event": "Lighting flash and camera snap"
+      },
+      {
+        "t": 56.0,
+        "event": "Final vehicle pose locking"
+      }
+    ],
+    "ae": {
+      "approach": "Compositing 3D render passes with adjustment layers for glow and chromatic aberration.",
+      "plugins": [
+        "Optical Flares",
+        "Sapphire"
+      ],
+      "nativeAlternative": "Using native Glow, Fast Box Blur, and displacement maps for glitch effects."
+    },
+    "three": {
+      "approach": "Loading a GLTF model, applying custom mesh-standard materials, and utilizing post-processing bloom passes.",
+      "keyApis": [
+        "GLTFLoader",
+        "EffectComposer",
+        "UnrealBloomPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "8秒內的緊湊結構分解與特寫，完美展現產品精細工藝。",
+        "adaptation": "改為 16:9，將車體模型替換為自家產品，主色調改為產品代表色。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "快節奏的轉場與強烈光影，極具視覺衝擊力適合作為科技主題片頭。",
+        "adaptation": "縮短至 5 秒，尾聲加入品牌標誌與音效配合。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "3D 輪廓與線框風格極具科技感，適合做為沉浸式網頁背景。",
+        "adaptation": "轉換為 WebGL 實時渲染，降低多邊形數量以確保網頁載入流暢。"
+      }
+    ],
+    "videoPromptEn": "A cinematic 3D product reveal of a sleek futuristic sports car in a dark minimalist studio, transitioning between realistic metallic surface and glowing blue wireframe structure, dynamic camera orbiting, fast paced cuts, volumetric lighting, photorealistic render, dark background #000000, silver car body #FFFFFF, electric blue accent #3883FF, snappy ease-out motion, 8 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "一場電影級的 3D 產品展示，一輛流線型的未來跑車位於黑暗極簡的工作室中，在真實金屬表面與發光的藍色線框結構之間切換，動態環繞鏡頭，快節奏剪輯，體積光，寫實渲染，深色背景 #000000，銀色車身 #FFFFFF，電光藍點綴 #3883FF，俐落的緩動效果，8秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-20",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "產品介紹",
+      "科技感",
+      "線條動畫"
+    ],
+    "gif": null,
+    "durationSec": 8.0,
+    "media": "image",
+    "image": "20261220-3734f4e8.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=siQVwK_-bjo",
+    "videoUrl": "https://www.youtube.com/watch?v=siQVwK_-bjo",
+    "segmentUrl": "https://www.youtube.com/watch?v=siQVwK_-bjo&t=48s",
+    "segment": {
+      "start": 48.0,
+      "end": 56.0,
+      "reason": "這段集中展現了 3D 模型旋轉、線框結構切換與強烈光影的視覺核心技巧，最具代表性。"
+    },
+    "channel": "ASH THORP",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261219-eff0e018",
+    "title": "Airbnb - Get Together",
+    "url": "https://www.youtube.com/watch?v=xOCLa8xbgX0",
+    "site": "YouTube",
+    "author": "BUCK",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "房間牆面展開至夕陽海景，無縫拉出完整 3D 黏土微縮島嶼別…",
+    "summary": "鏡頭從微縮質感房間向後拉遠，天花板與牆面向上展開 reveal 出夕陽海岸，隨後無縫銜接收合為一座完整的 3D 浮島海邊度假別墅模型。",
+    "bestFor": "適合品牌廣告、旅行住宿宣傳及空間概念展示的無縫微縮動畫。",
+    "avoid": "不適合強調極簡平面資訊或高速快節奏剪輯的專案。",
+    "style": [
+      "3D Claymation",
+      "Isometric Diorama",
+      "Stylized Render",
+      "3D",
+      "Tactile Clay",
+      "Warm Sunset Glow",
+      "Miniature Architecture"
+    ],
+    "tags": [
+      "3d-diorama",
+      "claymation",
+      "seamless-transition",
+      "isometric",
+      "miniature",
+      "spatial-reveal",
+      "warm-lighting"
+    ],
+    "palette": [
+      {
+        "hex": "#F29D70",
+        "role": "accent"
+      },
+      {
+        "hex": "#8C6A8D",
+        "role": "background"
+      },
+      {
+        "hex": "#DDB88C",
+        "role": "primary"
+      },
+      {
+        "hex": "#3A5C70",
+        "role": "secondary"
+      },
+      {
+        "hex": "#668545",
+        "role": "detail"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "13.0s - 15.0s",
+        "curve": "ease-in-out",
+        "evidence": "畫面頂部牆面拆解與鏡頭起動呈平滑加速，無突兀跳動"
+      },
+      {
+        "segment": "15.0s - 18.0s",
+        "curve": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "evidence": "16秒起鏡頭減速顯著，最終優雅停在微縮模型全景構圖"
+      }
+    ],
+    "beats": [
+      {
+        "t": 13,
+        "event": "Ceiling opens up to reveal sunset sky"
+      },
+      {
+        "t": 14.5,
+        "event": "Environment expands to ocean pier and terrace"
+      },
+      {
+        "t": 18,
+        "event": "Camera settles into full isometric island diorama view"
+      }
+    ],
+    "ae": {
+      "approach": "以 3D 渲染序列進行調色與光影組合，疊加微量菲林顆粒與柔化 Glow 特效增強黏土質感。",
+      "plugins": [
+        "Deep Glow",
+        "Magic Bullet Looks"
+      ],
+      "nativeAlternative": "使用 AE 原生 Glow、Glow Effect 與 Noise 模擬質感"
+    },
+    "three": {
+      "approach": "使用 PerspectiveCamera 的 position.z 動畫搭配 GLTF 模型的 Transform & Morph Targets 展現房子分解與島嶼組合。",
+      "keyApis": [
+        "THREE.PerspectiveCamera",
+        "THREE.AnimationMixer",
+        "THREE.DirectionalLight"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 4,
+      "ai": 4
+    },
+    "useCases": [
+      {
+        "scenario": "廣告",
+        "fit": 5,
+        "why": "7 秒內的無縫空間轉場極具視覺吸引力，適合展示空間體驗與溫馨情境。",
+        "adaptation": "改為 9:16 比例，將微縮島嶼縮小至中央，時長控制在 5-8 秒以內。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 4,
+        "why": "立體微縮展示能清晰呈現產品或服務的整體構造與全貌。",
+        "adaptation": "將建築替換為產品結構，配色調整為品牌主色調。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "精細的 3D 微縮模型適合做為互動式網頁主圖。",
+        "adaptation": "轉為 3D 網頁模型，配合滾動控制鏡頭拉遠與空間展開。"
+      }
+    ],
+    "videoPromptEn": "Wide shot smoothly pulling back in 3D claymation stop-motion aesthetic. At 0-2s, a stylized hotel room ceiling and walls lift away like a dollhouse opening. From 2-5s, the frame expands into a coastal patio by the ocean at sunset with warm orange and purple twilight sky (#F29D70, #8C6A8D). By 5-7s, the camera reveals a complete isometric 3D miniature island diorama featuring a Mediterranean villa, palm trees, wooden deck, and detailed clay characters hanging out. Smooth ease-out camera pullback, warm volumetric lighting, high detail tactile clay texture, 7 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "廣角鏡頭以 3D 黏土定格動畫風格平滑向後拉遠。0-2秒時，風格化的飯店房間天花板與牆面如娃娃屋般向上向外展開。2-5秒畫面擴展至黃昏海岸露台，帶有暖橘與粉紫色的夕陽天空（#F29D70, #8C6A8D）。5-7秒鏡頭完全拉遠，展示出一座完整的等角 3D 微縮島嶼模型，包含地中海別墅、棕櫚樹、木地板露台與精緻黏土人物。順暢減速拉鏡頭，溫暖體積光，精細黏土材質，時長 7 秒，16:9 比例。",
+    "analyzedDate": "2026-12-19",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "形變轉場",
+      "鏡頭運動",
+      "材質光影"
+    ],
+    "gif": null,
+    "durationSec": 7,
+    "media": "image",
+    "image": "20261219-eff0e018.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=xOCLa8xbgX0",
+    "videoUrl": "https://www.youtube.com/watch?v=xOCLa8xbgX0",
+    "segmentUrl": "https://www.youtube.com/watch?v=xOCLa8xbgX0&t=13s",
+    "segment": {
+      "start": 13.0,
+      "end": 20.0,
+      "reason": "單一房間拆解揭幕並向後拉鏡頭，無縫轉換至夕陽海岸並收束成完整 3D 微縮島嶼別墅，最體現流暢空間轉場與黏土微縮風格。"
+    },
+    "channel": "BUCK",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261219-8969978c",
+    "title": "Creativity Explained - On Color with Eddie Opara",
+    "url": "https://www.youtube.com/watch?v=F4KGesiCU40",
+    "site": "YouTube",
+    "author": "Oddfellows",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "單色圖示網格填色後變換為幾何圓點陣列並旋轉擴散。",
+    "summary": "畫面由單色向量圖示構成的網格開始，圖示依序填入鮮豔色彩後縮小轉化為圓點陣列。圓點接著進行雙色切割旋轉，並以放射狀向外層層擴散出幾何花紋。",
+    "bestFor": "適合強調設計感、模組化概念或現代科技氛圍的幾何圖形演繹。",
+    "avoid": "不適合風格溫馨寫實或需要複雜 3D 光影質感的專案。",
+    "style": [
+      "geometric",
+      "minimalist",
+      "swiss-design",
+      "2D",
+      "vector graphics",
+      "grid layout",
+      "flat design"
+    ],
+    "tags": [
+      "geometric-abstract",
+      "grid-layout",
+      "vector-animation",
+      "flat-design",
+      "shape-morphing",
+      "motion-graphics"
+    ],
+    "palette": [
+      {
+        "hex": "#252525",
+        "role": "background"
+      },
+      {
+        "hex": "#FF3B30",
+        "role": "primary"
+      },
+      {
+        "hex": "#FFCC00",
+        "role": "secondary"
+      },
+      {
+        "hex": "#007AFF",
+        "role": "accent"
+      },
+      {
+        "hex": "#34C759",
+        "role": "accent"
+      },
+      {
+        "hex": "#E5E5EA",
+        "role": "neutral"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "103.5s - 107.5s",
+        "curve": "ease-out",
+        "evidence": "圖示填色與形變過程減速收尾，帶有俐落的動態停頓感。"
+      },
+      {
+        "segment": "109.0s - 113.0s",
+        "curve": "cubic-bezier",
+        "evidence": "圓點旋轉分割與向外擴散時呈現快速啟動並平滑減速收尾。"
+      }
+    ],
+    "beats": [
+      {
+        "t": 103.5,
+        "event": "Icons fill with vivid colors"
+      },
+      {
+        "t": 107.5,
+        "event": "Icons morph into circular dots"
+      },
+      {
+        "t": 109,
+        "event": "Dots arrange into matrix layout"
+      },
+      {
+        "t": 111,
+        "event": "Dots rotate and radiate outwards"
+      }
+    ],
+    "ae": {
+      "approach": "Create shape layers in pre-comps snapped to a grid layout. Use Path keyframes for shape morphing and Repeater effect for dot matrix anims.",
+      "plugins": [],
+      "nativeAlternative": "Fully achievable with native Shape Layers, Path interpolation, and Repeater properties."
+    },
+    "three": {
+      "approach": "InstancedMesh layout of planes and circles on a 2D plane grid. Animate individual instance matrices for rotation and scale using GSAP.",
+      "keyApis": [
+        "THREE.InstancedMesh",
+        "THREE.Matrix4",
+        "gsap.timeline"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 3,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 5,
+        "why": "幾何圖形聚合與變形極適合展現品牌標誌的抽象重組過程。",
+        "adaptation": "將最後擴散的核心改為品牌 Logo，時長濃縮至 3 秒，主色換成品牌指定色標。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "滿版幾何擴散的動作具有優異的視覺遮蔽與畫面切換效果。",
+        "adaptation": "以最後放射擴散的滿版幾何作為遮罩，接續下一段影片素材。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "純向量網格結構非常適合透過 WebGL 或 SVG 以程式碼實現互動動態。",
+        "adaptation": "改為響應式網格尺寸，並加入滑鼠懸停觸發圓點旋轉的互動效果。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 3,
+        "why": "節奏明確且視覺風格強烈的幾何開場能吸引觀眾注意力。",
+        "adaptation": "於中央幾何圖形上方疊加節目主標題與動態字卡。"
+      }
+    ],
+    "videoPromptEn": "A crisp 2D flat geometric motion graphics scene. Static camera, medium view. A structured 3x5 grid of minimal vector icons on dark gray background quickly fills with bold primary colors including vibrant red #FF3B30, royal blue #007AFF, warm yellow #FFCC00, and green #34C759. At 4 seconds, the icons seamlessly morph into uniform circular dots. At 6 seconds, the dots rotate, split, and radiate outward in a snappy, rhythmic ease-out wave pattern. Clean Swiss design style, precise grid layout, 8 seconds, 16:9 ratio.",
+    "videoPromptZh": "極簡 2D 平面幾何動態畫面。中景靜止鏡頭。深灰背景上 3x5 網格佈局的簡約向量圖示快速填入鮮豔原色（鮮紅 #FF3B30、皇家藍 #007AFF、明黃 #FFCC00、翡翠綠 #34C759）。第 4 秒時圖示平滑變形為均勻圓點；第 6 秒圓點順暢旋轉切割並以節奏感強烈的彈性緩動向外放射擴散。風格乾淨精準，瑞士平面設計感，8 秒，16:9 比例。",
+    "analyzedDate": "2026-12-19",
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "subcategories": [
+      "幾何形狀",
+      "圖形聚合",
+      "陣列重複",
+      "形狀變形"
+    ],
+    "gif": null,
+    "durationSec": 10,
+    "media": "image",
+    "image": "20261219-8969978c.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=F4KGesiCU40",
+    "videoUrl": "https://www.youtube.com/watch?v=F4KGesiCU40",
+    "segmentUrl": "https://www.youtube.com/watch?v=F4KGesiCU40&t=103s",
+    "segment": {
+      "start": 103.0,
+      "end": 113.0,
+      "reason": "展示了從單色圖示網格填色、轉化為圓點陣列，再到圓點雙色切割旋轉與幾何擴散的流暢圖形動態，極具視覺辨識度。"
+    },
+    "channel": "Oddfellows",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261218-be275662",
+    "title": "Chronemics",
+    "url": "https://www.youtube.com/watch?v=TNBC8fpL0BY",
+    "site": "YouTube",
+    "author": "Animade",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "黑白手繪線條與幾何形狀的抽象交織動態",
+    "summary": "這是一段黑白手繪線條風格的 2D 動態影像，幾何形狀與方塊人角色在畫面上變形、位移並交織成豐富的抽象空間。",
+    "bestFor": "最適合用於需要強烈藝術感、極簡黑白風格的影片片頭與創意短片轉場。",
+    "avoid": "不適合需要溫暖親切感或色彩繽紛的兒童、商業促銷類內容。",
+    "style": [
+      "2D",
+      "Hand-drawn",
+      "Minimalist",
+      "Hand-drawn sketch",
+      "Monochrome",
+      "Abstract geometry"
+    ],
+    "tags": [
+      "hand-drawn",
+      "monochrome",
+      "abstract",
+      "geometric",
+      "2d-animation",
+      "minimalist",
+      "character-animation",
+      "vector-art"
+    ],
+    "palette": [
+      {
+        "hex": "#1a1a1a",
+        "role": "background"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "primary"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0-2s",
+        "curve": "ease-in-out",
+        "evidence": "Smooth acceleration and deceleration as elements slide into frame, matching a standard smooth bezier curve."
+      }
+    ],
+    "beats": [
+      {
+        "t": 5.0,
+        "event": "Character enters from the left"
+      },
+      {
+        "t": 7.5,
+        "event": "Screen splits into black and white fields with shapes sliding"
+      },
+      {
+        "t": 11.0,
+        "event": "Character jumps and triggers geometric transformation"
+      }
+    ],
+    "ae": {
+      "approach": "Traditional frame-by-frame vector animation combined with shape layers, track mattes, and rough edge effects.",
+      "plugins": [
+        "Turbulent Displace",
+        "Rough Edges"
+      ],
+      "nativeAlternative": "Using built-in Wiggle paths and manual keyframing on vector strokes to mimic hand-drawn jitter."
+    },
+    "three": {
+      "approach": "Rendering 2D canvas textures with custom vertex shaders to simulate hand-drawn sketch distortions on flat planes.",
+      "keyApis": [
+        "THREE.WebGLRenderer",
+        "THREE.ShaderMaterial",
+        "THREE.OrthoCamera"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "獨特的黑白手繪風格與抽象幾何的結合在 6 秒內展現強烈個性，非常適合藝術或設計類頻道的片頭。",
+        "adaptation": "將尺寸改為 16:9，時長控制在 6 秒內，並在結尾處加入頻道標誌。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "利用黑白幾何形狀的開合與位移來切割畫面，具備優秀的遮罩轉場效果。",
+        "adaptation": "截取中段幾何塊狀滑動的 2 秒畫面作為轉場過場。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "高對比的視覺與快節奏的動作能在動態牆中瞬間抓住目光。",
+        "adaptation": "改為 9:16 比例，將主角與幾何元素集中於畫面中央。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "簡潔的黑白對比與線條感適合極簡主義的科技或設計網頁。",
+        "adaptation": "轉為 WebGL 互動格式，配合鼠標移動觸發幾何形狀變形。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "單色調與乾淨的線條有助於保持畫面專業且不失趣味。",
+        "adaptation": "放慢節奏，縮減複雜的キャラクター動作，僅保留形狀變形。"
+      }
+    ],
+    "videoPromptEn": "A minimalist 2D animation in a hand-drawn sketch style, featuring stark black and white high-contrast visuals. At 5 seconds, a simple box-headed stick figure walks across the frame. At 7.5 seconds, geometric pillars and shapes slide dynamically, splitting the screen into black and white sections. At 11 seconds, the character triggers a dynamic spatial transformation with crisp vector outlines and subtle pencil texture jitter. 6 seconds duration, 16:9 aspect ratio, smooth easing, monotone aesthetic with pure white #ffffff and deep black #1a1a1a.",
+    "videoPromptZh": "極簡的 2D 手繪素描風格動畫，呈現強烈的黑白高對比視覺。在 5 秒時，一個簡單的方塊頭火柴人走過畫面。在 7.5 秒時，幾何柱狀體與形狀動態滑動，將畫面分割為黑白區塊。在 11 秒時，角色觸發動態空間變形，具有清晰的向量輪廓與細微的鉛筆抖動質感。時長 6 秒，16:9 比例，平滑的緩動，純白 #ffffff 與深黑 #1a1a1a 的單色美學。",
+    "analyzedDate": "2026-12-18",
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "subcategories": [
+      "幾何形狀",
+      "線條動畫",
+      "扁平圖形"
+    ],
+    "gif": null,
+    "durationSec": 6.0,
+    "media": "image",
+    "image": "20261218-be275662.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=TNBC8fpL0BY",
+    "videoUrl": "https://www.youtube.com/watch?v=TNBC8fpL0BY",
+    "segmentUrl": "https://www.youtube.com/watch?v=TNBC8fpL0BY&t=5s",
+    "segment": {
+      "start": 5.0,
+      "end": 11.0,
+      "reason": "這段完整包含了角色移動、幾何形狀變形以及黑白切換轉場，最能體現整支影片的核心美學與動態技巧。"
+    },
+    "channel": "Animade",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261218-adc4a1fc",
+    "title": "Lovelo - Animated Typeface",
+    "url": "https://www.youtube.com/watch?v=jOMeKV_U4tM",
+    "site": "YouTube",
+    "author": "Animography",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "幾何線條字型隨 UI 控制圖示動態切換多重邊框與色彩筆劃。",
+    "summary": "幾何外框字型在多種視覺筆劃、色彩與填色樣式之間進行流暢形變與動態參數切換。",
+    "bestFor": "最適合字型設計展演、科技品牌動態識別系統與 UI 圖示互動展演。",
+    "avoid": "不適合講求真實質感、光影與複雜三維鏡頭運動的情境。",
+    "style": [
+      "kinetic-typography",
+      "vector",
+      "geometric",
+      "2D",
+      "minimalist",
+      "clean",
+      "flat"
+    ],
+    "tags": [
+      "kinetic-typography",
+      "shape-layers",
+      "trim-paths",
+      "vector-animation",
+      "ui-animation"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "primary"
+      },
+      {
+        "hex": "#0E39CC",
+        "role": "accent blue"
+      },
+      {
+        "hex": "#FF4D8C",
+        "role": "accent pink"
+      },
+      {
+        "hex": "#FF6600",
+        "role": "accent orange"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "50s to 58s style switches",
+        "curve": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "evidence": "畫面中文字形變在 0.2 秒內快速切換並順暢到位，呈現展現俐落 Snap 效果"
+      }
+    ],
+    "beats": [
+      {
+        "t": 50,
+        "event": "Text MORPH appears with grid UI icons"
+      },
+      {
+        "t": 53.7,
+        "event": "Switches to pink and blue multi-stroke style"
+      },
+      {
+        "t": 55,
+        "event": "Morphs into orange-blue line path style"
+      },
+      {
+        "t": 58,
+        "event": "Transforms into bold blue dimensional style"
+      }
+    ],
+    "ae": {
+      "approach": "Shape Layers with Trim Paths, Dash settings, and Master Properties for style switching.",
+      "plugins": [],
+      "nativeAlternative": "Native Shape Layers with Trim Paths and Expression Sliders."
+    },
+    "three": {
+      "approach": "Render SVG stroke paths using SVGLoader and Line2 with custom shader uniform controls.",
+      "keyApis": [
+        "SVGLoader",
+        "Line2",
+        "LineMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 5,
+        "why": "線條與幾何結構極度精準，切換動態適合展現設計系統的延展性",
+        "adaptation": "截取 3 秒重點，主色改為品牌標誌色彩"
+      },
+      {
+        "scenario": "UI 微互動",
+        "fit": 4,
+        "why": "結合圖示與滑桿元件的動態切換，直覺呈現系統設定狀態變換",
+        "adaptation": "尺寸改 1:1，套用到 App 元件加載與開關切換"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "高對比極簡向量風格，能在網頁頂部吸引視覺焦點",
+        "adaptation": "改為 16:9 全螢幕無縫循環動畫"
+      }
+    ],
+    "videoPromptEn": "High quality 2D minimalist graphic animation. Centered geometric vector text MORPH on pitch black background, surrounded by neat vector UI control icons. The lettering smoothly trims, morphs paths, and switches colors between white stroke outline, pink-blue dual line, and solid dark blue styles. Snappy timing, precise vector physics, 16:9 aspect ratio.",
+    "videoPromptZh": "高畫質 2D 極簡風動態圖形。純黑背景中央有幾何向量文字 MORPH，周圍環繞簡約 UI 控制圖示。文字流暢修飾筆劃與變形，在白色外框、粉藍雙線與藍色實心風格間快速切換。節奏俐落，高精度向量視覺，16:9 比例。",
+    "analyzedDate": "2026-12-18",
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "subcategories": [
+      "字卡排版",
+      "形狀變形",
+      "線條動畫",
+      "微互動"
+    ],
+    "gif": null,
+    "durationSec": 11,
+    "media": "image",
+    "image": "20261218-adc4a1fc.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=jOMeKV_U4tM",
+    "videoUrl": "https://www.youtube.com/watch?v=jOMeKV_U4tM",
+    "segmentUrl": "https://www.youtube.com/watch?v=jOMeKV_U4tM&t=49s",
+    "segment": {
+      "start": 49.0,
+      "end": 60.0,
+      "reason": "展示字型在多種視覺風格與筆劃型態之間順暢切換與動態形變的精華片段。"
+    },
+    "channel": "Animography",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261218-a9a464df",
+    "title": "Introducing Themes by Copilot on Outlook",
+    "url": "https://www.youtube.com/watch?v=t3GycrxB7hQ",
+    "site": "YouTube",
+    "author": "Microsoft Design",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "質感 3D 翻頁轉場揭露 UI 介面並切換天氣背景主題",
+    "summary": "畫面從彈出視窗點擊「Save」按鈕開始，透過 3D 頁面捲曲（Page Peel）轉場揭露主要應用程式介面。隨後右側背景桌布隨時間自動更新，呈現雲海、下雨與夕陽晚霞等多種天氣漸層效果。",
+    "bestFor": "適合展示 SaaS 或軟體的個人化 UI 主題切換與進階轉場效果。",
+    "avoid": "不適合強調極速、高能量快剪的街頭或電競風格影片。",
+    "style": [
+      "ui_animation",
+      "3d",
+      "transition",
+      "2.5D",
+      "clean",
+      "modern",
+      "glassmorphic",
+      "tactile"
+    ],
+    "tags": [
+      "ui-animation",
+      "page-peel",
+      "transition",
+      "glassmorphism",
+      "theme-switch",
+      "3d-deform"
+    ],
+    "palette": [
+      {
+        "hex": "#EAF2F8",
+        "role": "background"
+      },
+      {
+        "hex": "#3A86EF",
+        "role": "primary"
+      },
+      {
+        "hex": "#F4A261",
+        "role": "accent"
+      },
+      {
+        "hex": "#2B2D42",
+        "role": "text"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "10.0s - 12.0s",
+        "curve": "expo-out",
+        "evidence": "10.5 秒開始翻頁，前 0.5 秒迅速展開，11.5 秒後動作明顯減速平緩停靠。"
+      },
+      {
+        "segment": "13.8s - 15.0s",
+        "curve": "ease-in-out",
+        "evidence": "右下角頁面捲曲在 14.0 秒達到變形最大值，隨後滑順銜接新圖層。"
+      }
+    ],
+    "beats": [
+      {
+        "t": 10,
+        "event": "User clicks Save button"
+      },
+      {
+        "t": 10.5,
+        "event": "Main 3D page peel transition begins"
+      },
+      {
+        "t": 12,
+        "event": "Peel completes, revealing daytime sky UI"
+      },
+      {
+        "t": 13.8,
+        "event": "Corner peel updates background to rainy theme"
+      },
+      {
+        "t": 16.5,
+        "event": "Corner peel updates background to sunset theme"
+      }
+    ],
+    "ae": {
+      "approach": "使用 CC Page Turn 或 3D 圖層結合 Deform/Mesh Warp 製作角落翻頁效果，並搭配 Glassmorphism 磨砂玻璃預設圖層與 Alpha Mask 作為主題切換遮罩。",
+      "plugins": [
+        "CC Page Turn",
+        "Deep Glow"
+      ],
+      "nativeAlternative": "利用 AE 原生 3D Layer 旋轉加上 Bezier Warp 模擬頁面彎折度。"
+    },
+    "three": {
+      "approach": "建立 PlaneGeometry 並自訂 Custom Vertex Shader 實現物理捲頁彎曲（Peel / Deform mesh effect），背景搭配 Plane Texture cross-fade 變換。",
+      "keyApis": [
+        "THREE.PlaneGeometry",
+        "THREE.ShaderMaterial",
+        "THREE.TextureLoader"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "8 秒內清楚示範軟體切換主題與個人化桌布的功能與質感。",
+        "adaptation": "將尺寸改成 16:9 展演畫面，主角換成自家 UI 視窗，替換背景為品牌色。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "翻頁動態極具吸引力且畫面乾淨俐落，適合作為 SaaS 首頁展示。",
+        "adaptation": "可簡化為點擊互動Trigger，縮短至 3-5 秒流暢循環。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "視覺風格高雅專業，適合軟體升級亮點介紹短影音廣告。",
+        "adaptation": "加快剪輯節奏並放大 UI 操作特寫。"
+      }
+    ],
+    "videoPromptEn": "Medium shot of a clean software GUI window on a light backdrop. At 1 second, a smooth 3D page peel effect curls from bottom right to top left, revealing a bright sky and clouds desktop theme. The light updates seamlessly to rain and golden sunset colors (#3A86EF blue to #F4A261 orange gradient). Tactile modern design, glassmorphism UI elements, smooth elastic easing, 8 seconds, 16:9 ratio.",
+    "videoPromptZh": "中景乾淨軟體介面視窗。1秒時右下角產生流暢3D捲頁效果，揭露天藍色雲海主題背景。隨後滑順過渡切換雨天與金黃夕陽漸層(#3A86EF 藍至 #F4A261 橘)。現代質感、磨砂玻璃UI元件，彈性緩動節奏，8秒長度，16:9比例。",
+    "analyzedDate": "2026-12-18",
+    "category": "ui_animation",
+    "categoryName": "UI / 介面動畫",
+    "subcategories": [
+      "形變轉場",
+      "3D 翻轉",
+      "產品介紹",
+      "網頁 hero 動畫"
+    ],
+    "gif": null,
+    "durationSec": 8,
+    "media": "image",
+    "image": "20261218-a9a464df.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=t3GycrxB7hQ",
+    "videoUrl": "https://www.youtube.com/watch?v=t3GycrxB7hQ",
+    "segmentUrl": "https://www.youtube.com/watch?v=t3GycrxB7hQ&t=10s",
+    "segment": {
+      "start": 10.0,
+      "end": 18.0,
+      "reason": "展示流暢的 3D 頁面翻轉（Page Peel）轉場與動態 UI 介面換膚，完美融合平面與三維空間質感。"
+    },
+    "channel": "Microsoft Design",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261218-74f60caa",
+    "title": "Where Did My Diamond Go? | Marie Lavis",
+    "url": "https://www.youtube.com/watch?v=IHj9sZdKYi0",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "黑底線條人物與彩色手繪字卡交錯的動態拼貼。",
+    "summary": "全黑背景中白色線條勾勒的人物在山頭與彩色字卡間穿梭，展現手繪動態拼貼風格。",
+    "bestFor": "最適合用於需要強烈視覺風格與手繪藝術感的創意短片片頭或社群短影音。",
+    "avoid": "風格過於強烈且帶有雜訊感，不適合需要專業嚴肅形象的企業簡報或財報說明。",
+    "style": [
+      "character_illustration",
+      "kinetic_typography",
+      "2D",
+      "hand-drawn",
+      "psychedelic",
+      "minimalist"
+    ],
+    "tags": [
+      "hand-drawn",
+      "kinetic-typography",
+      "character-animation",
+      "motion-collage",
+      "2d-animation",
+      "minimalist",
+      "psychedelic"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "primary"
+      },
+      {
+        "hex": "#FF3366",
+        "role": "accent"
+      },
+      {
+        "hex": "#3366FF",
+        "role": "accent"
+      },
+      {
+        "hex": "#FFCC00",
+        "role": "accent"
+      },
+      {
+        "hex": "#00CC66",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "8.0s to 9.2s",
+        "curve": "ease-out",
+        "evidence": "Text cards slide in from the screen edges and decelerate smoothly to a complete stop."
+      }
+    ],
+    "beats": [
+      {
+        "t": 8.0,
+        "event": "Character lands on the peak"
+      },
+      {
+        "t": 9.2,
+        "event": "Typography cards appear rapidly"
+      },
+      {
+        "t": 10.5,
+        "event": "Scene holds with snake wrapping around"
+      }
+    ],
+    "ae": {
+      "approach": "Traditional frame-by-frame drawing imported as PNG sequences, combined with shape layers for the mountain peak and vector text animations.",
+      "plugins": [],
+      "nativeAlternative": "Use After Effects shape layers and text animators with wiggle paths for a hand-drawn look."
+    },
+    "three": {
+      "approach": "Render 2D textured planes positioned in 3D space with an orthographic camera to mimic flat collage layers.",
+      "keyApis": [
+        "THREE.PlaneGeometry",
+        "THREE.OrthographicCamera"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 2,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4秒內的節奏緊湊且視覺張力極強，適合直接作為創意頻道或藝術短片的片頭。",
+        "adaptation": "改為 16:9 比例，中央山頭替換為品牌標誌，保留周圍彩色字卡彈入的動畫節奏。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "黑底搭配高彩度手繪風格在手機小螢幕上辨識度極高，能有效吸引注意。",
+        "adaptation": "改為 9:16 垂直比例，將文字與山頭元素垂直排列在畫面中央。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "強烈的視覺風格適合具有前衛或年輕定位的產品形象廣告。",
+        "adaptation": "截取前 3 秒，將浮現的字卡內容替換為宣傳標語與品牌主色。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 2,
+        "why": "風格強烈但較難直接融入商務簡報，適合創意產業的開場轉場。",
+        "adaptation": "簡化配色為單色系，延長停留時間以利觀眾閱讀文字。"
+      }
+    ],
+    "videoPromptEn": "A 16:9 minimalist motion graphic video, duration 4 seconds. A 2D white line-art character standing on a mountain peak against a solid black background #000000. Multi-colored hand-drawn typography cards in vibrant pink #FF3366, blue #3366FF, and yellow #FFCC00 slide in from screen edges with snappy ease-out motion. A hand-drawn white snake slithers across the scene. Psychedelic hand-drawn style, high contrast, frame-by-frame animation feel.",
+    "videoPromptZh": "一個 16:9 的極簡動態圖形影片，時長 4 秒。全黑背景 #000000 上有一個站在山頭的 2D 白色線條人物。多種顏色如粉紅 #FF3366、藍色 #3366FF 與黃色 #FFCC00 的手繪字卡從畫面邊緣以俐落的滑入動態出現。一條手繪白色蛇形圖案在畫面中穿梭。迷幻手繪風格，高對比，逐格動畫質感。",
+    "analyzedDate": "2026-12-18",
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "subcategories": [
+      "字卡排版",
+      "角色動作",
+      "手繪風",
+      "動態拼貼"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261218-74f60caa.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=IHj9sZdKYi0",
+    "videoUrl": "https://www.youtube.com/watch?v=IHj9sZdKYi0",
+    "segmentUrl": "https://www.youtube.com/watch?v=IHj9sZdKYi0&t=8s",
+    "segment": {
+      "start": 8.0,
+      "end": 12.0,
+      "reason": "此段同時呈現角色、山頭與大量彩色字卡彈入的動態，最具手繪拼貼與動態排版的代表性。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261218-1398f6a2",
+    "title": "Jr.canest | Reel",
+    "url": "https://www.youtube.com/watch?v=LEtm2enqtEc",
+    "site": "YouTube",
+    "author": "Jorge R. Canedo E.",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "高飽和鮮艷 2D 幾何圖形快節奏變形與流暢遮罩轉場。",
+    "summary": "以鮮豔的紅、藍、白二維向量幾何圖案為主軸，透過圓形擴張、條紋擦除與動態圖樣縮放進行高節奏的流暢變形與轉場。",
+    "bestFor": "適用於高能量商業廣告與快節奏節目轉場設計。",
+    "avoid": "不適用於需要沉穩、幽靜或擬真質感的紀錄片與高級奢華品牌。",
+    "style": [
+      "geometric",
+      "flat-vector",
+      "abstract",
+      "2D",
+      "bold-graphics",
+      "minimalist",
+      "vibrant"
+    ],
+    "tags": [
+      "geometric-abstract",
+      "2d-motion",
+      "shape-morphing",
+      "vibrant-palette",
+      "flat-design",
+      "fast-paced"
+    ],
+    "palette": [
+      {
+        "hex": "#FF1744",
+        "role": "primary background"
+      },
+      {
+        "hex": "#29B6F6",
+        "role": "secondary focus"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "accent shape"
+      },
+      {
+        "hex": "#121212",
+        "role": "contrast dark frame"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "7.0s - 7.5s (條紋穿梭)",
+        "curve": "expo-out",
+        "evidence": "斜線進入時速度極快，於 0.3 秒內迅速減速並停定，符合強烈減速特徵。"
+      },
+      {
+        "segment": "8.75s - 9.75s (漩渦收束)",
+        "curve": "cubic-in-out",
+        "evidence": "圖形旋轉從靜止起步加速，集中至中央時平滑減速收尾。"
+      }
+    ],
+    "beats": [
+      {
+        "t": 7.0,
+        "event": "藍色圓形降落，斜向條紋劃過"
+      },
+      {
+        "t": 8.0,
+        "event": "背景切換為黑底，同心圓與星芒擴散"
+      },
+      {
+        "t": 8.75,
+        "event": "全紅背景登場，幾何符號漩渦旋轉收束"
+      },
+      {
+        "t": 10.5,
+        "event": "圖形組合成字母 'O' 後裂解發射"
+      },
+      {
+        "t": 13.0,
+        "event": "白色弧形斜擦完成段落轉場"
+      }
+    ],
+    "ae": {
+      "approach": "使用 Shape Layers 搭配 Trim Paths 與 Repeater，並透過 Alpha Matte / Luma Matte 製作斜向擦除轉場。",
+      "plugins": [],
+      "nativeAlternative": "完全使用原生 Shape Layers, Scale/Rotation 關鍵幀及 Ease In/Out 調整控制手把。"
+    },
+    "three": {
+      "approach": "創建 2D Canvas 繪圖場景或正交相機（Orthographic Camera），利用 MeshBasicMaterial 呈現無光影扁平幾何體，搭配 GSAP 驅動變形與動態遮罩。",
+      "keyApis": [
+        "OrthographicCamera",
+        "ShapeGeometry",
+        "MeshBasicMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 3,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "廣告",
+        "fit": 5,
+        "why": "高飽和色彩與快節奏圖形切換能瞬間吸引視覺注意力。",
+        "adaptation": "可將核心圖形替換為品牌產品剪影，色彩調至品牌配色。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 5,
+        "why": "滿版幾何擦除可在 0.5 秒內完成畫面切換。",
+        "adaptation": "改為 9:16 滿版垂直轉場，時間縮短至 0.4 秒。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "富有現代感與極佳節奏感，適合開場帶出時尚氣氛。",
+        "adaptation": "結尾處收束成品牌標誌或主題文字。"
+      }
+    ],
+    "videoPromptEn": "Fast-paced motion graphics, static frontal camera. Vibrant 2D vector graphic aesthetics featuring rich crimson red, bright cyan blue, and pure white geometric shapes. Concentric circles burst, diagonal stripe patterns slice through, and abstract symbols swirl into a central ring. Extremely energetic rhythm with snappy ease-out keyframes, sharp morphing transitions, and high-contrast color blocks. Flat shading, 6 seconds duration, 16:9 ratio.",
+    "videoPromptZh": "快節奏動態影像，正面靜態鏡頭。高飽和度 2D 向量風格，包含濃烈鮮紅 (#FF1744)、亮藍 (#29B6F6) 與純白幾何圖形。同心圓爆發、斜向條紋劃過畫面，抽象符號旋轉收束至中央。極具動能的減速節奏、俐落形變轉場與高對比色塊。扁平無光影，時長 6 秒，16:9 比例。",
+    "analyzedDate": "2026-12-18",
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "subcategories": [
+      "幾何形狀",
+      "形狀變形",
+      "遮罩轉場",
+      "快節奏剪輯"
+    ],
+    "gif": null,
+    "durationSec": 6.5,
+    "media": "image",
+    "image": "20261218-1398f6a2.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=LEtm2enqtEc",
+    "videoUrl": "https://www.youtube.com/watch?v=LEtm2enqtEc",
+    "segmentUrl": "https://www.youtube.com/watch?v=LEtm2enqtEc&t=7s",
+    "segment": {
+      "start": 7.0,
+      "end": 13.5,
+      "reason": "展示了豐富的 2D 幾何形態變形與高節奏色彩擦除轉場，代表性極高。"
+    },
+    "channel": "Jorge R. Canedo E.",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261217-dfca28c3",
     "title": "Unveiling the next generation of OneDrive",
     "url": "https://www.youtube.com/watch?v=DzXBdc8Dfmg",
@@ -1745,8 +3476,8 @@
     },
     "channel": "@SeterMD",
     "platform": "x",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261213-3c480ebc",
@@ -1906,8 +3637,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261213-0d8b69bd",
@@ -2052,8 +3783,8 @@
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261212-caa69748",

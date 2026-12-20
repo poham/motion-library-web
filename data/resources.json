@@ -1,5 +1,454 @@
 [
   {
+    "id": "x-2134203775703494797",
+    "type": "工具/腳本",
+    "title": "Minimax H3 Image to Full-Sphere 3D Gaussian Splat v2（ComfyUI 工作流）",
+    "summary": "在 ComfyUI 本機運行的單圖轉全向 3D Gaussian Splat 工作流（視角涵蓋下方 -45° 到正上方 +83°），內建即時 3D 檢視器與一鍵 All-In-One 流程。",
+    "details": [],
+    "software": [
+      "ComfyUI",
+      "3D Gaussian Splatting"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "Hugging Face 模型與工作流採 MIT 授權（122 likes），需本機 ComfyUI 與 GPU 環境"
+    ],
+    "postUrl": "https://x.com/SD_Tutorial/status/2134203775703494797",
+    "author": "@SD_Tutorial",
+    "credit": [],
+    "links": [
+      "https://huggingface.co/tazmannner/H3-Image-to-Splat"
+    ],
+    "likes": 262,
+    "bookmarks": 401,
+    "image": null,
+    "added": "2026-12-20",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2134166847440191541",
+    "type": "工具/腳本",
+    "title": "Eteru-ThreeJS-VFX（瀏覽器 3,000+ 程序化 Three.js 特效產生器）",
+    "summary": "開源瀏覽器程序化 VFX 工具，內建超過 3,000 個（最新 4,804 個）可玩預設，免安裝免登入即可調整動態、燈光與攝影機，並可匯出 Three.js 模組、shader atlas、圖片或影片。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGL2"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "Apache-2.0 開源（GitHub 103⭐），直接開 GitHub Pages 即可試玩，專案狀態可存為 JSON 保留 seed 與節奏"
+    ],
+    "postUrl": "https://x.com/dextune/status/2134166847440191541",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/SunneV/Eteru-ThreeJS-VFX",
+      "https://sunnev.github.io/Eteru-ThreeJS-VFX/"
+    ],
+    "likes": 268,
+    "bookmarks": 355,
+    "image": "res-x-2134166847440191541.jpg",
+    "added": "2026-12-20",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133593070574715188",
+    "type": "插件",
+    "title": "WrapFit Rig（Blender 人形骨架蒙皮轉移與關節重配插件）",
+    "summary": "Blender 插件，可將來源骨架的人形身體蒙皮權重轉移到目標角色，移動命名關節後能自動重新計算權重與修正，輸出可編輯的 Blender 骨架與一份烘焙好的 glTF 動畫。",
+    "details": [],
+    "software": [
+      "Blender"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "MPL-2.0 開源（GitHub 29⭐），新專案星星數尚少，支援標準人形骨骼命名自動對應"
+    ],
+    "postUrl": "https://x.com/dextune/status/2133593070574715188",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/criel2019/wrapfit-rig"
+    ],
+    "likes": 153,
+    "bookmarks": 200,
+    "image": "res-x-2133593070574715188.jpg",
+    "added": "2026-12-20",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2134428038305829228",
+    "type": "作品分享",
+    "title": "WebGPU + Three.js 即時沙地模擬與地形力學（Terramechanics Study #8）",
+    "summary": "開發者 @thomasma_labs 展示的瀏覽器即時沙地物理與地形力學模擬實驗（Study #8），以 WebGPU 搭配 Three.js 實作細緻粒子與壓痕互動。",
+    "details": [],
+    "software": [
+      "WebGPU",
+      "Three.js"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "目前為 WIP 階段，作者預告線上 demo 即將釋出，尚未公開原始碼"
+    ],
+    "postUrl": "https://x.com/thomasma_labs/status/2134428038305829228",
+    "author": "@thomasma_labs",
+    "credit": [],
+    "links": [],
+    "likes": 547,
+    "bookmarks": 143,
+    "image": "res-x-2134428038305829228.jpg",
+    "added": "2026-12-20",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133570415410704594",
+    "type": "工具/腳本",
+    "title": "nb3-live2d（單張角色圖轉 42 層免 Cubism SDK 瀏覽器 Live2D）",
+    "summary": "用 Nano Banana 3 將單張角色圖拆成 42 層（含虹膜、睫毛、牙齒、舌頭與頭髮等部位），接上修改版 WebGL2 Live2D 引擎，不需 Cubism SDK 即可在瀏覽器執行轉頭、眨眼與表情動畫。",
+    "details": [],
+    "software": [
+      "WebGL2",
+      "Live2D"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "MIT 開源（GitHub 12⭐），拆層流程依賴 Nano Banana 3 模型／API，瀏覽器端播放本身不需 Cubism SDK"
+    ],
+    "postUrl": "https://x.com/dextune/status/2133570415410704594",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/ammosu/nb3-live2d"
+    ],
+    "likes": 93,
+    "bookmarks": 95,
+    "image": "res-x-2133570415410704594.jpg",
+    "added": "2026-12-20",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133337522617135603",
+    "type": "作品分享",
+    "title": "No Flat Ground（Three.js 都市下坡單車 WebGL 即時互動展示）",
+    "summary": "Three.js 官方轉介、@Split82 兩天內以程式與 AI 輔助打造的瀏覽器即時 3D 都市下坡單車模擬，具備第一人稱動態運鏡、速度感與地形物理，可直接在網頁試玩。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGL"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "屬於網頁即時互動作品展示（itch.io 試玩），未公開原始碼"
+    ],
+    "postUrl": "https://x.com/threejs/status/2133337522617135603",
+    "author": "@threejs",
+    "credit": [
+      "@Split82"
+    ],
+    "links": [
+      "https://split82.itch.io/no-flat-ground",
+      "https://x.com/Split82/status/2133258388536701074"
+    ],
+    "likes": 872,
+    "bookmarks": 428,
+    "image": "res-x-2133337522617135603.jpg",
+    "added": "2026-12-19",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133706329562677365",
+    "type": "工具/腳本",
+    "title": "Gelatin（開源 MIT 跨平台 3D 引擎與程序化水體示範）",
+    "summary": "開發者 Ian Cadle 開源的輕量 3D 引擎（MIT 授權、零執行期依賴），支援 WebGPU/WebGL 2 與 Rust/wgpu 原生端共用同一套 WGSL Shader Graph，並內建 llms.txt 與 MCP 介面；示範 100% 純程式碼程序化水體場景（零外部模型），在 RTX 3060 達 210–527 FPS。",
+    "details": [],
+    "software": [
+      "Gelatin",
+      "WebGPU",
+      "WebGL",
+      "WGSL",
+      "Rust"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "剛發布數日的極早期個人開源專案，作者在回覆區表示水體與場景仍在快速迭代 V2",
+      "以程式碼／LLM 工作流為主，尚無傳統 GUI 場景編輯器"
+    ],
+    "postUrl": "https://x.com/Ian_cadle/status/2133706329562677365",
+    "author": "@Ian_cadle",
+    "credit": [],
+    "links": [
+      "https://github.com/IanCadle/Gelatin",
+      "https://gelatin.dev/",
+      "https://gelatin.dev/showcase/ultra-water",
+      "https://github.com/IanCadle/gelatin-native",
+      "https://github.com/IanCadle/gelatin-ultra-water-native"
+    ],
+    "likes": 399,
+    "bookmarks": 367,
+    "image": "res-x-2133706329562677365.jpg",
+    "added": "2026-12-19",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133333684283719879",
+    "type": "作品分享",
+    "title": "Tilt!（Three.js 純程式碼 4K 60fps 瀏覽器即時 3D 氛圍場景）",
+    "summary": "Three.js 官方轉介、@javpixel_art 製作的純程式碼即時 3D 氛圍短片，不使用 Blender 或外部 3D 模型，結合魚眼／第一人稱運鏡與空間音效，在瀏覽器內達成 4K 60fps 即時渲染。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGL"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "作者僅公開實機錄影展示，尚未釋出線上 demo 連結或原始碼；回覆區亦有開發者詢問實作細節"
+    ],
+    "postUrl": "https://x.com/threejs/status/2133333684283719879",
+    "author": "@threejs",
+    "credit": [
+      "@javpixel_art"
+    ],
+    "links": [
+      "https://x.com/javpixel_art/status/2133332563414413810"
+    ],
+    "likes": 813,
+    "bookmarks": 328,
+    "image": "res-x-2133333684283719879.jpg",
+    "added": "2026-12-19",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133285762330456429",
+    "type": "新聞/發布",
+    "title": "NVIDIA WaveWorks 2.2 開源與 DirectX Shader Model 6.10 線性代數支援",
+    "summary": "NVIDIA 宣布海洋水體物理模擬框架 WaveWorks 2.2 正式開源，同時 DirectX Linear Algebra 進入 Shader Model 6.10，讓著色器可直接調用 GPU 矩陣硬體進行即時神經光照快取與神經材質壓縮。",
+    "details": [],
+    "software": [
+      "NVIDIA WaveWorks",
+      "DirectX",
+      "Shader"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "部分新版 RTX / DLSS 相關功能在 RTX 40 系列顯示卡支援有限，導入專案前需確認目標硬體與 DirectX 環境"
+    ],
+    "postUrl": "https://x.com/NVIDIAGameDev/status/2133285762330456429",
+    "author": "@NVIDIAGameDev",
+    "credit": [],
+    "links": [
+      "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/"
+    ],
+    "likes": 299,
+    "bookmarks": 98,
+    "image": null,
+    "added": "2026-12-19",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133323010308477261",
+    "type": "教學/技巧",
+    "title": "Meta Muse Video 2 搶先實測與 6 步驟 MV 製作工作流",
+    "summary": "Meta 首款 AI 影片模型 Muse Video 2 搶先測試與音樂影片教學：原生 720p、支援音訊驅動影片（Audio-to-video）與圖/影/音全模態參考，示範用分軌音訊＋首尾影格串接 5 秒片段完成對拍剪輯。",
+    "details": [],
+    "software": [
+      "Meta Muse Video 2",
+      "AI影片"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "不明",
+    "caveats": [
+      "回覆區多位實測者反映上傳音訊常被模型自行改動或即興重編，且歌手肢體與聲音偶爾對不上",
+      "示範成片仍需 6 步驟分軌、首尾影格串接與人工剪輯",
+      "目前搶先測試中，尚未全面公開定價"
+    ],
+    "postUrl": "https://x.com/techhalla/status/2133323010308477261",
+    "author": "@techhalla",
+    "credit": [],
+    "links": [],
+    "likes": 533,
+    "bookmarks": 483,
+    "image": "res-x-2133323010308477261.jpg",
+    "added": "2026-12-18",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2132852932953391367",
+    "type": "插件",
+    "title": "PixelForge Plugin（AI 像素圖轉精靈動畫切片外掛）",
+    "summary": "Google Antigravity 外掛，將 AI 生成的像素圖或照片自動偵測原生像素間距、轉成精準方格像素並縮放至指定長寬，保留五官細節、去除色鍵光暈，支援匯入 Lospec HEX / Aseprite GPL 色票並把動畫表切成對齊影格。",
+    "details": [],
+    "software": [
+      "Google Antigravity",
+      "Aseprite",
+      "Pixel Art"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "為 Google Antigravity 專用外掛，需搭配該環境使用"
+    ],
+    "postUrl": "https://x.com/dextune/status/2132852932953391367",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/SaChiaChe/pixelforge-plugin"
+    ],
+    "likes": 161,
+    "bookmarks": 185,
+    "image": "res-x-2132852932953391367.jpg",
+    "added": "2026-12-18",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2132922390489584119",
+    "type": "工具/腳本",
+    "title": "Hi3D（開源 3D 網格幾何細節細化模型）",
+    "summary": "基於 Sparc3D 的開源 3D 幾何細化工具，輸入粗糙 3D 網格與同物件參考圖，即可強化浮雕、線條、鱗片、溝槽等高解析度幾何細節，已釋出推論程式與模型權重。",
+    "details": [],
+    "software": [
+      "Sparc3D",
+      "Python",
+      "3D AI"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "最高 1536³ 稀疏提取網格僅在 96 GB NVIDIA H20 驗證過（消費級顯卡需留意 VRAM）",
+      "不含訓練程式與論文評估工具"
+    ],
+    "postUrl": "https://x.com/dextune/status/2132922390489584119",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/hi3d-official/Hi3Dv1.0"
+    ],
+    "likes": 67,
+    "bookmarks": 65,
+    "image": "res-x-2132922390489584119.jpg",
+    "added": "2026-12-18",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2132942071715479729",
+    "type": "插件",
+    "title": "Interference（AE 波浪漸層轉場外掛）",
+    "summary": "Nebula Motion 推出的 After Effects UI 波浪漸層轉場外掛，不需關鍵影格即可將圖層以弧形或環狀波紋過渡至下一畫面，支援膨脹模糊、漸層染色、火花與殘影，並具 Metal／CUDA GPU 加速與 MFR。定價 $29.99（特價 $22.49 至 2026/12/25）。",
+    "details": [],
+    "software": [
+      "AE"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "付費",
+    "caveats": [
+      "需 After Effects 2024 以上版本（macOS / Windows，支援 8/16/32 bpc 與 Metal/CUDA GPU 加速）",
+      "原價 $29.99，特價 $22.49 至 2026/12/25"
+    ],
+    "postUrl": "https://x.com/aescripts/status/2132942071715479729",
+    "author": "@aescripts",
+    "credit": [],
+    "links": [
+      "https://aescripts.com/interference/"
+    ],
+    "likes": 50,
+    "bookmarks": 43,
+    "image": "res-x-2132942071715479729.jpg",
+    "added": "2026-12-18",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2132853190257467611",
+    "type": "新聞/發布",
+    "title": "Meshy 7.5 Baked Low-Poly（3D AI 自動烘焙低模功能）",
+    "summary": "Meshy 7.5 展示 Add Low-Poly 烘焙低模功能：生成高模道具時同步產出面數約少 50 倍、仍保留高模視覺細節的遊戲級即時低模，可直接放進即時 3D 場景運作。",
+    "details": [],
+    "software": [
+      "Meshy 7.5",
+      "3D AI"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "付費",
+    "caveats": [
+      "訂閱制平台（含免費方案），實際貼圖細節與低模拓撲品質依模型複雜度與點數方案而異"
+    ],
+    "postUrl": "https://x.com/MeshyAI/status/2132853190257467611",
+    "author": "@MeshyAI",
+    "credit": [],
+    "links": [
+      "https://www.meshy.ai/"
+    ],
+    "likes": 96,
+    "bookmarks": 32,
+    "image": "res-x-2132853190257467611.jpg",
+    "added": "2026-12-18",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2133273784983355654",
     "type": "插件",
     "title": "Physika：給 Blender 與 AI 代理用的開源剛體／破壞物理引擎，烘焙快 2.4–22 倍",
@@ -433,8 +882,8 @@
     "added": "2026-12-13",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2131041312983990535",
@@ -468,8 +917,8 @@
     "added": "2026-12-13",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2130115854360514883",
@@ -501,8 +950,8 @@
     "added": "2026-12-12",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2130648659130007918",
@@ -539,8 +988,8 @@
     "added": "2026-12-12",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2130610915443634312",
@@ -576,8 +1025,8 @@
     "added": "2026-12-12",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2130780391682474315",
@@ -610,8 +1059,8 @@
     "added": "2026-12-12",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2130641844153508136",
@@ -1103,8 +1552,8 @@
     "added": "2026-12-08",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2130026209698337095",
@@ -1136,8 +1585,8 @@
     "added": "2026-12-08",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2129176457549058230",
@@ -1172,8 +1621,8 @@
     "added": "2026-12-08",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2129184023104655832",
@@ -1209,8 +1658,8 @@
     "added": "2026-12-08",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
-    "canvasTitle": "Motion 工具與新知 第 2 頁"
+    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
+    "canvasTitle": "Motion 工具與新知 第 3 頁"
   },
   {
     "id": "x-2128791425991283131",
@@ -1675,8 +2124,8 @@
     "added": "2026-12-03",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2127467433858617355",
@@ -1707,8 +2156,8 @@
     "added": "2026-12-03",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2127779211922301056",
@@ -1738,8 +2187,8 @@
     "added": "2026-12-03",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2127800427219718508",
@@ -1770,8 +2219,8 @@
     "added": "2026-12-02",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "4367330f-e9ed-47db-8564-d9504a7e2327",
-    "canvasTitle": "Motion 工具與新知 第 3 頁"
+    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+    "canvasTitle": "Motion 工具與新知 第 4 頁"
   },
   {
     "id": "x-2127454082696991104",
@@ -2199,8 +2648,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2126133911755628838",
@@ -2235,8 +2684,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2125913091439497243",
@@ -2268,8 +2717,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2126020766198104252",
@@ -2306,8 +2755,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2125582778796490880",
@@ -2340,8 +2789,8 @@
     "added": "2026-11-28",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-    "canvasTitle": "Motion 工具與新知 第 4 頁"
+    "canvasPage": "8f28c597-af75-4ab0-a0df-a7d37620956b",
+    "canvasTitle": "Motion 工具與新知 第 5 頁"
   },
   {
     "id": "x-2125205294137667610",
