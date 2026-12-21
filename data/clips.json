@@ -1,5 +1,626 @@
 [
   {
+    "id": "20261221-77886488",
+    "title": "GOLDEN WOLF SHOWREEL 2024",
+    "url": "https://www.youtube.com/watch?v=eH4hRgTNZ0k",
+    "site": "YouTube",
+    "author": "Golden Wolf",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "霓虹光暈環繞的快速產品放大特寫。",
+    "summary": "在 00:03.000 至 00:04.000 期間，畫面呈現強烈霓虹色彩的罐裝飲品特寫，伴隨快速的鏡頭縮放、粒子發光特效以及幾何圓環縮放，整體風格強烈且節奏明快。",
+    "bestFor": "最適合用於需要強烈視覺衝擊與動感的產品宣傳片或快節奏短片片頭。",
+    "avoid": "不適合風格溫和、需要長時間冷靜觀看或資訊量大的教學影片。",
+    "style": [
+      "2D",
+      "3D",
+      "2.5D",
+      "neon",
+      "cyberpunk",
+      "vibrant",
+      "fast-paced"
+    ],
+    "tags": [
+      "product-commercial",
+      "neon-glow",
+      "fast-zoom",
+      "particle-burst",
+      "vibrant-colors",
+      "cyberpunk",
+      "dynamic-motion",
+      "music-video"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#FF00FF",
+        "role": "primary"
+      },
+      {
+        "hex": "#00FFFF",
+        "role": "accent"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "highlight"
+      },
+      {
+        "hex": "#FFFF00",
+        "role": "secondary"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "00:03.000 - 00:03.500",
+        "curve": "expo-out",
+        "evidence": "0.5s peak explosion starts at maximum velocity and decelerates smoothly as it fills the screen."
+      }
+    ],
+    "beats": [
+      {
+        "t": 3.0,
+        "event": "Scene cuts in with flash and start of zoom"
+      },
+      {
+        "t": 3.5,
+        "event": "Peak zoom intensity and maximum glow flash"
+      },
+      {
+        "t": 4.0,
+        "event": "Transition cut to next scene"
+      }
+    ],
+    "ae": {
+      "approach": "Use 3D layer positioning with camera depth of field, optical flares, and adjustment layers with Fast Box Blur and Glow effects driven by audio amplitude keyframes.",
+      "plugins": [
+        "Optical Flares",
+        "Trapcode Particular",
+        "Sapphire Glow"
+      ],
+      "nativeAlternative": "Use native AE Glow, CC Radial Fast Blur, and Fractal Noise combined with 3D camera zoom and shape layers."
+    },
+    "three": {
+      "approach": "Render 3D product model in Three.js with PostProcessing Bloom pass, chromatic aberration shader, and expanding ring meshes with additive blending.",
+      "keyApis": [
+        "WebGLRenderer",
+        "EffectComposer",
+        "UnrealBloomPass",
+        "ShaderPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "1 秒內完成強烈的視覺衝擊與中心聚焦，節奏明快，非常適合當作快節奏短片的震撼片頭。",
+        "adaptation": "可將主體換成頻道標誌，維持快節奏的縮放與霓虹光暈效果。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "中心特寫罐裝飲品的呈現手法充滿動感與視覺張力，完美符合商業產品宣傳的需求。",
+        "adaptation": "將中央主體替換為宣傳的實體產品，並保留周圍的粒子特效與色調。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "高彩度與快節奏能在前幾秒迅速抓住觀眾目光，適合 TikTok 或 IG Reels。",
+        "adaptation": "改為 9:16 垂直比例，將產品尺寸稍微放大以適應手機螢幕。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "視覺刺激強烈，能有效傳達品牌活力與產品焦點。",
+        "adaptation": "配合廣告秒數調整結尾停留時間，並置入品牌專屬色系。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 3,
+        "why": "強烈的閃光與縮放動作可作為轉場過渡，但視覺元素較多。",
+        "adaptation": "縮短發生時間至 0.5 秒，並確保前後畫面的亮度一致。"
+      }
+    ],
+    "videoPromptEn": "Dynamic 16:9 commercial motion graphic, extreme close-up zoom into a glowing canned beverage centered in the frame. Surrounded by exploding neon pink and cyan particle rings, intense chromatic aberration, glowing light flares, and vibrant psychedelic color aura. Fast-paced snappy ease-out motion, high energy, futuristic cyberpunk aesthetic with vivid magenta, electric blue, and neon yellow colors.",
+    "videoPromptZh": "動態 16:9 商業動態圖形，畫面中央為發光罐裝飲品的極特寫快速縮放。周圍環繞著爆炸般的霓虹粉與青色粒子環、強烈的色差模糊、光晕特效以及鮮豔迷幻的色彩光暈。快節奏的急促緩動，高能量，具備鮮豔洋紅、電光藍與霓虹黃色彩的未來賽博朋克美學。",
+    "analyzedDate": "2026-12-21",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "光效",
+      "產品介紹",
+      "快節奏剪輯",
+      "鏡頭運動"
+    ],
+    "gif": null,
+    "durationSec": 1.0,
+    "media": "image",
+    "image": "20261221-77886488.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=eH4hRgTNZ0k",
+    "videoUrl": "https://www.youtube.com/watch?v=eH4hRgTNZ0k",
+    "segmentUrl": "https://www.youtube.com/watch?v=eH4hRgTNZ0k&t=3s",
+    "segment": {
+      "start": 3.0,
+      "end": 4.0,
+      "reason": "此區段展現了整支影片中最經典的產品特寫衝擊與霓虹光效爆發，動態曲線最為劇烈且視覺辨識度最高。"
+    },
+    "channel": "Golden Wolf",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261221-7134f0df",
+    "title": "Ordinary Folk: Reel II",
+    "url": "https://www.youtube.com/watch?v=SJ4u5pPMtKs",
+    "site": "YouTube",
+    "author": "Ordinary Folk",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "幾何線條與發光節點在黑暗空間中的流暢變形與旋轉",
+    "summary": "在 0.5 秒到 4.5 秒的片段中，畫面展現了由線條交織而成的幾何多面體與圓形光束，透過流暢的縮放與旋轉轉場，交錯呈現抽象與具象的空間流動感。",
+    "bestFor": "最適合用於科技感、幾何抽象風格的影片片頭與轉場特效。",
+    "avoid": "節奏快且具強烈未來感，不適合溫馨、手繪或緩慢抒情的影片內容。",
+    "style": [
+      "geometric_abstract",
+      "3D",
+      "minimalist",
+      "futuristic",
+      "clean"
+    ],
+    "tags": [
+      "geometric-abstract",
+      "wireframe",
+      "glow-effects",
+      "tech-animation",
+      "3d-motion",
+      "smooth-transitions",
+      "minimalist",
+      "futuristic"
+    ],
+    "palette": [
+      {
+        "hex": "#111111",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "primary"
+      },
+      {
+        "hex": "#FF5500",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.5s - 1.0s",
+        "curve": "ease-out",
+        "evidence": "The polygon expansion slows down smoothly toward the final scale, matching an ease-out curve."
+      },
+      {
+        "segment": "1.5s - 2.5s",
+        "curve": "easeInOut",
+        "evidence": "The wave lines accelerate and decelerate evenly during the transition."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.5,
+        "event": "Triangle expands into hexagon wireframe"
+      },
+      {
+        "t": 1.5,
+        "event": "Transition to flowing wave lines"
+      },
+      {
+        "t": 2.5,
+        "event": "Circular shutter opens revealing glowing nodes"
+      },
+      {
+        "t": 4.0,
+        "event": "Transition into retro horizon grid"
+      }
+    ],
+    "ae": {
+      "approach": "Using 3D layers with Trapcode Particular and Saber for glowing lines and camera movement.",
+      "plugins": [
+        "Trapcode Particular",
+        "Video Copilot Saber"
+      ],
+      "nativeAlternative": "Using AE native 3D shape layers with glow effects and stroked paths."
+    },
+    "three": {
+      "approach": "Building procedural wireframe geometries using BufferGeometry and custom vertex shaders for glowing node connections.",
+      "keyApis": [
+        "THREE.LineSegments",
+        "THREE.BufferGeometry",
+        "THREE.ShaderMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 秒內完成幾何圖形的流暢演繹與轉場，節奏明快，非常適合當作科技或設計頻道的片頭。",
+        "adaptation": "可將中心圖形替換為品牌標誌，並調整配色以符合企業識別色彩。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "科技感十足的線條與點狀結構適合放置於科技公司的官網首頁背景。",
+        "adaptation": "將比例改為全螢幕響應式，降低動畫速度使其作為背景循環播放。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "利用幾何發光線條收束與擴散的特性，能自然引導觀眾視線進入下一個段落。",
+        "adaptation": "截取中段 1 秒的發光圓環展開動畫作為轉場特效。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 3,
+        "why": "幾何結構感強，適合用於科技產品發表會的過場視覺。",
+        "adaptation": "加入產品 3D 模型於畫面中央，周圍保留發光線條環繞。"
+      }
+    ],
+    "videoPromptEn": "A 4-second 16:9 abstract motion graphic featuring glowing white wireframe geometric shapes and glowing light nodes on a dark background #111111. The triangles and polygons smoothly transform and rotate with a snappy ease-out motion. Futuristic minimalist style, clean vector lines, dynamic camera zoom, high contrast, smooth scaling transitions.",
+    "videoPromptZh": "一段 4 秒 16:9 的抽象動態圖形，背景為深色 #111111，畫面上是由發光白色線框組成的幾何圖形與光點。三角形與多邊形透過俐落的 ease-out 緩動流暢變形與旋轉。具有未來主義極簡風格、乾淨的向量線條、動態鏡頭縮放、高對比以及流暢的縮放轉場。",
+    "analyzedDate": "2026-12-21",
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "subcategories": [
+      "幾何形狀",
+      "線條動畫",
+      "光效",
+      "形狀變形"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261221-7134f0df.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=SJ4u5pPMtKs",
+    "videoUrl": "https://www.youtube.com/watch?v=SJ4u5pPMtKs",
+    "segmentUrl": "https://www.youtube.com/watch?v=SJ4u5pPMtKs&t=0s",
+    "segment": {
+      "start": 0.5,
+      "end": 4.5,
+      "reason": "這段集中展現了幾何線條變形、發光光束與流暢轉場的核心視覺風格，最具代表性。"
+    },
+    "channel": "Ordinary Folk",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261221-638c3f05",
+    "title": "Airbnb Services | K-pop Style",
+    "url": "https://www.youtube.com/watch?v=rXH0NmUUaf4",
+    "site": "YouTube",
+    "author": "BUCK",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "微縮模型場景的流暢三維運鏡與轉場",
+    "summary": "鏡頭從微縮模型島嶼推移展開，穿梭過街市與夜景街道，人物隨音樂起舞，最後以 App 介面開場收尾。",
+    "bestFor": "最適合用於需要展現宏觀視野與精緻細節的品牌形象片頭或產品情境展示。",
+    "avoid": "節奏和緩且帶有敘事性，不適合需要極速切換的 15 秒內快剪促銷廣告。",
+    "style": [
+      "3D",
+      "Character / Illustration",
+      "3D miniature",
+      "tilt-shift",
+      "vibrant"
+    ],
+    "tags": [
+      "3d-animation",
+      "tilt-shift",
+      "miniature",
+      "diorama",
+      "camera-push",
+      "character-animation",
+      "vibrant",
+      "seamless-transition"
+    ],
+    "palette": [
+      {
+        "hex": "#E08365",
+        "role": "primary"
+      },
+      {
+        "hex": "#2980B9",
+        "role": "secondary"
+      },
+      {
+        "hex": "#FAD7A0",
+        "role": "background"
+      },
+      {
+        "hex": "#8E44AD",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0s - 2.5s",
+        "curve": "ease-in-out",
+        "evidence": "Motion starts with a slow acceleration and smoothly glides forward into the beach."
+      },
+      {
+        "segment": "9s - 10s",
+        "curve": "exponential",
+        "evidence": "Rapid zooming out and panning over the mountain skyline with smooth deceleration."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Island scene opens"
+      },
+      {
+        "t": 2.5,
+        "event": "Camera pushes forward into beach"
+      },
+      {
+        "t": 9.0,
+        "event": "Transition to city landscape"
+      },
+      {
+        "t": 15.5,
+        "event": "Night scene alleyway dance"
+      },
+      {
+        "t": 24.5,
+        "event": "Transition to UI interface"
+      }
+    ],
+    "ae": {
+      "approach": "Compositing 3D renders with camera blur, depth of field effects, and color grading.",
+      "plugins": [
+        "Camera Lens Blur",
+        "Sapphire Glow"
+      ],
+      "nativeAlternative": "Use native Camera Lens Blur effect with depth maps generated from 3D software."
+    },
+    "three": {
+      "approach": "Render tilt-shift dioramas using a WebGL engine with orthographic/perspective camera scaling and custom shaders for depth of field.",
+      "keyApis": [
+        "WebGLRenderer",
+        "PerspectiveCamera",
+        "EffectComposer"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 5,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "29 秒長度完整且有強烈的視覺開場與故事性，適合作為形象影片或頻道片頭。",
+        "adaptation": "可將後段 UI 畫面替換為自己的品牌標誌或標題字卡，保留前段 3D 運鏡。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 4,
+        "why": "微縮模型展示手法的流暢運鏡，非常適合用來呈現服務範圍或場景應用。",
+        "adaptation": "將場景物件替換為自家產品模型，並縮短至 15 秒以符合產品發表節奏。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "精緻的 3D 視覺與流暢轉場極具吸睛效果，能有效傳遞品牌質感。",
+        "adaptation": "調整比例為 9:16 用於行動端廣告，並將結尾替換為行動呼籲畫面。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "視覺風格獨特，能瞬間抓住訪客眼球。",
+        "adaptation": "需將影片優化為輕量 WebGL 互動場景或縮短循環播放秒數。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "能作為概念發想或宏觀視野的開場視覺動畫。",
+        "adaptation": "截取其中 5 秒的鏡頭推移片段作為過場動畫使用。"
+      }
+    ],
+    "videoPromptEn": "A 3D tilt-shift miniature diorama featuring a cozy red house on a rocky island with a sandy beach and turquoise ocean. Smooth forward camera push-in transitioning into a vibrant coastal city with cute buildings and lush trees. Warm sunset lighting, soft shadows, vibrant warm orange #FAD7A0 and ocean blue #2980B9 color palette, cinematic depth of field, high-end 3D render style, 16:9 aspect ratio, 10 seconds.",
+    "videoPromptZh": "3D 移軸微縮模型場景，包含岩石島嶼上的紅色小屋與藍色海洋。流暢的鏡頭向前推進，轉場至充滿可愛建築與綠樹的海岸城市。溫暖的夕陽光影、柔和陰影、溫暖橘色 #FAD7A0 與海洋藍 #2980B9 色調，電影級景深，高階 3D 渲染風格，16:9 比例，10 秒。",
+    "analyzedDate": "2026-12-21",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "鏡頭運動",
+      "節目片頭",
+      "產品介紹"
+    ],
+    "gif": null,
+    "durationSec": 29.0,
+    "media": "image",
+    "image": "20261221-638c3f05.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=rXH0NmUUaf4",
+    "videoUrl": "https://www.youtube.com/watch?v=rXH0NmUUaf4",
+    "segmentUrl": "https://www.youtube.com/watch?v=rXH0NmUUaf4&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 10.0,
+      "reason": "此段包含了從孤島微縮模型到海岸城市展開的完整運鏡與轉場，最能代表整支影片的 3D 移軸美學與動態風格。"
+    },
+    "channel": "BUCK",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261221-1fd1d702",
+    "title": "Spotify - Anchor Paid Subscriptions",
+    "url": "https://www.youtube.com/watch?v=mya6PjevRBo",
+    "site": "YouTube",
+    "author": "Oddfellows",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "對稱聲波波形與多層粉紫藍綠色塊的流暢擴散動態。",
+    "summary": "在 52 到 56 秒之間，畫面中央呈現鏡像對稱的聲波波形，多層粉紅、紫紅與藍綠色的圓弧形狀在背景上流暢地向外擴散與收縮，中心點帶有一個綠色核心，整體具有強烈的流體動態感。",
+    "bestFor": "最適合用於聲音視覺化、音樂節目片頭或帶有復古迷幻風格的動態背景。",
+    "avoid": "不適合需要嚴謹理性、精確數據呈現的企業簡報或商業圖表。",
+    "style": [
+      "Geometric / Abstract",
+      "Liquid / Organic",
+      "2D",
+      "Retro Print",
+      "Psychedelic",
+      "Vector Wave"
+    ],
+    "tags": [
+      "audio-waveform",
+      "symmetrical",
+      "fluid-motion",
+      "psychedelic",
+      "vector-animation",
+      "halftone",
+      "retro-modern",
+      "rhythm-animation"
+    ],
+    "palette": [
+      {
+        "hex": "#9B51E0",
+        "role": "background"
+      },
+      {
+        "hex": "#FF758F",
+        "role": "primary"
+      },
+      {
+        "hex": "#2A9D8F",
+        "role": "secondary"
+      },
+      {
+        "hex": "#52B788",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "Initial expansion from 52.5s to 53.5s",
+        "curve": "ease-out",
+        "evidence": "Motion starts fast and decelerates smoothly as it reaches peak amplitude."
+      },
+      {
+        "segment": "Contraction phase from 54.5s to 56.0s",
+        "curve": "easeInOutSine",
+        "evidence": "The scaling and wave oscillations transition smoothly back into the center."
+      }
+    ],
+    "beats": [
+      {
+        "t": 52.5,
+        "event": "Waveform expands outward rapidly"
+      },
+      {
+        "t": 53.5,
+        "event": "Secondary wave layers unfold"
+      },
+      {
+        "t": 54.5,
+        "event": "Maximum expansion peak and stabilization"
+      }
+    ],
+    "ae": {
+      "approach": "Use multiple shape layers with Wave Warp and Displacement Map effects, linked via expressions to create symmetrical mirrored audio waveforms.",
+      "plugins": [
+        "Saber or Trapcode Sound Keys (optional for audio reactivity)"
+      ],
+      "nativeAlternative": "Use built-in Wave Warp effect combined with Mirror effect and Master Properties for scaling control."
+    },
+    "three": {
+      "approach": "Create a plane geometry with a custom vertex shader utilizing sine wave equations and noise functions to distort geometry symmetrically along the X-axis.",
+      "keyApis": [
+        "THREE.ShaderMaterial",
+        "THREE.PlaneGeometry",
+        "WebGLRenderer"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 秒內完成流暢的擴散與收束，動態節奏明快，非常適合用作音樂或聲音主題節目的片頭動畫。",
+        "adaptation": "改為 9:16 或 1:1，將中心點對齊畫面正中，主色換成品牌標準色。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "波形從中心向外擴展填滿畫面的動態，天然適合作為過場遮罩。",
+        "adaptation": "拉長至 1.5 秒，讓波形擴大至全屏覆蓋後切換下一幕。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "具備高視覺吸引力的抽象幾何與流體動態，適合放在音訊或多媒體服務網站的首頁視覺區。",
+        "adaptation": "使用 Three.js 實作，改為無限循環互動波形背景。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "視覺風格強烈且復古，能在短時間內抓住觀眾注意力。",
+        "adaptation": "縮減至 3 秒內，中央核心處加入簡短標題文字。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "色彩鮮明且動態流暢，適合搭配快節奏的音樂宣傳廣告。",
+        "adaptation": "配合廣告秒數調整中段停頓時間，結尾預留空間放置產品標誌。"
+      }
+    ],
+    "videoPromptEn": "A 4-second 16:9 motion graphic featuring a horizontally symmetrical audio waveform expanding and contracting smoothly in the center. Multi-layered curved shapes in vibrant purple #9B51E0, pink #FF758F, and teal #2A9D8F ripple outward with fluid sine-wave motion. A small glowing green core #52B788 sits precisely at the center. Retro halftone dot textures overlay the flat vector shapes. Smooth ease-out easing, psychedelic retro print aesthetic, high-end vector animation style.",
+    "videoPromptZh": "一段 4 秒、16:9 的動態圖形，畫面中央呈現水平對稱的聲波波形，流暢地向外擴張與收縮。多層次曲線形狀帶有鮮豔的紫色 #9B51E0、粉紅色 #FF758F 與藍綠色 #2A9D8F，以流體正弦波方式向外漣漪擴散。中心點有一個發光的綠色核心 #52B788。扁平向量圖形上覆蓋著復古網點紋理。流暢的減速緩動，迷幻復古印刷美學，高品質向量動畫風格。",
+    "analyzedDate": "2026-12-21",
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "subcategories": [
+      "幾何形狀",
+      "漸層流動",
+      "波形動畫",
+      "對稱設計"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261221-1fd1d702.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=mya6PjevRBo",
+    "videoUrl": "https://www.youtube.com/watch?v=mya6PjevRBo",
+    "segmentUrl": "https://www.youtube.com/watch?v=mya6PjevRBo&t=52s",
+    "segment": {
+      "start": 52.0,
+      "end": 56.0,
+      "reason": "這段是整片中最經典的對稱聲波展開與色彩流動，視覺中心明確且動態質感最高。"
+    },
+    "channel": "Oddfellows",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261220-c8fda660",
     "title": "STOP and THINK",
     "url": "https://www.youtube.com/watch?v=deckU7X0POY",
@@ -3196,8 +3817,8 @@
     },
     "channel": "@shanef3d",
     "platform": "x",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261214-57c756a9",
@@ -3348,8 +3969,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261213-f23e2b10",

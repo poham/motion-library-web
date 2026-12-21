@@ -1,5 +1,96 @@
 [
   {
+    "id": "x-2133964125839687759",
+    "type": "作品分享",
+    "title": "Three.js + Tripo AI 製作免費 3D 網頁多人漂移遊戲（Marines Drift）",
+    "summary": "獲 Three.js 官方轉分享的瀏覽器 3D 互動作品，作者一天內結合 Three.js、Tripo AI 3D 資產與 Astra 6.3 打造免費多人連線 3D 網頁漂移遊戲。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "Tripo AI"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "有玩家回報在畫面上按右鍵會卡在地圖 bug 需重開；作者也強調並非單一 prompt 一次完成，仍花了一整天調校。"
+    ],
+    "postUrl": "https://x.com/TheDudee/status/2133964125839687759",
+    "author": "@TheDudee",
+    "credit": [],
+    "links": [
+      "https://playertwo.plus/"
+    ],
+    "likes": 561,
+    "bookmarks": 237,
+    "image": "res-x-2133964125839687759.jpg",
+    "added": "2026-12-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133969191002611734",
+    "type": "作品分享",
+    "title": "Spline + GPT-6.3 Astra 打造可編輯 3D 雪地越野跑場景",
+    "summary": "創作者 Gabor Pribek 分享以 GPT-6.3 Astra 搭配 Spline 快速生成 3D 雪地越野跑網頁互動場景，且所有 3D 細節都能留在 Spline 編輯器內微調。",
+    "details": [],
+    "software": [
+      "Spline"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "付費",
+    "caveats": [
+      "回覆中有觀眾指出這類 AI 生成 3D 互動場景容易有雷同感，雪地打滑與上坡速度等手感仍需手動微調；詳細教學尚未釋出。"
+    ],
+    "postUrl": "https://x.com/gaborpribek/status/2133969191002611734",
+    "author": "@gaborpribek",
+    "credit": [],
+    "links": [
+      "https://spline.design"
+    ],
+    "likes": 416,
+    "bookmarks": 236,
+    "image": "res-x-2133969191002611734.jpg",
+    "added": "2026-12-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2133985561618927970",
+    "type": "新聞/發布",
+    "title": "Spline 2.5 Agents 全自動生成與渲染可編輯 3D 動畫場景",
+    "summary": "Spline 官方展示以 Spline 2.5 AI Agents 在約 1.5 小時內完成可編輯 3D 物件與關鍵影格動畫（草地機械蜘蛛），呈現即時可調的 AI 3D 動態工作流。",
+    "details": [],
+    "software": [
+      "Spline"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "付費",
+    "caveats": [
+      "官方展示未公開提示詞與細節步驟；社群討論也提到概念展示與客戶可交付品質之間仍需實測評估。"
+    ],
+    "postUrl": "https://x.com/splinetool/status/2133985561618927970",
+    "author": "@splinetool",
+    "credit": [],
+    "links": [
+      "https://spline.design"
+    ],
+    "likes": 101,
+    "bookmarks": 35,
+    "image": "res-x-2133985561618927970.jpg",
+    "added": "2026-12-21",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2134203775703494797",
     "type": "工具/腳本",
     "title": "Minimax H3 Image to Full-Sphere 3D Gaussian Splat v2（ComfyUI 工作流）",
