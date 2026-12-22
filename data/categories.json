@@ -1,5 +1,5 @@
 {
-  "total": 139,
+  "total": 140,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -439,22 +439,22 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 42,
+      "count": 43,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 33
+          "count": 34
         },
         {
           "name": "鏡頭運動",
           "count": 17
         },
         {
-          "name": "產品展示",
-          "count": 13
+          "name": "3D動畫",
+          "count": 14
         },
         {
-          "name": "3D動畫",
+          "name": "產品展示",
           "count": 13
         },
         {
@@ -547,6 +547,10 @@
         },
         {
           "name": "字卡排版",
+          "count": 1
+        },
+        {
+          "name": "幾何形狀",
           "count": 1
         }
       ]

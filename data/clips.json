@@ -1,5 +1,151 @@
 [
   {
+    "id": "20261222-3637dbc7",
+    "title": "NOIR",
+    "url": "https://www.youtube.com/watch?v=lmvQmPKf-9Y",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "極簡黑背景下金屬環與流體粒子的精密旋轉變形。",
+    "summary": "這是一段高精細度的3D金屬流體與幾何形狀交織的動態影像，呈現出強烈的未來感與精緻的金屬材質。畫面中環狀金屬物體與流體粒子在黑色背景中不斷旋轉、重組、變形，展現出俐落的工業美學與極致的光影反射。",
+    "bestFor": "最適合用於科技感、工業風的高階品牌片頭與產品形象展示。",
+    "avoid": "節奏偏向冷冽與抽象，不適合溫馨、活潑或需要大量資訊說明的教育影片。",
+    "style": [
+      "3D",
+      "Futuristic",
+      "Industrial",
+      "Minimalist",
+      "Dark"
+    ],
+    "tags": [
+      "3d-animation",
+      "metallic",
+      "fluid-simulation",
+      "futuristic",
+      "industrial",
+      "dark-mode",
+      "motion-design",
+      "cgi",
+      "abstract"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#888888",
+        "role": "primary"
+      },
+      {
+        "hex": "#CCCCCC",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "35.0s - 39.0s",
+        "curve": "easeInOutQuad",
+        "evidence": "Motion starts gradually, accelerates in the middle, and smoothly decelerates into a stable loop, matching standard ease-in-out curves."
+      }
+    ],
+    "beats": [
+      {
+        "t": 35.0,
+        "event": "Ring starts rotating rapidly"
+      },
+      {
+        "t": 37.0,
+        "event": "Fluid parts split and reform"
+      },
+      {
+        "t": 39.0,
+        "event": "Camera zooms in smoothly"
+      }
+    ],
+    "ae": {
+      "approach": "Composite 3D render passes with Glow, Curves, and Camera Lens Blur.",
+      "plugins": [
+        "Optical Flares",
+        "Trapcode Particular"
+      ],
+      "nativeAlternative": "Use AE built-in Ray-traced 3D or Cinema 4D renderer with Fast Blur and Glow effects."
+    },
+    "three": {
+      "approach": "Render a custom torus geometry with MeshStandardMaterial, featuring high metalness, low roughness, and an environment map for reflections, driven by requestAnimationFrame loop.",
+      "keyApis": [
+        "WebGLRenderer",
+        "MeshStandardMaterial",
+        "TorusGeometry",
+        "OrbitControls"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 秒內完成高質感的金屬環旋轉與變形，視覺衝擊力強，非常適合作為科技或工業主題影片的片頭。",
+        "adaptation": "改為 16:9 比例，中央置入品牌標誌，時長維持 4 秒，配色保留極簡黑銀。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 4,
+        "why": "金屬材質的擬真表現極佳，適合用來展示具有現代感、科技感的高階硬體產品。",
+        "adaptation": "將中央環狀物體替換為 3D 產品模型，保留周圍的粒子流動與聚光燈打光。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "暗色背景搭配金屬光澤，能在網頁首頁營造極佳的高級感與互動氛圍。",
+        "adaptation": "轉為 WebGL 即時渲染格式，將時長改為無限循環迴圈，縮小檔案體積。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 3,
+        "why": "旋轉與變形的動態流暢，適合作為高節奏影片之間的過場銜接。",
+        "adaptation": "截取中間 1.5 秒動作最劇烈處，前後銜接淡入淡出效果。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "極具現代美學的視覺風格能有效吸引目光，提升品牌的高端形象。",
+        "adaptation": "調整配色符合品牌識別色，並在結尾處加入產品標語與 Logo。"
+      }
+    ],
+    "videoPromptEn": "A cinematic 3D macro shot in 16:9 aspect ratio, featuring a complex metallic torus ring rotating and morphing smoothly against a pure black background #000000. The metallic surface has a polished chrome finish #CCCCCC with sharp realistic reflections and subtle particle dust floating around. Smooth orbit camera movement with snappy ease-out easing. High-end industrial aesthetic, photorealistic CGI, 4 seconds duration.",
+    "videoPromptZh": "以 16:9 比例呈現的電影級 3D 微距鏡頭，純黑背景 #000000 上有一個複雜的金屬環狀物體在平滑旋轉與變形。金屬表面具有拋光鉻合金質感 #CCCCCC，帶有銳利逼真的反射與微小的浮動粒子塵埃。運鏡為流暢的環繞鏡頭，搭配俐落的減速緩動。高端工業美學，寫實 CGI，時長 4 秒。",
+    "analyzedDate": "2026-12-22",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "材質光影",
+      "3D動畫",
+      "幾何形狀"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261222-3637dbc7.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=lmvQmPKf-9Y",
+    "videoUrl": "https://www.youtube.com/watch?v=lmvQmPKf-9Y",
+    "segmentUrl": "https://www.youtube.com/watch?v=lmvQmPKf-9Y&t=35s",
+    "segment": {
+      "start": 35.0,
+      "end": 39.0,
+      "reason": "這段完整呈現了金屬環狀物體旋轉、材質反射與流體變形的核心特徵，最具視覺代表性。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261221-77886488",
     "title": "GOLDEN WOLF SHOWREEL 2024",
     "url": "https://www.youtube.com/watch?v=eH4hRgTNZ0k",
@@ -3226,8 +3372,8 @@
     },
     "channel": "@eddietree",
     "platform": "x",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261216-7d6d4abd",
@@ -3376,8 +3522,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261216-55df3279",
@@ -3528,8 +3674,8 @@
     },
     "channel": "Jorge R. Canedo E.",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261216-0220a324",
@@ -3675,8 +3821,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261214-5a876a05",
@@ -6077,8 +6223,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261210-e3206fd4",
@@ -6218,8 +6364,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261210-58bf5317",
@@ -6361,8 +6507,8 @@
     },
     "channel": "Cub Studio",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261210-2dbe47a3",
@@ -6515,8 +6661,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261210-238ab106",
@@ -6655,8 +6801,8 @@
     },
     "channel": "Cub Studio",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261209-d7aa940c",
