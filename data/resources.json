@@ -1,5 +1,206 @@
 [
   {
+    "id": "x-2134698401338098055",
+    "type": "工具/腳本",
+    "title": "kimodo-qwen-adapter — NVIDIA Kimodo 文字轉 3D 動畫壓縮至 1 GB VRAM 以下",
+    "summary": "以 67 MB 的 Apache 2.0 轉接器（搭配 Qwen3-Embedding-0.6B）取代原本 8B Llama 文字編碼器，在不改動 Kimodo 動作模型的前提下，將顯存需求從約 17 GB 降至 2.43 GB（雙 4-bit 量化可壓到 0.85 GB），生成動作後可直接 retarget 並烘焙至自訂 rigged GLB 角色。",
+    "details": [],
+    "software": [
+      "3D",
+      "AI",
+      "GLB",
+      "Motion Generation"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "回覆實測指出目前僅支援人形角色（humanoid），不支援載具或非人怪物。",
+      "多段動作串聯（chained actions）與手部細節表現仍待實測驗證。"
+    ],
+    "postUrl": "https://x.com/Stefan_3D_AI/status/2134698401338098055",
+    "author": "@Stefan_3D_AI",
+    "credit": [],
+    "links": [
+      "https://github.com/ubaada/kimodo-qwen-adapter"
+    ],
+    "likes": 2002,
+    "bookmarks": 2572,
+    "image": "res-x-2134698401338098055.jpg",
+    "added": "2026-12-23",
+    "postedAt": "2026-12-20T17:12:14.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2135457312735453210",
+    "type": "教學/技巧",
+    "title": "Aaron Porter — 程序化 3D 手繪筆觸渲染管線拆解（Painting Effect）",
+    "summary": "從白模到動態打光的程序化 3D 繪畫效果拆解：在 3D 模型表面錨定三點掃出筆刷路徑，以雜訊做出毛邊、筆毛縫隙與下筆透明度，讓每個筆觸繼承模型法線接收真實光照（可即時重打夕陽／紫昏光），再分層疊加寬窄筆觸、點綴、紙張紋理、苔蘚、Voronoi 水波焦散與乾筆毛邊外框。",
+    "details": [
+      "基礎：從無貼圖灰白 3D 白模開始，先為岩石、草地、河床指定平面底色。",
+      "單一筆觸生成：在模型表面錨定 3 個點、設定各點筆刷半徑並掃掠出圓滑形狀；接著用雜訊打散邊緣、拉長細雜訊成平行筆毛條紋、透過 Alpha 裁切露出底色縫隙，並以壓感控制筆觸兩端透明度。",
+      "法線與動態打光：讓寬窄筆觸重疊並帶微幅色差，將每個筆觸的法線對齊底層 3D 幾何，計算面向光源的亮度變化，讓 2D 筆觸具備 3D 體積感並可即時切換夕陽／黃昏光影。",
+      "分層與材質細節：依序覆蓋大面積寬筆觸、短筆觸補縫、明暗點綴、順紋理灑淺色飛白，再混入全局水彩紙紋，並用雜訊遮罩生成地衣與潮濕凹處青苔。",
+      "植被、水體與外框：同套筆刷直接套用於草地；水體依深度染藍綠、將 Voronoi 細胞邊緣扭曲成動態水底焦散、疊加順水流白色反光筆觸；最後在全模型輪廓加乾筆毛邊後處理，並讓紙張底色隨天空變色。"
+    ],
+    "software": [
+      "3D",
+      "Shader",
+      "Procedural"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "影片為純視覺概念拆解，未公開具體軟體介面、原始碼或節點圖；作者表示把影片交給 AI agent 即可照步驟重現效果。"
+    ],
+    "postUrl": "https://x.com/Aaron_porter/status/2135457312735453210",
+    "author": "@Aaron_porter",
+    "credit": [
+      "Aaron Porter"
+    ],
+    "links": [],
+    "likes": 411,
+    "bookmarks": 464,
+    "image": "res-x-2135457312735453210.jpg",
+    "added": "2026-12-23",
+    "postedAt": "2026-12-22T19:27:52.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2135038979842154564",
+    "type": "新聞/發布",
+    "title": "Higgsfield Plugin + GPT-Ada — 40 分鐘串接 Blender／Houdini／Unreal 特效流程",
+    "summary": "Higgsfield 創意工程團隊透過 OpenAI Voyager 計畫測試 GPT-Ada，搭配 Higgsfield Plugin 與 GPU 在 40 分鐘內跨 Blender、Houdini 與 Unreal Engine 完成爆炸／火焰龍捲風 VFX 場景串接。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Houdini",
+      "Unreal",
+      "AI"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "不明",
+    "caveats": [
+      "GPT-Ada 屬 OpenAI Voyager 封測計畫，尚未公開開放給一般用戶。",
+      "社群討論指出仍需懂特效的創作者主導鏡頭、燈光與審美判斷，並非全自動一鍵出片。"
+    ],
+    "postUrl": "https://x.com/higgsfield_ai/status/2135038979842154564",
+    "author": "@higgsfield_ai",
+    "credit": [],
+    "links": [
+      "https://x.com/higgsfield/status/2135015587298615445"
+    ],
+    "likes": 849,
+    "bookmarks": 283,
+    "image": "res-x-2135038979842154564.jpg",
+    "added": "2026-12-23",
+    "postedAt": "2026-12-21T15:45:34.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2134650026341056557",
+    "type": "插件",
+    "title": "nedo-character-physics — Blender 角色軟組織與服裝雙向物理外掛",
+    "summary": "Blender 外掛，自動從已綁定骨架的角色網格建立軟組織籠與碰撞體，讓角色軟部位與緊身或飄逸服裝互相擠壓、滑動與彈性回彈，可自訂軟區硬度與阻尼，並烘焙匯出 Alembic 或 USD 給 Unreal、Unity、Maya、Houdini。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Alembic",
+      "USD"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [],
+    "postUrl": "https://x.com/dextune/status/2134650026341056557",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/sanjiayi314/nedo-character-physics"
+    ],
+    "likes": 171,
+    "bookmarks": 248,
+    "image": "res-x-2134650026341056557.jpg",
+    "added": "2026-12-23",
+    "postedAt": "2026-12-20T14:00:00.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2134683494697910479",
+    "type": "插件",
+    "title": "vrm-rigify — Blender 內將 VRoid 模型一鍵轉 Rigify 骨架",
+    "summary": "Blender 外掛，直接為 VRoid Studio 模型或符合 VRoid 骨骼命名規範的 VRM 0.x／1.0 角色產生 Rigify 骨架，省去反覆匯出匯入轉換，將模型掛上並調整 Armature Modifier 順序後即可在 Pose Mode 擺姿勢。",
+    "details": [],
+    "software": [
+      "Blender",
+      "VRM",
+      "Rigify"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "生成骨架後需手動將模型設為子物件，並把 Armature Modifier 移到其他修改器最上方。"
+    ],
+    "postUrl": "https://x.com/dextune/status/2134683494697910479",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/nanoskript/vrm-rigify"
+    ],
+    "likes": 131,
+    "bookmarks": 161,
+    "image": "res-x-2134683494697910479.jpg",
+    "added": "2026-12-23",
+    "postedAt": "2026-12-20T16:13:00.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2134755732985647393",
+    "type": "工具/腳本",
+    "title": "blender-skills — 94 個 Blender MCP 代理技能包（支援 Cursor／Claude Code）",
+    "summary": "專為 Cursor、Claude Code、Kiro 與 Codex 設計的 94 個 Blender 技能包，透過 Director Skill 路由指令並經由 MCP 操控 Blender，可貼入參考圖進行鏡頭對位、建模、材質與燈光設定，內建截圖比對回饋迴圈與引擎匯出前檢查清單。",
+    "details": [],
+    "software": [
+      "Blender",
+      "MCP",
+      "Claude Code",
+      "Cursor"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "社群提醒需留意 Blender MCP 處理高面數模型（heavy meshes）與複雜場景時的穩定度。"
+    ],
+    "postUrl": "https://x.com/dextune/status/2134755732985647393",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/arjun988/blender-skills"
+    ],
+    "likes": 63,
+    "bookmarks": 76,
+    "image": "res-x-2134755732985647393.jpg",
+    "added": "2026-12-23",
+    "postedAt": "2026-12-20T21:00:03.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2134238443332858010",
     "type": "工具/腳本",
     "title": "Humanoit — 瀏覽器免費開源 3D 角色編輯器（含服裝版型與毛髮）",
@@ -733,8 +934,8 @@
     "added": "2026-12-17",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2132485780388073814",
@@ -767,8 +968,8 @@
     "added": "2026-12-17",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2132612851642827213",
@@ -805,8 +1006,8 @@
     "added": "2026-12-17",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2132460607932866623",
@@ -841,8 +1042,8 @@
     "added": "2026-12-17",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2132490544903499852",
@@ -879,8 +1080,8 @@
     "added": "2026-12-17",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2132294232258023530",

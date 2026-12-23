@@ -1,5 +1,412 @@
 [
   {
+    "id": "20261223-b25e5934",
+    "title": "Dunkin'® MUNCHKINS® Holiday Campaign",
+    "url": "https://www.youtube.com/watch?v=dnXR0YFyR_E",
+    "site": "YouTube",
+    "author": "BUCK",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "圓滾滾的黏土小甜點在桌面上彈跳移動。",
+    "summary": "溫暖的黏土風格微型世界中，圓滾滾的小甜點角色從桌面上彈跳移動，展現柔軟而具彈性的定格動畫質感。",
+    "bestFor": "最適合用於需要表現可愛、手作感與趣味性的小型產品展示或品牌短片。",
+    "avoid": "節奏偏向輕鬆童趣，不適合嚴肅的科技或金融類商業宣傳。",
+    "style": [
+      "character_illustration",
+      "3D",
+      "claymation",
+      "stop-motion",
+      "miniature",
+      "warm"
+    ],
+    "tags": [
+      "claymation",
+      "stop-motion",
+      "character-animation",
+      "macro",
+      "cute",
+      "3d-animation",
+      "squash-and-stretch"
+    ],
+    "palette": [
+      {
+        "hex": "#FF69B4",
+        "role": "background"
+      },
+      {
+        "hex": "#F5DEB3",
+        "role": "primary"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "Drop and bounce",
+        "curve": "bounce-out",
+        "evidence": "0.5s from drop to settle shows a quick descent followed by a classic elastic rebound as seen in 9.0s to 9.8s."
+      }
+    ],
+    "beats": [
+      {
+        "t": 9.0,
+        "event": "Pastry drops onto the table"
+      },
+      {
+        "t": 9.5,
+        "event": "Pastry bounces up with squash and stretch"
+      },
+      {
+        "t": 9.8,
+        "event": "Pastry settles on the surface"
+      }
+    ],
+    "ae": {
+      "approach": "Use 3D pre-renders imported into After Effects, applying adjustment layers for lens blur and color grading to achieve stop-motion tactile feel.",
+      "plugins": [
+        "Camera Lens Blur",
+        "Sapphire Glow"
+      ],
+      "nativeAlternative": "Use native Fast Box Blur with animated aperture masks and turbulent displacement for slight imperfections."
+    },
+    "three": {
+      "approach": "Render 3D clay-textured spheres using MeshStandardMaterial with bump maps for sugar texture, utilizing custom spring physics for squash and stretch on impact.",
+      "keyApis": [
+        "THREE.WebGLRenderer",
+        "THREE.MeshStandardMaterial",
+        "THREE.AnimationMixer"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "4秒內的彈跳收束與特寫視角，非常適合用來展示小型實體商品的精巧質感。",
+        "adaptation": "改為 16:9 或 1:1，將主體換成欲介紹的產品，保留黏土材質與彈跳節奏。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "可愛的角色動作與明亮的配色在前三秒就能抓住觀眾注意力。",
+        "adaptation": "裁切為 9:16 垂直比例，縮短總長度至 3 秒內。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 3,
+        "why": "微型世界的開場風格獨特，適合童趣或手工藝主題的節目。",
+        "adaptation": "在結尾處加入文字標題或 logo 浮現動畫。"
+      }
+    ],
+    "videoPromptEn": "Close-up macro shot, a small round clay pastry character bouncing and rolling on a pink glossy tabletop, stop-motion animation style, felt and sugar crystal textures, warm and cozy lighting with shallow depth of field, elastic squash and stretch physics, vibrant pink and beige color palette, 4 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "特寫微距鏡頭，一個圓滾滾的黏土小甜點在粉紅色光澤桌面上彈跳滾動，定格動畫風格，毛氈與糖粉結晶質感，溫暖舒適的光線與淺景深，彈性擠壓與伸展物理效果，鮮豔粉紅與米色主色調，4 秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-23",
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "subcategories": [
+      "角色動作",
+      "3D動畫",
+      "手繪風"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261223-b25e5934.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=dnXR0YFyR_E",
+    "videoUrl": "https://www.youtube.com/watch?v=dnXR0YFyR_E",
+    "segmentUrl": "https://www.youtube.com/watch?v=dnXR0YFyR_E&t=9s",
+    "segment": {
+      "start": 9.0,
+      "end": 13.0,
+      "reason": "這段完整呈現了黏土角色的彈跳物理特性與定格動畫質感，動作最為集中且具代表性。"
+    },
+    "channel": "BUCK",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261223-825a0417",
+    "title": "Why the Best Ideas Feel Uncomfortable | Principles | The DixonBaxi Way",
+    "url": "https://www.youtube.com/watch?v=lTagIRhTvmU",
+    "site": "YouTube",
+    "author": "DixonBaxi",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "高對比色彩與俐落無襯線大字的高質感交替排版動畫。",
+    "summary": "大字排版字卡與全版純色背景交替出現，字體以俐落的無襯線粗體呈現，邊緣帶有小字資訊裝飾。",
+    "bestFor": "最適合用於需要強烈視覺衝擊與清晰資訊傳遞的現代大字排版片頭與標題字卡。",
+    "avoid": "不適合需要細緻寫實光影或具象敘事的影片情境。",
+    "style": [
+      "kinetic typography",
+      "minimalist",
+      "2D",
+      "clean",
+      "bold",
+      "modern",
+      "typographic"
+    ],
+    "tags": [
+      "kinetic-typography",
+      "bold-type",
+      "minimalist",
+      "flat-design",
+      "editorial-motion",
+      "clean-cut",
+      "modern-title",
+      "typography-animation"
+    ],
+    "palette": [
+      {
+        "hex": "#E05A47",
+        "role": "background"
+      },
+      {
+        "hex": "#3A1B38",
+        "role": "primary"
+      },
+      {
+        "hex": "#F4C430",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s - 0.3s",
+        "curve": "expo-out",
+        "evidence": "Text snaps into position swiftly with a sharp deceleration at the end."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Title appears on screen with snap"
+      },
+      {
+        "t": 2.2,
+        "event": "Background and text layout cuts to new phrase"
+      }
+    ],
+    "ae": {
+      "approach": "Text layers animated using scale keyframes with Easy Ease and expression-driven snappy transitions, placed over solid color shape layer backgrounds.",
+      "plugins": [],
+      "nativeAlternative": "Use native text animators with Range Selector and a custom 'Wiggle' or exponential easing expression."
+    },
+    "three": {
+      "approach": "Rendered in 2D canvas using CSS3D renderer or Troika Text for sharp vector-like web typography scaling.",
+      "keyApis": [
+        "CSS3DRenderer",
+        "TroikaText"
+      ]
+    },
+    "difficulty": {
+      "ae": 1,
+      "three": 2,
+      "ai": 1
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4.5 秒內完成吸睛的標題呈現，節奏明快，非常適合直接用作影片或頻道的開場字卡。",
+        "adaptation": "改為 16:9 比例，字體放大置中，配色替換為品牌主色與對比色。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 5,
+        "why": "大字排版清晰易讀，強烈的色塊對比能立即抓住觀眾目光。",
+        "adaptation": "縮短為 2 秒切換，配合演講節奏替換文字內容與背景色。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "大膽的字體與高對比色彩在手機小螢幕上辨識度極高。",
+        "adaptation": "改為 9:16 直式比例，將周邊小字精簡或移至畫面上下緣。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "極簡的排版風格適合現代網頁設計的簡約美學。",
+        "adaptation": "改用 CSS 網頁動畫實作，支援響應式排版與互動觸發。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "強烈的視覺衝擊力適合快速傳遞核心宣傳標語。",
+        "adaptation": "依廣告秒數需求串接多個文字卡片，加快切換頻率。"
+      }
+    ],
+    "videoPromptEn": "A 2D motion graphics video with 16:9 aspect ratio, featuring bold clean sans-serif typography that snaps into place on solid vibrant orange background #E05A47, accompanied by tiny secondary micro-text details along the margins. The text transitions with snappy easing and clean cuts to deep purple background #3A1B38. Modern, minimalist, and editorial design style with crisp vector edges and high contrast.",
+    "videoPromptZh": "一段 16:9 比例的 2D 動態圖形影片，畫面為醒目的無襯線粗體字，以俐落的動態吸附在鮮豔的橘色背景 #E05A47 上，邊緣伴隨細小的輔助文字。文字透過明快的緩動與俐落的卡片切換至深紫色背景 #3A1B38。現代、極簡且具編輯設計風格，擁有清晰的向量邊緣與高對比色彩。",
+    "analyzedDate": "2026-12-23",
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "subcategories": [
+      "字卡排版",
+      "大字排版",
+      "向量動畫",
+      "極簡風格"
+    ],
+    "gif": null,
+    "durationSec": 4.5,
+    "media": "image",
+    "image": "20261223-825a0417.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=lTagIRhTvmU",
+    "videoUrl": "https://www.youtube.com/watch?v=lTagIRhTvmU",
+    "segmentUrl": "https://www.youtube.com/watch?v=lTagIRhTvmU&t=0s",
+    "segment": {
+      "start": 0.8,
+      "end": 5.3,
+      "reason": "這段展示了整支影片最具代表性的大字排版、高對比純色背景切換以及俐落的文字動態風格。"
+    },
+    "channel": "DixonBaxi",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261223-12f095bb",
+    "title": "Madonna confessions-ii-featured-",
+    "url": "https://www.youtube.com/watch?v=dQy_bfkzhx8",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "低角度強烈藍光耀光與快節奏閃爍",
+    "summary": "低角度仰拍鏡頭下，強烈光源自中心發散並帶有強烈藍色耀光，舞者在煙霧與草地間透過快切與燈光閃爍展現出張力十足的視覺動態。",
+    "bestFor": "最適合用於需要強烈視覺衝擊與神祕科技感的音樂錄影帶或快節奏影片片頭。",
+    "avoid": "不適合溫馨、柔和或需要長時間觀看細節的教學與形象簡報。",
+    "style": [
+      "Live Action",
+      "Music Video Style",
+      "2D",
+      "cyberpunk",
+      "dark electronic",
+      "stage lighting"
+    ],
+    "tags": [
+      "lens-flare",
+      "low-angle",
+      "dark-aesthetic",
+      "stage-lighting",
+      "music-video",
+      "cyberpunk",
+      "quick-cut",
+      "cinematic"
+    ],
+    "palette": [
+      {
+        "hex": "#0b1329",
+        "role": "background"
+      },
+      {
+        "hex": "#3878c9",
+        "role": "primary"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s - 1.0s",
+        "curve": "linear",
+        "evidence": "Constant exposure and steady framing without gradual acceleration in movement."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Shot starts with low-angle intense flare"
+      },
+      {
+        "t": 1.0,
+        "event": "Hard cut to next scene"
+      }
+    ],
+    "ae": {
+      "approach": "Use adjustment layers with Optical Flares and Glow effects over live-action footage, combined with color correction curves to crush blacks.",
+      "plugins": [
+        "Video Copilot Optical Flares",
+        "Trapcode Particular"
+      ],
+      "nativeAlternative": "Use AE built-in 'Glow' and 'Lens Flare' effects layered in Screen blending mode."
+    },
+    "three": {
+      "approach": "Render a particle field emitter with bloom post-processing passes to simulate the volumetric light beam.",
+      "keyApis": [
+        "THREE.Points",
+        "EffectComposer",
+        "UnrealBloomPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 3,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "在 1 秒內透過強烈的光源爆發與低角度構圖抓住目光，長度與視覺衝擊力極適合當作重拍節奏的片頭。",
+        "adaptation": "改為 9:16 比例以適應直式短影音；將強光中心替換為品牌標誌，並把時長延伸至 3 秒。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "利用瞬間的強烈光暈閃爍作為視覺遮罩，能完美銜接兩個節奏明快的段落。",
+        "adaptation": "縮短至 0.5 秒，加入白色漸層閃光以便銜接前後畫面。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "冷冽的色調與具張力的燈光效果能迅速建立高科技或前衛的產品氛圍。",
+        "adaptation": "在畫面中央加入產品主體，調整主色調符合品牌識別色。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "快節奏與強烈視覺反差符合短影音前三秒留客的黃金法則。",
+        "adaptation": "改為直式構圖，增加動態文字於畫面下方。"
+      }
+    ],
+    "videoPromptEn": "Cinematic low angle shot, powerful central light source emitting intense blue anamorphic lens flare, dark moody atmosphere with subtle particles in the air, cyberpunk aesthetic, high contrast, moody dark blue and deep black tones, fast snappy lighting pulse, 4 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "電影感低角度鏡頭，強大的中央光源發出強烈的藍色變形鏡頭耀光，暗沉陰鬱的氛圍帶有微小空氣粒子，賽博朋克美學，高對比度，深藍與深黑色調，快速俐落的燈光脈衝，4秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-23",
+    "category": "particles_fx",
+    "categoryName": "粒子 / 特效",
+    "subcategories": [
+      "光效",
+      "鏡頭運動",
+      "快節奏剪輯",
+      "科技感"
+    ],
+    "gif": null,
+    "durationSec": 1.0,
+    "media": "image",
+    "image": "20261223-12f095bb.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=dQy_bfkzhx8",
+    "videoUrl": "https://www.youtube.com/watch?v=dQy_bfkzhx8",
+    "segmentUrl": "https://www.youtube.com/watch?v=dQy_bfkzhx8&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 1.0,
+      "reason": "此段為整支影片最具視覺張力的開場，利用低角度仰拍與強烈耀光瞬間建立冷冽神祕的基調。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261222-3637dbc7",
     "title": "NOIR",
     "url": "https://www.youtube.com/watch?v=lmvQmPKf-9Y",

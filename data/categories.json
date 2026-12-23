@@ -1,5 +1,5 @@
 {
-  "total": 140,
+  "total": 143,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -7,11 +7,11 @@
       "key": "kinetic_typography",
       "name": "文字動態",
       "nameEn": "Kinetic Typography",
-      "count": 17,
+      "count": 18,
       "subcategories": [
         {
           "name": "字卡排版",
-          "count": 14
+          "count": 15
         },
         {
           "name": "逐字出現",
@@ -19,7 +19,7 @@
         },
         {
           "name": "大字排版",
-          "count": 6
+          "count": 7
         },
         {
           "name": "形狀變形",
@@ -42,6 +42,10 @@
           "count": 3
         },
         {
+          "name": "向量動畫",
+          "count": 3
+        },
+        {
           "name": "角色動作",
           "count": 2
         },
@@ -51,10 +55,6 @@
         },
         {
           "name": "動態拼貼",
-          "count": 2
-        },
-        {
-          "name": "向量動畫",
           "count": 2
         },
         {
@@ -95,6 +95,10 @@
         },
         {
           "name": "程式碼動畫",
+          "count": 1
+        },
+        {
+          "name": "極簡風格",
           "count": 1
         }
       ]
@@ -559,18 +563,35 @@
       "key": "particles_fx",
       "name": "粒子 / 特效",
       "nameEn": "Particles / FX",
-      "count": 0,
-      "subcategories": []
+      "count": 1,
+      "subcategories": [
+        {
+          "name": "光效",
+          "count": 1
+        },
+        {
+          "name": "鏡頭運動",
+          "count": 1
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 1
+        },
+        {
+          "name": "科技感",
+          "count": 1
+        }
+      ]
     },
     {
       "key": "character_illustration",
       "name": "角色 / 插畫動畫",
       "nameEn": "Character / Illustration",
-      "count": 10,
+      "count": 11,
       "subcategories": [
         {
           "name": "角色動作",
-          "count": 10
+          "count": 11
         },
         {
           "name": "插畫場景",
@@ -582,7 +603,7 @@
         },
         {
           "name": "手繪風",
-          "count": 2
+          "count": 3
         },
         {
           "name": "遮罩轉場",
@@ -622,6 +643,10 @@
         },
         {
           "name": "資訊圖表",
+          "count": 1
+        },
+        {
+          "name": "3D動畫",
           "count": 1
         }
       ]
