@@ -1,5 +1,163 @@
 [
   {
+    "id": "x-2135045801143615608",
+    "type": "新聞/發布",
+    "title": "Luma Build（Beta）：用自然語言讓 AI Agent 打造自訂創意工具",
+    "summary": "Luma 推出 Luma Build 公測版，用自然語言描述想要的創意工具，就能讓 Luma Agent 在畫板上即時建立、分享、改編與串接流程，免寫程式即可打造影像與美術審片工具。",
+    "details": [],
+    "software": [
+      "Luma",
+      "AI"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "不明",
+    "caveats": [
+      "目前為 Beta 公測階段，實際計費方案與配額需依 Luma 帳號方案而定。"
+    ],
+    "postUrl": "https://x.com/LumaLabsAI/status/2135045801143615608",
+    "author": "@LumaLabsAI",
+    "credit": [],
+    "links": [
+      "https://lumalabs.ai/build"
+    ],
+    "likes": 3130,
+    "bookmarks": 1596,
+    "image": "res-x-2135045801143615608.jpg",
+    "added": "2026-12-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2135856472932368562",
+    "type": "教學/技巧",
+    "title": "Water Shader Lab：互動式水體 Shader 核心原理拆解與 Three.js 原始碼（Part 1）",
+    "summary": "拆解水體 Shader 的核心參數（透射、吸收、平面反射、菲涅爾、折射、焦散、泡沫、半月面等），附可逐項開關的互動 Demo 與開源 Three.js 程式碼，也整理了跟 AI Agent 溝通水體效果的專業詞彙。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "GLSL",
+      "Shader"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "作者提醒 Demo 為展示效果加入了不少額外場景物件使 GPU 負載較高，行動端應用需另做簡化與最佳化。"
+    ],
+    "postUrl": "https://x.com/wobsobby/status/2135856472932368562",
+    "author": "@wobsobby",
+    "credit": [],
+    "links": [
+      "https://dxu.github.io/water-shader-lab/",
+      "https://github.com/dxu/water-shader-lab"
+    ],
+    "likes": 332,
+    "bookmarks": 343,
+    "image": "res-x-2135856472932368562.jpg",
+    "added": "2026-12-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2135124565890322682",
+    "type": "作品分享",
+    "title": "WebGPU + Three.js 瀏覽器即時沙地物理與胎痕模擬（Study #9）",
+    "summary": "在瀏覽器內用 WebGPU 與 Three.js 實作的即時沙地變形與車輛懸吊物理互動 Demo，呈現胎痕堆積與轉向重量感，適合參考即時物理動態表現。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "WIP 實驗性 Demo，需要支援 WebGPU 的瀏覽器才能流暢執行。"
+    ],
+    "postUrl": "https://x.com/thomasma_labs/status/2135124565890322682",
+    "author": "@thomasma_labs",
+    "credit": [],
+    "links": [
+      "https://thomasma-labs.com/experiments/sand-sim-racing/"
+    ],
+    "likes": 729,
+    "bookmarks": 311,
+    "image": "res-x-2135124565890322682.jpg",
+    "added": "2026-12-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2134981463967990242",
+    "type": "新聞/發布",
+    "title": "Three.js r188 正式發布（WebGPU VDB Loader 與 Path Tracer 材質更新）",
+    "summary": "Three.js 推出 r188 版本更新，亮點包含多項 WebGPU 相關功能（如 VDB Loader、Path Tracer 材質支援）與水面極光反射等即時渲染強化。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGPU"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "WebGPU 仍需確認目標瀏覽器相容性，新專案是否以 WebGPU 作為預設路徑需依 changelog 調整。"
+    ],
+    "postUrl": "https://x.com/threejs/status/2134981463967990242",
+    "author": "@threejs",
+    "credit": [],
+    "links": [
+      "https://threejs.org/changelog/?r188"
+    ],
+    "likes": 580,
+    "bookmarks": 168,
+    "image": "res-x-2134981463967990242.jpg",
+    "added": "2026-12-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2134982238873817361",
+    "type": "工具/腳本",
+    "title": "pbr：667 款程序化免費 PBR 材質庫與 WebGL2 3D 檢視匯出器",
+    "summary": "免費開源的 667 款程序化 PBR 材質庫，支援在 WebGL 2 3D 檢視器中即時旋轉打光預覽、調整並匯出 1K/2K/4K（含 Height Map）給 Blender、Unreal Engine、glTF 或 DirectX 使用。",
+    "details": [],
+    "software": [
+      "Blender",
+      "Unreal",
+      "glTF"
+    ],
+    "category": "other",
+    "categoryName": "其他",
+    "price": "免費",
+    "caveats": [
+      "社群提醒單組 4K 未壓縮貼圖約佔 ~192 MB VRAM，建議背景物件用 1K/2K、特寫主體再用 4K；匯出時無內建真實世界尺寸比例資訊。"
+    ],
+    "postUrl": "https://x.com/dextune/status/2134982238873817361",
+    "author": "@dextune",
+    "credit": [],
+    "links": [
+      "https://github.com/corysimmons/pbr"
+    ],
+    "likes": 155,
+    "bookmarks": 156,
+    "image": "res-x-2134982238873817361.jpg",
+    "added": "2026-12-24",
+    "postedAt": null,
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2134698401338098055",
     "type": "工具/腳本",
     "title": "kimodo-qwen-adapter — NVIDIA Kimodo 文字轉 3D 動畫壓縮至 1 GB VRAM 以下",

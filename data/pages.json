@@ -1,55 +1,54 @@
 {
-  "imageCap": 20,
-  "imageHeadroom": 18,
-  "assetMap": "data/page/asset-map.json",
-  "rule": {
-    "zh": "每個 Page 最多 20 張圖，預留空間所以以 18 張為分頁門檻。最新分析的作品放「片庫第 1 頁」（現有視覺庫首頁）。該頁有圖數量加上本次新增後若會超過 18，就把該頁較舊的作品移到「片庫第 2 頁」；若第 2 頁也會超過 18，再開「片庫第 3 頁」。工具與新知同一規則（必要時開「Motion 工具與新知 第 2 頁」）。不要做獨立 HTML 站。YouTube 作品只上傳官方縮圖，不下載影片、不做 GIF。第 1 頁的資產名額目前已滿 20，不能上傳新檔名，新圖必須覆寫 asset-map.json 裡的 unused_overwrite_slots，或覆寫即將移走之作品所佔的檔名。第 2 頁與工具頁使用正規檔名：clip-<id後段>.jpg|.gif、res-<resource_id>.jpg。",
-    "splitBy": "analysis date, newest on page 1, 15–18 images per page preferred"
-  },
+  "maxImagesPerPage": 20,
+  "workingLimit": 18,
   "pages": [
     {
+      "role": "clips",
       "id": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
       "title": "Motion Graphic 視覺庫",
-      "role": "clips",
       "index": 1,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-      "imageCount": 18,
-      "itemCount": 18,
       "assetNaming": "mapped — see data/page/asset-map.json; cannot add new asset names (20/20 full)",
-      "analyzedOnOrAfter": "2026-12-18",
+      "itemCount": 18,
+      "imageCount": 18,
       "clipIds": [
+        "20261224-f1e1b5e1",
+        "20261224-7613a942",
+        "20261224-6c5d0f59",
+        "20261224-46f2f038",
+        "20261224-3e5b23d0",
         "20261223-b25e5934",
         "20261223-825a0417",
         "20261223-12f095bb",
         "20261222-3637dbc7",
-        "20261221-638c3f05",
-        "20261221-7134f0df",
         "20261221-77886488",
+        "20261221-7134f0df",
+        "20261221-638c3f05",
         "20261221-1fd1d702",
         "20261220-c8fda660",
         "20261220-b79a3684",
         "20261220-7f7f2436",
         "20261220-62775a7e",
-        "20261220-3734f4e8",
+        "20261220-3734f4e8"
+      ],
+      "analyzedFrom": "2026-12-20",
+      "analyzedTo": "2026-12-24"
+    },
+    {
+      "role": "clips",
+      "id": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+      "title": "Motion Graphic 視覺庫 第 2 頁",
+      "index": 2,
+      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+      "assetNaming": "mapped since 2026-11-28 — see asset-map.json page2 (names reused from clips moved to page 3)",
+      "itemCount": 18,
+      "imageCount": 18,
+      "clipIds": [
         "20261219-eff0e018",
         "20261219-8969978c",
         "20261218-be275662",
         "20261218-adc4a1fc",
-        "20261218-a9a464df"
-      ]
-    },
-    {
-      "id": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-      "title": "Motion Graphic 視覺庫 第 2 頁",
-      "role": "clips",
-      "index": 2,
-      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-      "imageCount": 18,
-      "itemCount": 18,
-      "assetNaming": "mapped since 2026-11-28 — see asset-map.json page2 (names reused from clips moved to page 3)",
-      "analyzedOnOrAfter": "2026-12-11",
-      "analyzedBefore": "2026-12-17",
-      "clipIds": [
+        "20261218-a9a464df",
         "20261218-74f60caa",
         "20261218-1398f6a2",
         "20261217-dfca28c3",
@@ -62,26 +61,26 @@
         "20261216-55df3279",
         "20261216-0220a324",
         "20261214-5a876a05",
-        "20261214-57c756a9",
+        "20261214-57c756a9"
+      ],
+      "analyzedFrom": "2026-12-14",
+      "analyzedTo": "2026-12-19"
+    },
+    {
+      "role": "clips",
+      "id": "44110a26-1958-43a2-8e55-f6d852e73699",
+      "title": "Motion Graphic 視覺庫 第 3 頁",
+      "index": 3,
+      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/44110a26-1958-43a2-8e55-f6d852e73699",
+      "assetNaming": "clip-<shortid>.jpg or .gif",
+      "itemCount": 18,
+      "imageCount": 18,
+      "clipIds": [
         "20261213-f23e2b10",
         "20261213-3c480ebc",
         "20261213-0d8b69bd",
         "20261212-caa69748",
-        "20261212-a296ee0b"
-      ]
-    },
-    {
-      "id": "44110a26-1958-43a2-8e55-f6d852e73699",
-      "title": "Motion Graphic 視覺庫 第 3 頁",
-      "role": "clips",
-      "index": 3,
-      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/44110a26-1958-43a2-8e55-f6d852e73699",
-      "imageCount": 18,
-      "itemCount": 18,
-      "assetNaming": "clip-<shortid>.jpg or .gif",
-      "analyzedOnOrAfter": "2026-12-07",
-      "analyzedBefore": "2026-12-11",
-      "clipIds": [
+        "20261212-a296ee0b",
         "20261212-a22e9b88",
         "20261212-6ec3be4b",
         "20261212-5d804248",
@@ -94,26 +93,26 @@
         "20261210-e3206fd4",
         "20261210-58bf5317",
         "20261210-2dbe47a3",
-        "20261210-238ab106",
-        "20261209-d7aa940c",
-        "20261209-a25ef7da",
-        "20261209-277d3b28",
-        "20261209-1cbdeffe",
-        "20261208-e0619aa0"
-      ]
+        "20261210-238ab106"
+      ],
+      "analyzedFrom": "2026-12-10",
+      "analyzedTo": "2026-12-13"
     },
     {
+      "role": "clips",
       "id": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
       "title": "Motion Graphic 視覺庫 第 4 頁",
-      "role": "clips",
       "index": 4,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/d2be39eb-7506-42e0-b9ce-07074d48d4ee",
       "assetNaming": "mapped since 2026-12-04 — see asset-map.json page4",
       "itemCount": 18,
       "imageCount": 18,
-      "analyzedOnOrAfter": "2026-12-04",
-      "analyzedBefore": "2026-12-07",
       "clipIds": [
+        "20261209-d7aa940c",
+        "20261209-a25ef7da",
+        "20261209-277d3b28",
+        "20261209-1cbdeffe",
+        "20261208-e0619aa0",
         "20261208-c2151807",
         "20261208-a05b6077",
         "20261208-a0024324",
@@ -126,26 +125,26 @@
         "20261206-df6d68b3",
         "20261206-b97c95e0",
         "20261206-a0cfb564",
-        "20261206-87fde57e",
-        "20261206-601954a5",
-        "20261205-ff355aef",
-        "20261205-a96c66d3",
-        "20261205-552e9988",
-        "20261205-31a81660"
-      ]
+        "20261206-87fde57e"
+      ],
+      "analyzedFrom": "2026-12-06",
+      "analyzedTo": "2026-12-09"
     },
     {
+      "role": "clips",
       "id": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
       "title": "Motion Graphic 視覺庫 第 5 頁",
-      "role": "clips",
       "index": 5,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/155ef52a-6e2a-4e82-9473-ee8b398721ab",
       "assetNaming": "clip-<shortid>.jpg or .gif",
       "itemCount": 18,
       "imageCount": 18,
-      "analyzedOnOrAfter": "2026-12-01",
-      "analyzedBefore": "2026-12-04",
       "clipIds": [
+        "20261206-601954a5",
+        "20261205-ff355aef",
+        "20261205-a96c66d3",
+        "20261205-552e9988",
+        "20261205-31a81660",
         "20261205-0d7d4a54",
         "20261204-c7590e7b",
         "20261204-9495b018",
@@ -158,26 +157,26 @@
         "20261203-41a4bdcc",
         "20261202-8acf3e25",
         "20261202-80aa533f",
-        "20261202-7ff561ee",
+        "20261202-7ff561ee"
+      ],
+      "analyzedFrom": "2026-12-02",
+      "analyzedTo": "2026-12-06"
+    },
+    {
+      "role": "clips",
+      "id": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+      "title": "Motion Graphic 視覺庫 第 6 頁",
+      "index": 6,
+      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/b09a51a4-6dc2-4acb-9717-8129d3094383",
+      "assetNaming": "clip-<shortid>.jpg or .gif（12/07 新開）",
+      "itemCount": 18,
+      "imageCount": 18,
+      "clipIds": [
         "20261202-6583961e",
         "20261202-4a418977",
         "20261201-ec18cee4",
         "20261201-eaaf71d0",
-        "20261201-b9bcb82e"
-      ]
-    },
-    {
-      "id": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-      "title": "Motion Graphic 視覺庫 第 6 頁",
-      "role": "clips",
-      "index": 6,
-      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/b09a51a4-6dc2-4acb-9717-8129d3094383",
-      "assetNaming": "clip-<shortid>.jpg or .gif（12/07 新開）",
-      "itemCount": 17,
-      "imageCount": 17,
-      "analyzedOnOrAfter": "2026-11-28",
-      "analyzedBefore": "2026-12-01",
-      "clipIds": [
+        "20261201-b9bcb82e",
         "20261201-422ec15f",
         "20261201-3dae6421",
         "20261130-f32e5c1a",
@@ -186,29 +185,29 @@
         "20261130-8b765f90",
         "20261130-630b260e",
         "20261129-bb694866",
-        "20261129-4d022117",
         "20261129-99fc3653",
+        "20261129-4d022117",
         "20261129-4c5e1bce",
         "20261129-175157c5",
-        "20261128-af0db6b7",
-        "20261128-4de582b9",
-        "20261128-2496b9f5",
-        "20261128-1e768f85",
-        "20261128-1222817a"
-      ]
+        "20261128-af0db6b7"
+      ],
+      "analyzedFrom": "2026-11-28",
+      "analyzedTo": "2026-12-02"
     },
     {
+      "role": "clips",
       "id": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
       "title": "Motion Graphic 視覺庫 第 7 頁",
-      "role": "clips",
       "index": 7,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/1bab1f9e-8214-4aab-87ac-1c9eb47de812",
       "assetNaming": "clip-<shortid>.jpg or .gif（12/10 新開）",
       "itemCount": 18,
       "imageCount": 18,
-      "analyzedOnOrAfter": "2026-11-24",
-      "analyzedBefore": "2026-11-28",
       "clipIds": [
+        "20261128-4de582b9",
+        "20261128-2496b9f5",
+        "20261128-1e768f85",
+        "20261128-1222817a",
         "20261127-bfeb154a",
         "20261127-a9780f46",
         "20261127-86b5c12b",
@@ -222,24 +221,25 @@
         "20261125-dfeb02cb",
         "20261125-b86c10a1",
         "20261125-94d7b974",
-        "20261125-2f0657b3",
-        "20261124-c103dd3c",
-        "20261124-5342165c",
-        "20261124-4dfe4079",
-        "20261124-37506ba9"
-      ]
+        "20261125-2f0657b3"
+      ],
+      "analyzedFrom": "2026-11-25",
+      "analyzedTo": "2026-11-28"
     },
     {
+      "role": "clips",
       "id": "46551fce-b8ac-421b-92e2-092114d02306",
       "title": "Motion Graphic 視覺庫 第 8 頁",
-      "role": "clips",
       "index": 8,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/46551fce-b8ac-421b-92e2-092114d02306",
       "assetNaming": "clip-<shortid>.jpg or .gif（12/14 新開）",
       "itemCount": 18,
       "imageCount": 18,
-      "analyzedBefore": "2026-11-24",
       "clipIds": [
+        "20261124-c103dd3c",
+        "20261124-5342165c",
+        "20261124-4dfe4079",
+        "20261124-37506ba9",
         "20261123-81edf1f1",
         "20261123-4d6ec853",
         "20261123-35ebf0e8",
@@ -253,24 +253,44 @@
         "20261121-cb6727b4",
         "20261121-8ab23e78",
         "20261121-617b566e",
-        "20261120-ddd45c76",
+        "20261120-ddd45c76"
+      ],
+      "analyzedFrom": "2026-11-20",
+      "analyzedTo": "2026-11-24"
+    },
+    {
+      "role": "clips",
+      "id": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+      "title": "Motion Graphic 視覺庫 第 9 頁",
+      "index": 9,
+      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+      "assetNaming": "clip-<shortid>.jpg or .gif（12/24 新開）",
+      "itemCount": 4,
+      "imageCount": 4,
+      "clipIds": [
         "20261120-b1f1f607",
         "20261120-ad6af064",
         "20261120-80efe8d2",
         "20261120-61f7161e"
-      ]
+      ],
+      "analyzedFrom": "2026-11-20",
+      "analyzedTo": "2026-11-20"
     },
     {
+      "role": "resources",
       "id": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
       "title": "Motion 工具與新知",
-      "role": "resources",
       "index": 1,
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-      "imageCount": 18,
-      "itemCount": 19,
       "assetNaming": "res-<resource_id>.jpg，但此頁資產名額已滿 20：新圖只能覆寫 asset-map.json 的 tools_page 對應或可回收檔名",
-      "addedOnOrAfter": "2026-12-18",
+      "itemCount": 18,
+      "imageCount": 18,
       "resourceIds": [
+        "x-2135045801143615608",
+        "x-2135856472932368562",
+        "x-2135124565890322682",
+        "x-2134981463967990242",
+        "x-2134982238873817361",
         "x-2134698401338098055",
         "x-2135457312735453210",
         "x-2135038979842154564",
@@ -278,65 +298,65 @@
         "x-2134683494697910479",
         "x-2134755732985647393",
         "x-2134238443332858010",
-        "x-2135103945815257265",
         "x-2134429489509871671",
+        "x-2135103945815257265",
         "x-2134332946588860675",
         "x-2134227238136811853",
-        "x-2133985561618927970",
-        "x-2133969191002611734",
         "x-2133964125839687759",
+        "x-2133969191002611734"
+      ],
+      "addedFrom": "2026-12-21",
+      "addedTo": "2026-12-24"
+    },
+    {
+      "role": "resources",
+      "id": "d6245571-e0a3-49a6-ad90-169a46634835",
+      "title": "Motion 工具與新知 第 2 頁",
+      "index": 2,
+      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/d6245571-e0a3-49a6-ad90-169a46634835",
+      "assetNaming": "res-<resource_id>.jpg，2026-11-28 起部分資源改用從第 3 頁移走資源空出的檔名（見 asset-map.json tools_page2）",
+      "itemCount": 20,
+      "imageCount": 18,
+      "resourceIds": [
+        "x-2133985561618927970",
         "x-2134203775703494797",
         "x-2134166847440191541",
         "x-2133593070574715188",
         "x-2134428038305829228",
-        "x-2133570415410704594"
-      ]
-    },
-    {
-      "id": "d6245571-e0a3-49a6-ad90-169a46634835",
-      "title": "Motion 工具與新知 第 2 頁",
-      "role": "resources",
-      "index": 2,
-      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/d6245571-e0a3-49a6-ad90-169a46634835",
-      "assetNaming": "res-<resource_id>.jpg，2026-11-28 起部分資源改用從第 3 頁移走資源空出的檔名（見 asset-map.json tools_page2）",
-      "imageCount": 18,
-      "itemCount": 19,
-      "addedOnOrAfter": "2026-12-11",
-      "addedBefore": "2026-12-18",
-      "resourceIds": [
-        "x-2133706329562677365",
-        "x-2133285762330456429",
+        "x-2133570415410704594",
         "x-2133337522617135603",
+        "x-2133706329562677365",
         "x-2133333684283719879",
+        "x-2133285762330456429",
         "x-2133323010308477261",
-        "x-2132942071715479729",
-        "x-2132922390489584119",
-        "x-2132853190257467611",
         "x-2132852932953391367",
+        "x-2132922390489584119",
+        "x-2132942071715479729",
+        "x-2132853190257467611",
         "x-2133273784983355654",
         "x-2132485780388073814",
         "x-2132612851642827213",
         "x-2132460607932866623",
-        "x-2132490544903499852",
+        "x-2132490544903499852"
+      ],
+      "addedFrom": "2026-12-17",
+      "addedTo": "2026-12-21"
+    },
+    {
+      "role": "resources",
+      "id": "4367330f-e9ed-47db-8564-d9504a7e2327",
+      "title": "Motion 工具與新知 第 3 頁",
+      "index": 3,
+      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/4367330f-e9ed-47db-8564-d9504a7e2327",
+      "assetNaming": "res-<resource_id>.jpg",
+      "itemCount": 18,
+      "imageCount": 18,
+      "resourceIds": [
         "x-2132294232258023530",
         "x-2132973994722591197",
         "x-2133057028595552382",
         "x-2132833349215625343",
-        "x-2131336546087514294"
-      ]
-    },
-    {
-      "id": "4367330f-e9ed-47db-8564-d9504a7e2327",
-      "title": "Motion 工具與新知 第 3 頁",
-      "role": "resources",
-      "index": 3,
-      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/4367330f-e9ed-47db-8564-d9504a7e2327",
-      "imageCount": 18,
-      "itemCount": 18,
-      "assetNaming": "res-<resource_id>.jpg",
-      "addedOnOrAfter": "2026-12-06",
-      "addedBefore": "2026-12-12",
-      "resourceIds": [
+        "x-2131336546087514294",
         "x-2131403381457535280",
         "x-2130973300377395215",
         "x-2131041312983990535",
@@ -349,26 +369,26 @@
         "x-2130513566826660059",
         "x-2130246024526721324",
         "x-2129070614455501184",
-        "x-2130763326577868831",
+        "x-2130763326577868831"
+      ],
+      "addedFrom": "2026-12-10",
+      "addedTo": "2026-12-16"
+    },
+    {
+      "role": "resources",
+      "id": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
+      "title": "Motion 工具與新知 第 4 頁",
+      "index": 4,
+      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/b398c7bb-db6b-40ad-8144-b83eaca562d5",
+      "assetNaming": "res-<resource_id>.jpg",
+      "itemCount": 18,
+      "imageCount": 18,
+      "resourceIds": [
         "x-2130727781424316539",
         "x-2129923891623510067",
         "x-2129946535177707792",
         "x-2129516214187610160",
-        "x-2129759578246238487"
-      ]
-    },
-    {
-      "id": "b398c7bb-db6b-40ad-8144-b83eaca562d5",
-      "title": "Motion 工具與新知 第 4 頁",
-      "role": "resources",
-      "index": 4,
-      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/b398c7bb-db6b-40ad-8144-b83eaca562d5",
-      "imageCount": 18,
-      "itemCount": 18,
-      "assetNaming": "res-<resource_id>.jpg",
-      "addedOnOrAfter": "2026-11-30",
-      "addedBefore": "2026-12-06",
-      "resourceIds": [
+        "x-2129759578246238487",
         "x-2130313029870891341",
         "x-2129646305467379777",
         "x-2129935394628378992",
@@ -381,13 +401,10 @@
         "x-2129714017442967946",
         "x-2128476776074768684",
         "x-2128429036737282090",
-        "x-2128444142124695660",
-        "x-2128950005285163469",
-        "x-2128672793286123701",
-        "x-2128244863556821147",
-        "x-2128720807044255851",
-        "x-2128731027623268860"
-      ]
+        "x-2128444142124695660"
+      ],
+      "addedFrom": "2026-12-06",
+      "addedTo": "2026-12-10"
     },
     {
       "role": "resources",
@@ -398,9 +415,12 @@
       "assetNaming": "res-<resource_id>.jpg（12/08 新開）",
       "itemCount": 18,
       "imageCount": 18,
-      "addedOnOrAfter": "2026-11-26",
-      "addedBefore": "2026-11-30",
       "resourceIds": [
+        "x-2128950005285163469",
+        "x-2128672793286123701",
+        "x-2128244863556821147",
+        "x-2128720807044255851",
+        "x-2128731027623268860",
         "x-2128368640739176768",
         "x-2128166824932229432",
         "x-2127467433858617355",
@@ -413,13 +433,10 @@
         "x-2126390605810933796",
         "x-2127076906780532782",
         "x-2126273322778493068",
-        "x-2126441710268084325",
-        "x-2125986689978122728",
-        "x-2125970017896501568",
-        "x-2126028221850542511",
-        "x-2126050862237638725",
-        "x-2125567678152872165"
-      ]
+        "x-2126441710268084325"
+      ],
+      "addedFrom": "2026-11-30",
+      "addedTo": "2026-12-05"
     },
     {
       "role": "resources",
@@ -430,8 +447,12 @@
       "assetNaming": "res-<resource_id>.jpg（12/12 新開）",
       "itemCount": 18,
       "imageCount": 18,
-      "addedBefore": "2026-11-26",
       "resourceIds": [
+        "x-2125986689978122728",
+        "x-2125970017896501568",
+        "x-2126050862237638725",
+        "x-2126028221850542511",
+        "x-2125567678152872165",
         "x-2126133911755628838",
         "x-2125913091439497243",
         "x-2126020766198104252",
@@ -441,17 +462,13 @@
         "x-2125242787478257794",
         "x-2125175096323260773",
         "x-2125197749364600927",
-        "x-2125628582277840951",
-        "x-2125652982947586079",
         "x-2124858003341894039",
+        "x-2125628582277840951",
         "x-2124865552090845666",
-        "x-2124506939103256716",
-        "x-2124475383735279922",
-        "x-2124981624450257227",
-        "x-2124472978826244382",
-        "x-2125148577978822726"
+        "x-2125652982947586079"
       ],
-      "addedOnOrAfter": "2026-11-22"
+      "addedFrom": "2026-11-26",
+      "addedTo": "2026-11-29"
     },
     {
       "role": "resources",
@@ -461,10 +478,14 @@
       "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/f95a653f-b137-476a-b9c2-9909f38cac55",
       "assetNaming": "res-<resource_id>.jpg（12/21 新開）",
       "itemCount": 28,
-      "imageCount": 17,
-      "addedBefore": "2026-11-22",
+      "imageCount": 18,
       "resourceIds": [
+        "x-2124475383735279922",
+        "x-2125148577978822726",
+        "x-2124506939103256716",
+        "x-2124981624450257227",
         "x-2125277643792842861",
+        "x-2124472978826244382",
         "x-2124152437493969090",
         "x-2124087927487844456",
         "x-2124103030341824905",
@@ -479,10 +500,6 @@
         "web-fc6adbadd79d",
         "x-2123362967286673791",
         "x-2123674493541646397",
-        "x-2123846222196703292",
-        "x-2123460376767434979",
-        "x-2123891636145209596",
-        "x-2123119648925241408",
         "x-2123814907393294503",
         "x-2123891357936980147",
         "x-2123392701156716976",
@@ -490,12 +507,32 @@
         "x-2123912612593484275",
         "x-2123829632000745603",
         "x-2123766330234933642",
-        "x-2123938945822277701",
+        "x-2123938945822277701"
+      ],
+      "addedFrom": "2026-11-21",
+      "addedTo": "2026-11-25"
+    },
+    {
+      "role": "resources",
+      "id": "f729ce0b-dc62-4e65-97be-8d01a9f2c4e7",
+      "title": "Motion 工具與新知 第 8 頁",
+      "index": 8,
+      "url": "https://cursor.com/canvas/store-a9b7c593-0b4a-4591-a0e5-57480df2a53f/f729ce0b-dc62-4e65-97be-8d01a9f2c4e7",
+      "assetNaming": "res-<resource_id>.jpg（12/24 新開）",
+      "itemCount": 5,
+      "imageCount": 4,
+      "resourceIds": [
+        "x-2123846222196703292",
+        "x-2123460376767434979",
+        "x-2123891636145209596",
+        "x-2123119648925241408",
         "yt-FRukXPBqlNo"
-      ]
+      ],
+      "addedFrom": "2026-11-21",
+      "addedTo": "2026-11-21"
     }
   ],
   "needNewClipsPage": false,
   "needNewResourcesPage": false,
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-24"
 }

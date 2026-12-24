@@ -1,5 +1,734 @@
 [
   {
+    "id": "20261224-f1e1b5e1",
+    "title": "Webflow – A New Era of No-Code",
+    "url": "https://www.youtube.com/watch?v=eEW2gr7K7kc",
+    "site": "YouTube",
+    "author": "Ordinary Folk",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "3D玻璃介面與光球在虛擬空間中穿梭組合",
+    "summary": "3D玻璃質感UI介面與發光色球在虛擬空間中穿梭、翻轉並組合成完整的網站排版，展現科技感與流暢的動態設計。",
+    "bestFor": "最適合用於科技感產品發表、軟體介面展示與網頁首屏的 3D 動態視覺。",
+    "avoid": "不適合傳統、正式或需要大量圖文說明的嚴肅簡報場合。",
+    "style": [
+      "3D",
+      "Motion Graphics",
+      "Glassmorphism",
+      "科技感",
+      "極簡風格",
+      "材質光影",
+      "3D動畫"
+    ],
+    "tags": [
+      "3d-motion",
+      "glassmorphism",
+      "ui-animation",
+      "tech-style",
+      "futuristic",
+      "product-intro",
+      "fluid-motion"
+    ],
+    "palette": [
+      {
+        "hex": "#1B2368",
+        "role": "background"
+      },
+      {
+        "hex": "#4A69FF",
+        "role": "primary"
+      },
+      {
+        "hex": "#FF487C",
+        "role": "accent"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0-2s",
+        "curve": "expo-out",
+        "evidence": "Spheres rapidly accelerate forward and decelerate smoothly into a resting position, fitting an exponential out curve."
+      },
+      {
+        "segment": "2-8s",
+        "curve": "smooth continuous",
+        "evidence": "Constant camera float with gentle inertia on card rotations."
+      }
+    ],
+    "beats": [
+      {
+        "t": 12.0,
+        "event": "Camera sweeps forward as spheres exit the frame"
+      },
+      {
+        "t": 14.5,
+        "event": "Glass UI cards emerge and fan out into an isometric grid"
+      },
+      {
+        "t": 18.0,
+        "event": "Elements settle into final UI composition"
+      }
+    ],
+    "ae": {
+      "approach": "Built using 3D layers, Camera tracker, and Element 3D for glass shader rendering, combined with Trapcode Particular for floating particles.",
+      "plugins": [
+        "Element 3D",
+        "Trapcode Particular",
+        "Optical Flares"
+      ],
+      "nativeAlternative": "Use AE's native Cinema 4D renderer with extruded shape layers and manual gradients for glass reflections."
+    },
+    "three": {
+      "approach": "Constructed with InstancedMesh for spheres and custom MeshPhysicalMaterial with transmission, roughness, and thickness properties for glass UI planes, driven by GSAP timelines.",
+      "keyApis": [
+        "MeshPhysicalMaterial",
+        "InstancedMesh",
+        "GSAP ScrollTrigger",
+        "EffectComposer"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 5,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "8秒內展示了介面從無到有的立體組合過程，節奏明快，非常適合科技產品發表。",
+        "adaptation": "將 3D 卡片上的介面截圖替換為自家軟體介面，時長保持 8 秒，主色系改為品牌色彩。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 5,
+        "why": "具備深度的玻璃擬態與動態球體，能完美轉化為 Three.js 網頁首屏背景。",
+        "adaptation": "將 16:9 比例改為響應式全螢幕，減少粒子數量以提升網頁載入與渲染效能。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "空間感強烈且具備聚合收尾的特性，適合作為科技頻道的形象片頭。",
+        "adaptation": "在影片最後 2 秒加入品牌 Logo 的浮現與定格。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "現代感十足，但需要精簡畫面元素以免干擾簡報內容。",
+        "adaptation": "降低背景動態複雜度，縮短為 4 秒作為轉場動畫。"
+      }
+    ],
+    "videoPromptEn": "A cinematic 3D motion graphic sequence featuring translucent glass UI panels and glowing purple and blue spheres flying through a futuristic isometric space, smooth camera tracking shot, glossy glass shaders, soft volumetric lighting, depth of field blur, modern tech aesthetic, vibrant blue and magenta color palette #1B2368 and #4A69FF, snappy ease-out motion, 8 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "電影級 3D 動態圖形序列，半透明玻璃介面面板與發光的紫色和藍色球體在未來感等距空間中穿梭，平滑鏡頭跟隨運鏡，光澤玻璃材質，柔和體積光，景深模糊，現代科技美學，鮮豔的藍色與洋紅色配色 #1B2368 與 #4A69FF，流暢輕快的漸出動態，8 秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-24",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "材質光影",
+      "科技感",
+      "產品介紹"
+    ],
+    "gif": null,
+    "durationSec": 8.0,
+    "media": "image",
+    "image": "20261224-f1e1b5e1.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=eEW2gr7K7kc",
+    "videoUrl": "https://www.youtube.com/watch?v=eEW2gr7K7kc",
+    "segmentUrl": "https://www.youtube.com/watch?v=eEW2gr7K7kc&t=12s",
+    "segment": {
+      "start": 12.0,
+      "end": 20.0,
+      "reason": "這段完整呈現了 3D 玻璃介面自深處飛散、聚合並展開為完整網站排版的精華過程，視覺層次與動態節奏最為豐富。"
+    },
+    "channel": "Ordinary Folk",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261224-7613a942",
+    "title": "deluzz gif loop mp4",
+    "url": "https://www.youtube.com/watch?v=PhMlpnCnYEw",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "霓虹塗鴉空間與熱舞人群的快節奏硬切轉換",
+    "summary": "這是一段充滿霓虹色彩與街頭塗鴉風格的派對場景剪輯，畫面包含人群熱舞、螢光室內空間與 DJ 表演，透過快節奏的鏡頭切換展現強烈的夜店氛圍。",
+    "bestFor": "最適合用於快節奏的音樂短影音、派對宣傳片及充滿活力的社群短片剪輯。",
+    "avoid": "節奏極快且視覺資訊過載，不適合需要長時間專注或沈穩專業形象的企業形象影片。",
+    "style": [
+      "Live Action",
+      "Event Edit",
+      "2D",
+      "neon",
+      "cyberpunk",
+      "street",
+      "vibrant"
+    ],
+    "tags": [
+      "nightclub",
+      "neon",
+      "party",
+      "dancing",
+      "fast-cut",
+      "graffiti",
+      "fluorescent",
+      "music-video",
+      "cyberpunk"
+    ],
+    "palette": [
+      {
+        "hex": "#0a0a1a",
+        "role": "background"
+      },
+      {
+        "hex": "#ff007f",
+        "role": "primary"
+      },
+      {
+        "hex": "#00ffff",
+        "role": "accent"
+      },
+      {
+        "hex": "#9400d3",
+        "role": "secondary"
+      },
+      {
+        "hex": "#ffff00",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s to 1.0s",
+        "curve": "linear",
+        "evidence": "Hard cuts with constant motion within each shot, typical of fast music video editing."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Cut to dance floor crowd"
+      },
+      {
+        "t": 1.0,
+        "event": "Cut to neon graffiti room"
+      }
+    ],
+    "ae": {
+      "approach": "Standard NLE editing timeline with color grading presets applied to boost neon saturation and contrast.",
+      "plugins": [
+        "Magic Bullet Looks"
+      ],
+      "nativeAlternative": "Using built-in Lumetri Color curves and saturation adjustments."
+    },
+    "three": {
+      "approach": "Not applicable for live-action video footage.",
+      "keyApis": []
+    },
+    "difficulty": {
+      "ae": 1,
+      "three": 1,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "社群短影音",
+        "fit": 5,
+        "why": "1.25 秒內的快速切換與高彩度霓虹視覺完美符合短影音吸睛需求。",
+        "adaptation": "改為 9:16 直式比例，保留畫面中央的主體舞蹈動作。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "強烈的節奏感與夜店氛圍適合作為動感主題活動或音樂頻道的片頭。",
+        "adaptation": "縮短至 3 秒內，並在畫面中央疊加活動標題字卡。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "快節奏剪輯與鮮豔色彩能有效傳達年輕、活力與派對相關的產品調性。",
+        "adaptation": "在畫面中段加入產品特寫鏡頭，並調整主色調符合品牌識別。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 3,
+        "why": "強烈的視覺衝擊可作為快節奏影片之間的動態過場。",
+        "adaptation": "截取其中 0.5 秒作為硬切轉場點，搭配重低音音效。"
+      }
+    ],
+    "videoPromptEn": "A fast-paced music video sequence in a vibrant underground nightclub, featuring diverse people dancing energetically under intense purple and cyan neon lighting. The camera captures medium shots of smiling individuals raising their hands amidst glowing fluorescent graffiti art on the walls. High contrast, saturated neon colors including magenta #ff007f and electric blue #00ffff, snappy cuts on beat, energetic and dynamic atmosphere. 5 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "快節奏的地下夜店音樂影片片段，多位不同背景的人在強烈的紫色與青色霓虹燈光下充滿活力地跳舞。鏡頭捕捉了微笑的人們在牆上發光的螢光塗鴉藝術中舉起雙手的半身鏡頭。高對比度、飽和的霓虹色彩（包含洋紅色 #ff007f 與電光藍 #00ffff），隨節拍俐落切換，充滿活力與動感氛圍。時長 5 秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-24",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "快節奏剪輯",
+      "節目片頭",
+      "光效"
+    ],
+    "gif": null,
+    "durationSec": 1.25,
+    "media": "image",
+    "image": "20261224-7613a942.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=PhMlpnCnYEw",
+    "videoUrl": "https://www.youtube.com/watch?v=PhMlpnCnYEw",
+    "segmentUrl": "https://www.youtube.com/watch?v=PhMlpnCnYEw&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 1.2,
+      "reason": "這段包含了從人群熱舞到霓虹塗鴉室內的典型快切轉場，完整展現了整支影片的色彩美學與剪輯節奏。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261224-6c5d0f59",
+    "title": "Half Baked",
+    "url": "https://www.youtube.com/watch?v=wS9fa3cT_TE",
+    "site": "YouTube",
+    "author": "Animade",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "粉紅背景上黏土麵團變形長出手腳的可愛角色動畫",
+    "summary": "一個由膨發麵團造型組成的卡通角色從扁平餅乾狀態展開手腳並行走，動作帶有黏土定格動畫的逗趣感。",
+    "bestFor": "最適合用於需要幽默感與獨特材質感的產品開場或社群短影音角色動畫。",
+    "avoid": "嚴肅專業的金融或企業形象宣傳不適合此風格。",
+    "style": [
+      "character_illustration",
+      "3D",
+      "stop-motion claymation",
+      "cute",
+      "minimalist pastel"
+    ],
+    "tags": [
+      "character-animation",
+      "claymation",
+      "stop-motion",
+      "cute",
+      "3d-character",
+      "dough",
+      "whimsical",
+      "pastel"
+    ],
+    "palette": [
+      {
+        "hex": "#f5c4b8",
+        "role": "background"
+      },
+      {
+        "hex": "#d4a373",
+        "role": "primary"
+      },
+      {
+        "hex": "#2b2b2b",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s to 1.5s",
+        "curve": "exponential out",
+        "evidence": "1.5s transformation happens abruptly with a bouncy overshoot, fitting expo-out."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "flat dough sitting on surface"
+      },
+      {
+        "t": 1.5,
+        "event": "limbs pop out suddenly"
+      },
+      {
+        "t": 3.0,
+        "event": "character stands fully formed"
+      }
+    ],
+    "ae": {
+      "approach": "Simulated stop-motion using puppet pin and shape layers with posterize time effect at 12fps.",
+      "plugins": [
+        "Puppet Tool"
+      ],
+      "nativeAlternative": "Use native puppet position pins and manual keyframing with stepped interpolation."
+    },
+    "three": {
+      "approach": "Loaded 3D glTF dough character model animated with skinned mesh bones and displacement shaders for organic squishiness.",
+      "keyApis": [
+        "SkinnedMesh",
+        "AnimationMixer",
+        "MeshStandardMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "3 秒內完成角色生長與變形，長度剛好當作開場吸睛橋段。",
+        "adaptation": "改為 9:16 比例，將角色縮小置中，主色換成產品代表色。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 5,
+        "why": "逗趣可愛的黏土材質與快節奏變形極易抓住觀眾目光。",
+        "adaptation": "裁切為直式，加入品牌 Logo 浮水印於右上角。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "獨特的材質與生動的動態適合建立輕鬆幽默的影片調性。",
+        "adaptation": "在結尾處加入頻道標題文字浮現動畫。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "趣味互動視覺，但需要轉為 WebGL 即時渲染格式。",
+        "adaptation": "使用 Three.js 載入模型並設定滑鼠游標靠近時觸發變形。"
+      }
+    ],
+    "videoPromptEn": "A static wide shot of a cute 3D claymation character made of soft tan dough, transforming and popping out arms and legs on a minimalist solid pastel pink background, hex #f5c4b8, with smooth organic squish and snappy ease-out motion, charming and whimsical style, 3 seconds duration, 16:9 aspect ratio.",
+    "videoPromptZh": "固定全景鏡頭，畫面中央是一個由柔軟棕色麵團組成的可愛 3D 黏土動畫角色，在簡約的純色粉紅背景（HEX #f5c4b8）上變形並長出手腳，具備流暢的有機擠壓感與彈性緩動，風格迷人且充滿童趣，時長 3 秒，16:9 比例。",
+    "analyzedDate": "2026-12-24",
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "subcategories": [
+      "角色動作",
+      "3D動畫",
+      "手繪風"
+    ],
+    "gif": null,
+    "durationSec": 3.0,
+    "media": "image",
+    "image": "20261224-6c5d0f59.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=wS9fa3cT_TE",
+    "videoUrl": "https://www.youtube.com/watch?v=wS9fa3cT_TE",
+    "segmentUrl": "https://www.youtube.com/watch?v=wS9fa3cT_TE&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 3.0,
+      "reason": "完整呈現麵團從靜止狀態到彈開長出手腳的精華變形過程。"
+    },
+    "channel": "Animade",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261224-46f2f038",
+    "title": "GOLDEN WOLF REEL 2025",
+    "url": "https://www.youtube.com/watch?v=RgJQkPBiWlg",
+    "site": "YouTube",
+    "author": "Golden Wolf",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "真人舞蹈與霓虹塗鴉交織的快節奏混合媒材視覺。",
+    "summary": "充滿迷幻太空感與街頭塗鴉風格的快節奏混合媒材動態影像，結合實拍真人跳舞、三維物件與2D動態圖形高速切換，伴隨霓虹光效與殘影效果。",
+    "bestFor": "最適合用於需要極強視覺衝擊與潮流感的快節奏音樂影片、品牌片頭與社群短影音。",
+    "avoid": "節奏極快且資訊量過大，不適合需要長時間穩定傳遞資訊的教學影片或企業簡報。",
+    "style": [
+      "mixed-media",
+      "cyberpunk",
+      "psychedelic",
+      "2.5D",
+      "streetwear",
+      "neon",
+      "retro-futuristic"
+    ],
+    "tags": [
+      "mixed-media",
+      "cyberpunk",
+      "fast-cuts",
+      "neon",
+      "rotoscope",
+      "streetwear",
+      "glitch",
+      "dance",
+      "psychedelic",
+      "motion-collage"
+    ],
+    "palette": [
+      {
+        "hex": "#00FF66",
+        "role": "primary"
+      },
+      {
+        "hex": "#FF3366",
+        "role": "accent"
+      },
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "text"
+      },
+      {
+        "hex": "#9900FF",
+        "role": "secondary"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "1.25s - 1.75s",
+        "curve": "exponential-out",
+        "evidence": "Rapid character motion decelerating sharply into static dance poses, matching an expo-out velocity profile."
+      },
+      {
+        "segment": "2.25s - 3.0s",
+        "curve": "linear",
+        "evidence": "Fast-paced montage cuts maintain a constant high-speed temporal pacing without acceleration curves."
+      }
+    ],
+    "beats": [
+      {
+        "t": 1.25,
+        "event": "Live action dancer enters with camera cut"
+      },
+      {
+        "t": 1.75,
+        "event": "Transition to neon background environment"
+      },
+      {
+        "t": 2.25,
+        "event": "Group of dancers multiplies and moves"
+      },
+      {
+        "t": 3.0,
+        "event": "Flash transition to next scene"
+      }
+    ],
+    "ae": {
+      "approach": "Using adjustment layers with CC Glitch and Glow effects, track matte rotoscoping for live action cutouts, and time-displacement trails.",
+      "plugins": [
+        "Sapphire",
+        "RSMB",
+        "Deep Glow"
+      ],
+      "nativeAlternative": "Using native Glow, Fractal Noise for displacement, Echo effect for motion trails, and manual rotoscoping."
+    },
+    "three": {
+      "approach": "Rendering sci-fi particle tunnels and glowing neon rings with post-processing bloom shaders.",
+      "keyApis": [
+        "WebGLRenderer",
+        "EffectComposer",
+        "UnrealBloomPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 秒內的快節奏視覺衝擊與強烈的色彩對比，非常適合作為音樂或潮流影片的高能量片頭。",
+        "adaptation": "改為 16:9 比例，將最後一幕替換為品牌標誌，並縮短至 3 秒內完成收束。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 5,
+        "why": "高頻率的剪接與動態能有效抓住觀眾在短影音平台前幾秒的注意力。",
+        "adaptation": "改為 9:16 豎屏比例，主體置中放大，加快節奏至每 1 秒切換一個畫面。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "強烈的視覺風格與潮流感適合服飾、鞋款或潮流飲品的形象廣告。",
+        "adaptation": "在畫面中加入產品特寫鏡頭，並在結尾保留 2 秒的產品靜止定格與標語。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 3,
+        "why": "利用閃白與快速疊印的手法，適合作為快節奏影片中的風格化轉場。",
+        "adaptation": "截取其中 1 秒的閃白與殘影特效，作為兩個場景之間的銜接橋段。"
+      }
+    ],
+    "videoPromptEn": "Fast-paced mixed media motion graphics, dynamic rapid-fire cuts of street dancers wearing neon glowing outfits, psychedelic space aesthetic, glowing neon green and hot pink neon rings expanding, halftone patterns, chromatic aberration, glitch effects, energetic and explosive motion, 4 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "快節奏混合媒材動態影像，穿著霓虹發光服飾的街頭舞者快速切換畫面，迷幻太空美學，發光的螢光綠與桃紅色霓虹環向外擴散，網點圖案，色散，故障效果，充滿活力與爆發力的動態，4秒，16:9畫面比例。",
+    "analyzedDate": "2026-12-24",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "節目片頭",
+      "快節奏剪輯",
+      "混合媒材",
+      "光效"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261224-46f2f038.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=RgJQkPBiWlg",
+    "videoUrl": "https://www.youtube.com/watch?v=RgJQkPBiWlg",
+    "segmentUrl": "https://www.youtube.com/watch?v=RgJQkPBiWlg&t=1s",
+    "segment": {
+      "start": 1.2,
+      "end": 3.0,
+      "reason": "這段集成了真人轉描、霓虹動態背景與快速蒙太奇剪接，最能代表整部作品的混合媒材與賽博龐克風格。"
+    },
+    "channel": "Golden Wolf",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261224-3e5b23d0",
+    "title": "Tendril Studio | Beauty and Science Reel",
+    "url": "https://www.youtube.com/watch?v=bdsJeK22w4w",
+    "site": "YouTube",
+    "author": "Tendril Studio",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "微觀流體與冰晶聚合的高端質感 3D 動態",
+    "summary": "展示微觀結構的流體與結晶，從粉末聚合、冰晶生長到液滴融合，呈現高質感的光影與有機動態。",
+    "bestFor": "適合高端美妝、科技產品的高質感形象片頭與 Logo 演繹。",
+    "avoid": "節奏偏慢且抽象，不適合資訊量大或需要快速傳遞明確訊息的教學與促銷廣告。",
+    "style": [
+      "3D",
+      "Liquid / Organic",
+      "極簡風格",
+      "材質光影",
+      "液體流動",
+      "科技感"
+    ],
+    "tags": [
+      "3d-animation",
+      "liquid-simulation",
+      "macro-lens",
+      "organic-motion",
+      "product-reveal",
+      "high-end",
+      "minimalist",
+      "fluid-dynamics"
+    ],
+    "palette": [
+      {
+        "hex": "#FFFFFF",
+        "role": "primary"
+      },
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#C5D1D9",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "10.0s - 11.5s",
+        "curve": "exponential-out",
+        "evidence": "Droplets decelerate smoothly as they approach the center and merge, matching a standard expo-out deceleration curve."
+      }
+    ],
+    "beats": [
+      {
+        "t": 10.0,
+        "event": "Crystal formation and droplet collision"
+      },
+      {
+        "t": 11.5,
+        "event": "Brand logo reveal centered in the frame"
+      },
+      {
+        "t": 13.0,
+        "event": "Liquid surface stabilizing"
+      }
+    ],
+    "ae": {
+      "approach": "Composite 3D render passes, add glow and chromatic aberration effects, and time-remapping for smooth speed ramps.",
+      "plugins": [
+        "Trapcode Particular",
+        "Optical Flares"
+      ],
+      "nativeAlternative": "Use native Fractal Noise, Glow effect, and CC Glass for pseudo-3D liquid distortion."
+    },
+    "three": {
+      "approach": "Simulate instanced meshes with custom vertex shaders to mimic organic growth and fluid surface tension.",
+      "keyApis": [
+        "WebGLRenderer",
+        "ShaderMaterial",
+        "InstancedMesh"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 5,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "3.5 秒內完成材質聚合與收束，長度與微觀質感極適合美妝或科技產品的高端形象展示。",
+        "adaptation": "改 16:9 或 9:16，將中心標誌替換為產品 3D 模型；主色換成品牌識別色。"
+      },
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 5,
+        "why": "畫面最後自然聚合並浮現標誌，結構緊湊且視覺張力強。",
+        "adaptation": "截取最後 3 秒的聚合段落，中央置入向量轉化的 logo 3D 模型。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "流體與結晶的高級質感能在一開場吸引注意力，建立高水準的視覺基調。",
+        "adaptation": "將時長擴充至 6-8 秒，前後加入流體轉場連接正片內容。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "微觀有機動態適合作為網站背景迴圈，但需要轉為輕量化的 WebGL 或 Lottie 格式。",
+        "adaptation": "簡化 3D 粒子數量與材質貼圖，透過 Three.js 即時渲染呈現。"
+      }
+    ],
+    "videoPromptEn": "Macro lens close-up shot, 16:9 aspect ratio, 5 seconds duration. Smooth organic motion featuring white liquid droplets and crystalline particles fusing together toward the center with a snappy ease-out easing. Photorealistic 3D render style with glossy metallic textures, shallow depth of field, and volumetric lighting. Color palette consists of pristine white (#FFFFFF), deep black (#000000), and icy silver accent (#C5D1D9). High-end commercial aesthetic.",
+    "videoPromptZh": "微觀鏡頭特寫，16:9 畫面比例，時長 5 秒。流暢的有機動態，白色液態水滴與結晶粒子向中心聚合，帶有俐落的彈性緩動。寫實 3D 渲染風格，具備光澤金屬質感、淺景深與體積光。色彩包含純白 (#FFFFFF)、深黑 (#000000) 與冰銀色 (#C5D1D9)。高端商業質感。",
+    "analyzedDate": "2026-12-24",
+    "category": "logo_reveal",
+    "categoryName": "Logo 演繹",
+    "subcategories": [
+      "材質光影",
+      "品牌 logo 動畫",
+      "液體流動",
+      "3D動畫"
+    ],
+    "gif": null,
+    "durationSec": 5.0,
+    "media": "image",
+    "image": "20261224-3e5b23d0.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=bdsJeK22w4w",
+    "videoUrl": "https://www.youtube.com/watch?v=bdsJeK22w4w",
+    "segmentUrl": "https://www.youtube.com/watch?v=bdsJeK22w4w&t=10s",
+    "segment": {
+      "start": 10.0,
+      "end": 15.0,
+      "reason": "這段完整展示了冰晶凝聚與液滴融合的核心視覺，材質細節與聚合動態最具代表性。"
+    },
+    "channel": "Tendril Studio",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261223-b25e5934",
     "title": "Dunkin'® MUNCHKINS® Holiday Campaign",
     "url": "https://www.youtube.com/watch?v=dnXR0YFyR_E",
@@ -3063,8 +3792,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": null,
+    "canvasTitle": null
   },
   {
     "id": "20261217-a0096cde",
@@ -3209,8 +3938,8 @@
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": null,
+    "canvasTitle": null
   },
   {
     "id": "20261217-38a1cb30",
@@ -3350,8 +4079,8 @@
     },
     "channel": "Cub Studio",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": null,
+    "canvasTitle": null
   },
   {
     "id": "20261217-369b269c",
@@ -3487,8 +4216,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": null,
+    "canvasTitle": null
   },
   {
     "id": "20261217-11078c96",
@@ -3637,8 +4366,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": null,
+    "canvasTitle": null
   },
   {
     "id": "20261216-e753fd1d",
