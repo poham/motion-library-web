@@ -1,5 +1,5 @@
 {
-  "total": 148,
+  "total": 152,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -107,7 +107,7 @@
       "key": "logo_reveal",
       "name": "Logo 演繹",
       "nameEn": "Logo Reveal",
-      "count": 15,
+      "count": 16,
       "subcategories": [
         {
           "name": "形狀變形",
@@ -115,7 +115,7 @@
         },
         {
           "name": "品牌 logo 動畫",
-          "count": 9
+          "count": 10
         },
         {
           "name": "圖形聚合",
@@ -123,11 +123,15 @@
         },
         {
           "name": "節目片頭",
-          "count": 5
+          "count": 6
         },
         {
           "name": "材質光影",
           "count": 5
+        },
+        {
+          "name": "快節奏剪輯",
+          "count": 3
         },
         {
           "name": "字卡排版",
@@ -135,10 +139,6 @@
         },
         {
           "name": "3D 翻轉",
-          "count": 2
-        },
-        {
-          "name": "快節奏剪輯",
           "count": 2
         },
         {
@@ -184,6 +184,10 @@
         {
           "name": "液體流動",
           "count": 1
+        },
+        {
+          "name": "光效",
+          "count": 1
         }
       ]
     },
@@ -215,14 +219,18 @@
       "key": "ui_animation",
       "name": "UI / 介面動畫",
       "nameEn": "UI Animation",
-      "count": 3,
+      "count": 4,
       "subcategories": [
         {
           "name": "網頁 hero 動畫",
-          "count": 3
+          "count": 4
         },
         {
           "name": "微互動",
+          "count": 2
+        },
+        {
+          "name": "產品介紹",
           "count": 2
         },
         {
@@ -250,7 +258,7 @@
           "count": 1
         },
         {
-          "name": "產品介紹",
+          "name": "極簡風格",
           "count": 1
         }
       ]
@@ -299,11 +307,11 @@
       "key": "geometric_abstract",
       "name": "幾何抽象",
       "nameEn": "Geometric / Abstract",
-      "count": 18,
+      "count": 19,
       "subcategories": [
         {
           "name": "形狀變形",
-          "count": 10
+          "count": 11
         },
         {
           "name": "線條動畫",
@@ -315,11 +323,11 @@
         },
         {
           "name": "幾何形狀",
-          "count": 5
+          "count": 6
         },
         {
           "name": "材質光影",
-          "count": 4
+          "count": 5
         },
         {
           "name": "迴圈動畫",
@@ -392,6 +400,10 @@
         {
           "name": "對稱設計",
           "count": 1
+        },
+        {
+          "name": "向量動畫",
+          "count": 1
         }
       ]
     },
@@ -447,11 +459,11 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 44,
+      "count": 45,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 35
+          "count": 36
         },
         {
           "name": "鏡頭運動",
@@ -467,7 +479,7 @@
         },
         {
           "name": "產品介紹",
-          "count": 11
+          "count": 12
         },
         {
           "name": "形狀變形",
@@ -559,6 +571,10 @@
         },
         {
           "name": "幾何形狀",
+          "count": 1
+        },
+        {
+          "name": "極簡風格",
           "count": 1
         }
       ]
