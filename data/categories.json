@@ -1,5 +1,5 @@
 {
-  "total": 152,
+  "total": 157,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -107,15 +107,15 @@
       "key": "logo_reveal",
       "name": "Logo 演繹",
       "nameEn": "Logo Reveal",
-      "count": 16,
+      "count": 17,
       "subcategories": [
         {
           "name": "形狀變形",
-          "count": 11
+          "count": 12
         },
         {
           "name": "品牌 logo 動畫",
-          "count": 10
+          "count": 11
         },
         {
           "name": "圖形聚合",
@@ -123,7 +123,7 @@
         },
         {
           "name": "節目片頭",
-          "count": 6
+          "count": 7
         },
         {
           "name": "材質光影",
@@ -187,6 +187,10 @@
         },
         {
           "name": "光效",
+          "count": 1
+        },
+        {
+          "name": "線條動畫",
           "count": 1
         }
       ]
@@ -459,11 +463,11 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 45,
+      "count": 47,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 36
+          "count": 37
         },
         {
           "name": "鏡頭運動",
@@ -471,7 +475,7 @@
         },
         {
           "name": "3D動畫",
-          "count": 15
+          "count": 17
         },
         {
           "name": "產品展示",
@@ -479,11 +483,11 @@
         },
         {
           "name": "產品介紹",
-          "count": 12
+          "count": 13
         },
         {
           "name": "形狀變形",
-          "count": 8
+          "count": 9
         },
         {
           "name": "科技感",
@@ -499,7 +503,7 @@
         },
         {
           "name": "角色動作",
-          "count": 5
+          "count": 6
         },
         {
           "name": "圖形聚合",
@@ -507,6 +511,10 @@
         },
         {
           "name": "線條動畫",
+          "count": 3
+        },
+        {
+          "name": "極簡風格",
           "count": 3
         },
         {
@@ -571,10 +579,6 @@
         },
         {
           "name": "幾何形狀",
-          "count": 1
-        },
-        {
-          "name": "極簡風格",
           "count": 1
         }
       ]
@@ -675,15 +679,15 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 28,
+      "count": 30,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 27
+          "count": 28
         },
         {
           "name": "快節奏剪輯",
-          "count": 12
+          "count": 14
         },
         {
           "name": "鏡頭運動",
@@ -706,15 +710,23 @@
           "count": 4
         },
         {
+          "name": "手繪風",
+          "count": 4
+        },
+        {
+          "name": "混合媒材",
+          "count": 4
+        },
+        {
           "name": "動態拼貼",
           "count": 4
         },
         {
-          "name": "手繪風",
-          "count": 3
+          "name": "科技感",
+          "count": 4
         },
         {
-          "name": "混合媒材",
+          "name": "故障風",
           "count": 3
         },
         {
@@ -722,19 +734,15 @@
           "count": 3
         },
         {
-          "name": "科技感",
-          "count": 3
-        },
-        {
           "name": "遮罩轉場",
           "count": 2
         },
         {
-          "name": "故障風",
+          "name": "扁平圖形",
           "count": 2
         },
         {
-          "name": "扁平圖形",
+          "name": "形變轉場",
           "count": 2
         },
         {
@@ -751,10 +759,6 @@
         },
         {
           "name": "圖形聚合",
-          "count": 1
-        },
-        {
-          "name": "形變轉場",
           "count": 1
         },
         {

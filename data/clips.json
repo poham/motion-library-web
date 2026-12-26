@@ -1,5 +1,769 @@
 [
   {
+    "id": "20261226-fa731b8f",
+    "title": "Wrexham AFC Logo Rebrand",
+    "url": "https://www.youtube.com/watch?v=fNDsMf8eqes",
+    "site": "YouTube",
+    "author": "Cub Studio",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "地球縮放切入與紅綠帶狀線條旋轉交織的品牌片頭。",
+    "summary": "這是一段以足球俱樂部視覺元素為核心的動態視覺，從地球地圖縮放切入，紅色與綠色帶狀線條旋轉交織，帶出球員剪影踢球與標誌徽章重組的動態過程。",
+    "bestFor": "最適合用於運動賽事或品牌形象的動態片頭與標誌演繹。",
+    "avoid": "不適合節奏緩慢、需要詳細資訊說明的長篇教學或企業簡報。",
+    "style": [
+      "logo_reveal",
+      "intro_outro",
+      "2.5D",
+      "flat-vector",
+      "bold",
+      "sporty"
+    ],
+    "tags": [
+      "logo-reveal",
+      "sports-intro",
+      "vector-animation",
+      "ribbon-effect",
+      "dynamic-motion",
+      "football-theme",
+      "brand-identity",
+      "smooth-transitions"
+    ],
+    "palette": [
+      {
+        "hex": "#D32F2F",
+        "role": "primary"
+      },
+      {
+        "hex": "#388E3C",
+        "role": "secondary"
+      },
+      {
+        "hex": "#212121",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "accent"
+      },
+      {
+        "hex": "#FFA000",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0s-3s",
+        "curve": "ease-out",
+        "evidence": "Motion starts with high velocity and gradually decelerates as elements settle into position, matching a standard ease-out curve."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0,
+        "event": "Globe zooms in to regional map"
+      },
+      {
+        "t": 3,
+        "event": "Ribbons swirl and form spiral paths"
+      },
+      {
+        "t": 5,
+        "event": "Stadium background reveals with floating particles"
+      }
+    ],
+    "ae": {
+      "approach": "Use shape layers with trim paths for ribbon animations, pre-composed with camera moves and 3D layers for depth.",
+      "plugins": [
+        "Trapcode Particular"
+      ],
+      "nativeAlternative": "Use AE particle world or duplicated shape layer particles with expression-driven offsets."
+    },
+    "three": {
+      "approach": "Construct ribbon geometries using TubeGeometry with custom vertex shaders to simulate swirling paths, rendering textured planes for silhouettes.",
+      "keyApis": [
+        "THREE.TubeGeometry",
+        "THREE.ShaderMaterial",
+        "THREE.AnimationMixer"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "7 秒內完成元素聚合與品牌收束，長度和節奏極適合當作頻道或節目片頭。",
+        "adaptation": "可調整長度至 5 秒，將中央標誌替換為自有品牌 logo，主色改為企業代表色。"
+      },
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 5,
+        "why": "結尾乾淨俐落且具有強烈的視覺凝聚力，完美突顯品牌徽章。",
+        "adaptation": "保留收尾的標誌與動畫曲線，替換為單色系背景與相應的企業識別標誌。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "節奏明快且色彩對比強烈，能在動態牆第一秒抓住觀眾目光。",
+        "adaptation": "改為 9:16 直式比例，將所有中央視覺元素向下集中於畫面中段。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 3,
+        "why": "動態流暢且視覺張力強，但需要將足球主題改為產品相關元素。",
+        "adaptation": "將球員與地圖元素替換為產品 3D 模型或功能特點圖示，保留帶狀線條的引導動態。"
+      }
+    ],
+    "videoPromptEn": "A dynamic 7-second 16:9 motion graphic intro featuring swirling red and green ribbon lines on a dark background, transitioning into a bold sports crest reveal with smooth snappy easing, vibrant red hex #D32F2F and green hex #388E3C color palette, clean vector style, professional studio lighting.",
+    "videoPromptZh": "一段動態十足的 7 秒 16:9 動態視覺片頭，背景為深色，紅與綠色帶狀線條在空中旋轉交織，帶有俐落流暢的緩動效果，搭配鮮明的紅色 #D32F2F 與綠色 #388E3C 配色，呈現乾淨的向量風格與專業的攝影棚光影。",
+    "analyzedDate": "2026-12-26",
+    "category": "logo_reveal",
+    "categoryName": "Logo 演繹",
+    "subcategories": [
+      "品牌 logo 動畫",
+      "節目片頭",
+      "線條動畫",
+      "形狀變形"
+    ],
+    "gif": null,
+    "durationSec": 7,
+    "media": "image",
+    "image": "20261226-fa731b8f.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=fNDsMf8eqes",
+    "videoUrl": "https://www.youtube.com/watch?v=fNDsMf8eqes",
+    "segmentUrl": "https://www.youtube.com/watch?v=fNDsMf8eqes&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 7.0,
+      "reason": "此段完整呈現了從地圖縮放、帶狀線條旋轉交織到標誌聚合的核心動態視覺風格。"
+    },
+    "channel": "Cub Studio",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261226-d4d5fe41",
+    "title": "Bees",
+    "url": "https://www.youtube.com/watch?v=CDrmueHxGMA",
+    "site": "YouTube",
+    "author": "Animade",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "可愛 3D 蜜蜂與蜂巢組裝成形的流暢趣味動畫。",
+    "summary": "可愛的 3D 蜜蜂與蜂巢圖形在黃色背景上進行了一系列流暢的變形與組裝動畫，展現彈性與有機的動態美感。",
+    "bestFor": "最適合用於需要展現趣味、可愛與流暢 3D 動態的產品介紹或品牌形象短片。",
+    "avoid": "風格過於童趣柔軟，不適合嚴肅的金融、科技或企業形象宣傳。",
+    "style": [
+      "3D",
+      "Geometric / Abstract",
+      "minimalist",
+      "cute",
+      "claymation-style"
+    ],
+    "tags": [
+      "3d-animation",
+      "cute-character",
+      "honeycomb",
+      "organic-motion",
+      "bouncy-easing",
+      "minimalist-3d",
+      "product-intro",
+      "pastel-aesthetic"
+    ],
+    "palette": [
+      {
+        "hex": "#FDE24F",
+        "role": "background"
+      },
+      {
+        "hex": "#F4B034",
+        "role": "primary"
+      },
+      {
+        "hex": "#D17A12",
+        "role": "accent"
+      },
+      {
+        "hex": "#2C2C2C",
+        "role": "details"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s - 0.5s",
+        "curve": "ease-out-back",
+        "evidence": "Objects arrive at their target position and slightly overshoot before bouncing back, characteristic of a springy back ease."
+      }
+    ],
+    "beats": [
+      {
+        "t": 41.0,
+        "event": "Bees connect and form a winding honeycomb tower"
+      },
+      {
+        "t": 43.5,
+        "event": "Structure settles into place with a bouncy overshoot"
+      }
+    ],
+    "ae": {
+      "approach": "Simulated in 3D software; in AE, this would require extensive pre-rendered 3D assets or shape layer extrusion with manual keyframing and expressions for secondary bounce.",
+      "plugins": [
+        "Element 3D",
+        "Trapcode Suite"
+      ],
+      "nativeAlternative": "Use Cinema 4D Lite included with After Effects to model and animate the 3D shapes, then import as a composition."
+    },
+    "three": {
+      "approach": "Load GLTF 3D models of bees and honeycombs into a Three.js scene, using GSAP to drive morph animations and spring physics for the bouncy landing.",
+      "keyApis": [
+        "THREE.WebGLRenderer",
+        "THREE.AnimationMixer",
+        "gsap.to()"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "可愛的 3D 風格與流暢的組裝過程能在 8 秒內抓住觀眾目光，非常適合用於展現產品特色。",
+        "adaptation": "改為 9:16 比例，將蜂巢與蜜蜂元素縮小置於畫面中段，主色調替換為品牌標準色。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "動態節奏明快且具備強烈的視覺識別性，長度適中，適合作為頻道或主題短片的開場。",
+        "adaptation": "縮短至 5 秒內，並在結尾處加入品牌 Logo 浮現的動畫。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "溫暖的色調與俏皮的微互動感能提升網頁視覺吸引力，適合置於首屏區域。",
+        "adaptation": "使用 Three.js 實作，將動畫改為支援滑鼠互動觸發，並降低檔案大小。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "畫面豐富且吸睛，視覺風格討喜，在無聲或有聲情況下都能有效留住滑動用戶。",
+        "adaptation": "裁切成 9:16 直式畫面，並加入動態文字字幕說明。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 3,
+        "why": "趣味性高的過場或重點強調動畫，能有效活絡簡報氣氛。",
+        "adaptation": "轉存為透明背景的 WebM 格式，嵌入簡報軟體中作為裝飾動態圖示。"
+      }
+    ],
+    "videoPromptEn": "An 8-second 3D animation in 16:9 aspect ratio. A cute yellow and black striped 3D cartoon bee flies and interacts with interlocking honeycomb structures that playfully assemble and morph. Smooth snappy ease-out motion with bouncy overshoots. Minimalist aesthetic with soft studio lighting. Pastel yellow background hex #FDE24F, vibrant yellow hex #F4B034, warm amber honey hex #D17A12. Clean clay-like material textures, smooth camera angles.",
+    "videoPromptZh": "一段 8 秒的 16:9 3D 動畫。一隻可愛的黃黑相間 3D 卡通蜜蜂在飛翔，並與不斷組合變形的蜂巢結構互動。動作流暢且帶有彈性回彈的緩動效果。極簡美學搭配柔和的攝影棚光線。背景為粉嫩黃色 #FDE24F，主體為鮮黃色 #F4B034，蜂蜜為琥珀色 #D17A12。乾淨的黏土質感材質，流暢的鏡頭視角。",
+    "analyzedDate": "2026-12-26",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "形狀變形",
+      "角色動作",
+      "極簡風格"
+    ],
+    "gif": null,
+    "durationSec": 8.0,
+    "media": "image",
+    "image": "20261226-d4d5fe41.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=CDrmueHxGMA",
+    "videoUrl": "https://www.youtube.com/watch?v=CDrmueHxGMA",
+    "segmentUrl": "https://www.youtube.com/watch?v=CDrmueHxGMA&t=41s",
+    "segment": {
+      "start": 41.0,
+      "end": 49.0,
+      "reason": "這段完整展現了蜜蜂引導蜂巢結構組裝、變形與彈性回彈的核心動態技巧，最具代表性。"
+    },
+    "channel": "Animade",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261226-8505f1ab",
+    "title": "Figure 03 | R&D Reel",
+    "url": "https://www.youtube.com/watch?v=U2s417au_D8",
+    "site": "YouTube",
+    "author": "Tendril Studio",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "高科技機器人頭盔與織物材質的微距 3D 運鏡展示",
+    "summary": "全黑背景與陰影襯托下，高科技機器人頭盔與織物材質細節透過流暢的軌道鏡頭運鏡展示，展現俐落的機械美學。",
+    "bestFor": "最適合用於高端科技產品的 3D 材質與外型細節展示動畫。",
+    "avoid": "風格冷冽且步調緩慢，不適合溫馨、活潑或需要快速傳達大量促銷資訊的廣告。",
+    "style": [
+      "3d",
+      "3D",
+      "極簡風格",
+      "科技感",
+      "材質光影"
+    ],
+    "tags": [
+      "3d-animation",
+      "product-showcase",
+      "sci-fi",
+      "minimalist",
+      "macro-shot",
+      "mechanical",
+      "industrial-design",
+      "monochrome"
+    ],
+    "palette": [
+      {
+        "hex": "#111111",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "primary"
+      },
+      {
+        "hex": "#888888",
+        "role": "secondary"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0s - 7s",
+        "curve": "smooth-step",
+        "evidence": "Camera movements start and stop with gradual acceleration and deceleration, consistent with smooth ease-in-out curves."
+      }
+    ],
+    "beats": [
+      {
+        "t": 2,
+        "event": "Camera pushes in sharply to the helmet visor"
+      },
+      {
+        "t": 7,
+        "event": "Transition to macro view of woven fibers"
+      }
+    ],
+    "ae": {
+      "approach": "Compositing 3D render passes, adding camera blur, glow effects on visor highlights, and final color grading.",
+      "plugins": [
+        "Optical Flares",
+        "Sapphire Blur"
+      ],
+      "nativeAlternative": "Using built-in Camera Lens Blur and Glow effects with adjustment layers."
+    },
+    "three": {
+      "approach": "Rendering 3D GLTF robot asset using Three.js WebGLRenderer with OrbitControls and custom PBR shaders for metallic and fabric textures.",
+      "keyApis": [
+        "WebGLRenderer",
+        "GLTFLoader",
+        "MeshStandardMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "產品介紹",
+        "fit": 5,
+        "why": "7 秒內透過特寫與滑動鏡頭完美展示高科技產品的材質與外型，節奏緊湊且質感極高。",
+        "adaptation": "改為您公司的產品 3D 模型，維持黑白或高對比色調，調整特寫鏡頭角度以突顯核心賣點。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "神祕冷冽的工業風格與流暢運鏡，適合作為科技或未來感主題影片的開場。",
+        "adaptation": "縮短至 5 秒內，並在鏡頭拉開時加入品牌標誌與片名。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "高對比的黑白視覺與精緻的 3D 材質細節，能在網頁首屏瞬間抓住使用者眼球。",
+        "adaptation": "輸出為透明背景 WebM 或整合至 Three.js 即時渲染，將時長改為無限迴圈。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "具有強烈的視覺衝擊力和專業感，適合高端消費電子或概念產品的形象廣告。",
+        "adaptation": "擴充至 15 秒，增加更多角度的特寫與產品功能對應的文字說明。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 2,
+        "why": "單一主題的特寫動畫，若用於科技發表會簡報的轉場或背景視覺相當合適。",
+        "adaptation": "轉為無聲循環播放的 GIF 或 MP4 格式，去除過度复杂的轉場。"
+      }
+    ],
+    "videoPromptEn": "Macro tracking shot of a futuristic robotic helmet and high-tech woven fabric under minimalist studio lighting, monochrome black and white color palette #111111 and #FFFFFF, smooth slow-mo camera panning, high-end industrial design aesthetic, 7 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "極簡攝影棚燈光下，未來感機器人頭盔與高科技編織布料的微距追蹤鏡頭，黑白單色調配色 #111111 與 #FFFFFF，流暢慢動作運鏡，高端工業設計美學，7 秒，16:9 畫面比例。",
+    "analyzedDate": "2026-12-26",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "產品介紹",
+      "材質光影",
+      "極簡風格"
+    ],
+    "gif": null,
+    "durationSec": 7,
+    "media": "image",
+    "image": "20261226-8505f1ab.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=U2s417au_D8",
+    "videoUrl": "https://www.youtube.com/watch?v=U2s417au_D8",
+    "segmentUrl": "https://www.youtube.com/watch?v=U2s417au_D8&t=2s",
+    "segment": {
+      "start": 2.0,
+      "end": 9.0,
+      "reason": "此段落完整呈現機器人頭盔的表面反光、數字標示與精緻織物材質的微距運鏡，最具視覺代表性。"
+    },
+    "channel": "Tendril Studio",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261226-412bc539",
+    "title": "tri BREACHB!!NNY SH!!T HAPPENS. GET COVERED",
+    "url": "https://www.youtube.com/watch?v=fEbKpVtsbjk",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "霓虹賽博朋克風格的兔子角色高速穿梭與故障特效動態。",
+    "summary": "在 00:00 到 00:05 之間，賽博朋克風格的兔子化身在霓虹城市天際線與虛擬賽道中高速穿梭、跳躍與翻滾，伴隨強烈的故障藝術（glitch art）特效與明亮的紫藍霓虹光影。",
+    "bestFor": "最適合用於需要強烈視覺衝擊與科技感的電競、潮流或科技類影片片頭與社群短影音。",
+    "avoid": "風格強烈且節奏極快，不適合溫馨、正式或需要長時間專注內容的企業形象影片。",
+    "style": [
+      "賽博朋克",
+      "動態立體",
+      "2.5D",
+      "cyberpunk",
+      "glitch-art",
+      "neon",
+      "fast-paced"
+    ],
+    "tags": [
+      "cyberpunk",
+      "glitch-art",
+      "neon",
+      "fast-paced",
+      "motion-graphics",
+      "sci-fi",
+      "3d-animation",
+      "vibrant"
+    ],
+    "palette": [
+      {
+        "hex": "#050814",
+        "role": "background"
+      },
+      {
+        "hex": "#9c27b0",
+        "role": "primary"
+      },
+      {
+        "hex": "#00e5ff",
+        "role": "accent"
+      },
+      {
+        "hex": "#ff1744",
+        "role": "highlight"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "text"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s - 1.0s",
+        "curve": "ease-in-out",
+        "evidence": "物件由遠至近的移動速度先快後收，符合高速運動中的自然動態感。"
+      },
+      {
+        "segment": "1.0s - 5.0s",
+        "curve": "snappy ease-out",
+        "evidence": "畫面切換與故障特效在瞬間爆發後迅速穩定，展現強烈的節奏感。"
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "鏡頭切入，兔子在虛擬賽道中高速前進"
+      },
+      {
+        "t": 1.0,
+        "event": "強烈故障特效閃爍，視角瞬間切換"
+      },
+      {
+        "t": 2.0,
+        "event": "兔子躍上高空，背景轉換為城市夜景"
+      },
+      {
+        "t": 3.0,
+        "event": "俯瞰賽博龐克城市建築群"
+      },
+      {
+        "t": 4.0,
+        "event": "兔子特寫鏡頭，耳部與護目鏡發光"
+      }
+    ],
+    "ae": {
+      "approach": "使用多層 3D 圖層與攝影機動畫模擬空間感，疊加 CC Glitch 或 Datamosh 效果製作故障藝術，並用 Glow 特效增強霓虹發光感。",
+      "plugins": [
+        "Sapphire Plugins",
+        "Trapcode Particular",
+        "Deep Glow"
+      ],
+      "nativeAlternative": "使用 AE內建的 Fractal Noise、Displacement Map 搭配 Glow 與 3D 圖層空間運動來模擬故障與透視效果。"
+    },
+    "three": {
+      "approach": "建立 3D 場景，載入賽博朋克城市模型與角色，使用 UnrealBloomPass 處理發光效果，配合客製化 Shader 材質模擬數位故障與掃描線。",
+      "keyApis": [
+        "THREE.WebGLRenderer",
+        "THREE.PerspectiveCamera",
+        "UnrealBloomPass",
+        "ShaderMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 5,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "5 秒內節奏緊湊且視覺張力極高，長度與視覺震撼度非常適合做為科技、電競或潮流頻道的片頭。",
+        "adaptation": "改為 16:9 尺寸，將主體置中，前 2 秒加入標題文字浮現動畫，主色調可依品牌識別調整。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 5,
+        "why": "高對比的霓虹色彩與快節奏動作能在前幾秒內迅速抓住觀眾眼球，適合 TikTok 或 IG Reels。",
+        "adaptation": "裁切為 9:16 直式比例，將角色動作與故障特效置於畫面中央，時長壓縮至 3 秒內。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "強烈的科技感與賽博朋克美學能為科技或潮流網站帶來極佳的第一印象。",
+        "adaptation": "透過 Three.js 轉化為互動式網頁背景，降低粒子數量以優化載入效能。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 3,
+        "why": "利用強烈的故障閃爍效果可以作為動態轉場，但節奏較強烈，需搭配特定風格的影片。",
+        "adaptation": "截取中間 1 秒的故障閃爍畫面作為轉場過渡點，並去除前後過長的場景移動。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "視覺風格強烈，適合潮流服飾、電競硬體或科技產品的快節奏宣傳廣告。",
+        "adaptation": "在畫面中段加入產品特寫鏡頭，配色替換為產品代表色，並縮短整體節奏。"
+      }
+    ],
+    "videoPromptEn": "A fast-paced dynamic tracking shot in a cyberpunk neon city. A sleek rabbit character jumps and flips through glowing neon tracks and futuristic architecture. Intense digital glitch art effects, chromatic aberration, and flickering light beams. Vivid purple (#9c27b0) and cyan (#00e5ff) neon colors against a dark background (#050814). Snappy ease-out motion with high energy and speed. 5 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "一個快節奏的動態追蹤鏡頭，場景為賽博朋克霓虹城市。一隻流線型的兔子角色在發光的霓虹賽道與未來主義建築中跳躍與翻滾。強烈的數位故障藝術效果、色差與閃爍的光束。深色背景（#050814）搭配鮮豔的紫色（#9c27b0）與青色（#00e5ff）霓虹色彩。具有高能量與速度感的急促緩動。5秒，16:9畫面比例。",
+    "analyzedDate": "2026-12-26",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "科技感",
+      "節目片頭",
+      "故障風",
+      "快節奏剪輯"
+    ],
+    "gif": null,
+    "durationSec": 5.0,
+    "media": "image",
+    "image": "20261226-412bc539.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=fEbKpVtsbjk",
+    "videoUrl": "https://www.youtube.com/watch?v=fEbKpVtsbjk",
+    "segmentUrl": "https://www.youtube.com/watch?v=fEbKpVtsbjk&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 5.0,
+      "reason": "這段完整包含了角色高速移動、空間透視變換與核心的故障藝術（glitch）視覺風格，最具代表性。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261226-33c7d090",
+    "title": "Powerpuff Girls Music Video | Cartoon Network | Golden Wolf",
+    "url": "https://www.youtube.com/watch?v=jBircay8Sz8",
+    "site": "YouTube",
+    "author": "Golden Wolf",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "美式漫畫風 2D 英雄飛行與撕紙特效片頭",
+    "summary": "這是一段極具美式復古漫畫風格的 2D 動畫片頭片段。三位主角拖著鮮豔的霓虹色帶軌跡劃過畫面，搭配撕紙效果、高對比半色調網點與快速鏡頭切換，展現強烈爆發力與流行藝術質感。",
+    "bestFor": "適合年輕、潮流、高能量或美式漫畫風格的節目片頭與宣傳廣告。",
+    "avoid": "視覺資訊密度極高且節奏極快，不適合簡約質感、商務簡報或需要清晰閱讀大量文字的情境。",
+    "style": [
+      "pop art",
+      "comic book",
+      "motion collage",
+      "2D animation",
+      "2D",
+      "halftone",
+      "paper tear",
+      "neon glow",
+      "punk rock",
+      "gritty textures"
+    ],
+    "tags": [
+      "pop-art",
+      "2d-animation",
+      "comic-book",
+      "kinetic-energy",
+      "paper-tear",
+      "halftone-texture",
+      "fast-cut",
+      "intro-sequence"
+    ],
+    "palette": [
+      {
+        "hex": "#FF007F",
+        "role": "primary (magenta/pink)"
+      },
+      {
+        "hex": "#00E5FF",
+        "role": "secondary (cyan/blue)"
+      },
+      {
+        "hex": "#76FF03",
+        "role": "accent (bright green)"
+      },
+      {
+        "hex": "#000000",
+        "role": "background / shadow"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "highlight / outline"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "30.0s - 31.5s",
+        "curve": "expo-out",
+        "evidence": "能量線條瞬間爆發噴出後快速減速展開，展現極強爆發力"
+      },
+      {
+        "segment": "34.0s - 39.0s",
+        "curve": "linear / step",
+        "evidence": "快速硬切與紙張撕裂畫面呈階梯狀切換，無平滑緩衝"
+      },
+      {
+        "segment": "40.0s - 41.0s",
+        "curve": "back-out",
+        "evidence": "三位角色衝向畫面中央定格時帶有微幅回彈效果"
+      }
+    ],
+    "beats": [
+      {
+        "t": 30,
+        "event": "Three colored energy beams blast out of circular ports"
+      },
+      {
+        "t": 31.5,
+        "event": "Characters ride trails across screen in dynamic angle"
+      },
+      {
+        "t": 34,
+        "event": "Screen splits into sharp angular slices revealing individual character action shots"
+      },
+      {
+        "t": 40,
+        "event": "Group hero pose inside pulsating concentric heart background"
+      }
+    ],
+    "ae": {
+      "approach": "2D 逐格動畫圖層結合 AE 合成，利用 Track Matte 製作撕紙遮罩，搭配 CC Halftone 與 Posterize Time 營造美式復古漫畫質感。",
+      "plugins": [
+        "Ray Dynamic Texture",
+        "Autokroma FilmImpact"
+      ],
+      "nativeAlternative": "使用 CC Toner、Fractal Noise 與 Wave Warp 模擬紙質紋理與雜訊失真，搭配 Shape Layer 手繪切換邊框。"
+    },
+    "three": {
+      "approach": "使用 Custom Shaders (GLSL) 實現半色調網點 (Halftone Shader) 與 RGB 雜訊效果，搭配 Line2 繪製高飽和色帶軌跡。",
+      "keyApis": [
+        "EffectComposer",
+        "ShaderMaterial",
+        "RenderPass",
+        "UnrealBloomPass"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 5,
+      "ai": 4
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "視覺張力強烈，10 秒內快速吸引目視焦點",
+        "adaptation": "將角色圖層更換為品牌 Logo 或主題人物，保留色帶軌跡與撕紙過場"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "美式流行藝術風格鮮明，適合潮流與年輕化商品",
+        "adaptation": "微調色彩方案至品牌色，並於快切點加入產品重點特寫"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "極快節奏與高飽和彩度能顯著提升留存率",
+        "adaptation": "裁切為 9:16 豎屏，人物與畫面重點置中放大"
+      }
+    ],
+    "videoPromptEn": "Dynamic 2D animation title sequence in pop-art comic book style. Fast-paced camera cuts with three vibrant hero characters soaring across the screen leaving neon pink, cyan, and lime-green energy trails (#FF007F, #00E5FF, #76FF03). High contrast black and white halftone textures, torn paper frame transitions, gritty noise overlay, bold comic action effects, snappy ease-out flight movements. 11 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "美式流行藝術漫畫風格的 2D 動畫片頭。快節奏鏡頭切換，三位鮮豔英雄角色飛越畫面，留下霓虹粉(#FF007F)、電光藍(#00E5FF)與鮮綠(#76FF03)的能量拖尾。高對比黑白半色調網點質感、撕紙邊框轉場、復古顆粒感與強烈漫畫特效。",
+    "analyzedDate": "2026-12-26",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "快節奏剪輯",
+      "手繪風",
+      "形變轉場",
+      "混合媒材"
+    ],
+    "gif": null,
+    "durationSec": 11,
+    "media": "image",
+    "image": "20261226-33c7d090.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=jBircay8Sz8",
+    "videoUrl": "https://www.youtube.com/watch?v=jBircay8Sz8",
+    "segmentUrl": "https://www.youtube.com/watch?v=jBircay8Sz8&t=30s",
+    "segment": {
+      "start": 30.0,
+      "end": 41.0,
+      "reason": "包含極具代表性的美式漫畫拼貼、撕紙轉場、半色調網點與高飽和度霓虹拖尾動態，展現極高能量與俐落節奏。"
+    },
+    "channel": "Golden Wolf",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261225-e6ca417b",
     "title": "Google - Password Manager",
     "url": "https://www.youtube.com/watch?v=366DEXacOAs",
