@@ -132,8 +132,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=gIRO4FzezDM",
     "segmentUrl": "https://www.youtube.com/watch?v=gIRO4FzezDM&t=6s",
     "segment": {
-      "start": 6.0,
-      "end": 13.0,
+      "start": 6,
+      "end": 13,
       "reason": "包含鈎繩拉升、第一人稱俯瞰疾馳與無人機群包圍，最能展現作品的 3D 動態張力與風格。"
     },
     "channel": "Motionographer®",
@@ -196,19 +196,19 @@
     ],
     "beats": [
       {
-        "t": 35.0,
+        "t": 35,
         "event": "Camera pans in and UI card expands"
       },
       {
-        "t": 38.0,
+        "t": 38,
         "event": "Spheres bounce across tracks"
       },
       {
-        "t": 41.0,
+        "t": 41,
         "event": "Task status bars align and stack"
       },
       {
-        "t": 45.0,
+        "t": 45,
         "event": "Ribbon waves vertically"
       }
     ],
@@ -276,7 +276,7 @@
       "幾何形狀"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261227-55d56c74.jpg",
     "referenceOnly": true,
@@ -284,8 +284,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=xOGgbGfRFM0",
     "segmentUrl": "https://www.youtube.com/watch?v=xOGgbGfRFM0&t=35s",
     "segment": {
-      "start": 35.0,
-      "end": 45.0,
+      "start": 35,
+      "end": 45,
       "reason": "這段完整展現了 3D 介面卡片展開、球體滾動與任務清單聚合的精華動態，最具視覺代表性。"
     },
     "channel": "Microsoft Design",
@@ -345,11 +345,11 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Horizontal line slides in from left with word reveal"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Line expands vertically to frame a full sentence"
       },
       {
@@ -361,7 +361,7 @@
         "event": "Quotes scale up sharply to cover the scene"
       },
       {
-        "t": 7.0,
+        "t": 7,
         "event": "Re-emerges from center dot to text strikethrough effect"
       }
     ],
@@ -415,7 +415,7 @@
       "節目片頭"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261227-288ea92d.jpg",
     "referenceOnly": true,
@@ -423,8 +423,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=K6CnXY3kZLA",
     "segmentUrl": "https://www.youtube.com/watch?v=K6CnXY3kZLA&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 10.0,
+      "start": 0,
+      "end": 10,
       "reason": "開頭段落展現了最具代表性的極簡黑白字卡排版、橫條動態伸縮與幾何遮罩節奏。"
     },
     "channel": "Jorge R. Canedo E.",
@@ -482,11 +482,11 @@
     ],
     "beats": [
       {
-        "t": 32.0,
+        "t": 32,
         "event": "Text 'GOOD DESIGN WORKS' slams into frame with zoom transition"
       },
       {
-        "t": 34.0,
+        "t": 34,
         "event": "Color background switches to deep blue with pink typography"
       }
     ],
@@ -554,7 +554,7 @@
     "videoUrl": "https://www.youtube.com/watch?v=FTOoFXNx4wU",
     "segmentUrl": "https://www.youtube.com/watch?v=FTOoFXNx4wU&t=32s",
     "segment": {
-      "start": 32.0,
+      "start": 32,
       "end": 36.5,
       "reason": "這段展示了大字排版與色彩轉換的核心動態風格，具備極高的視覺辨識度與標準的轉場節奏。"
     },
@@ -701,8 +701,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=fNDsMf8eqes",
     "segmentUrl": "https://www.youtube.com/watch?v=fNDsMf8eqes&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 7.0,
+      "start": 0,
+      "end": 7,
       "reason": "此段完整呈現了從地圖縮放、帶狀線條旋轉交織到標誌聚合的核心動態視覺風格。"
     },
     "channel": "Cub Studio",
@@ -765,7 +765,7 @@
     ],
     "beats": [
       {
-        "t": 41.0,
+        "t": 41,
         "event": "Bees connect and form a winding honeycomb tower"
       },
       {
@@ -838,7 +838,7 @@
       "極簡風格"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261226-d4d5fe41.jpg",
     "referenceOnly": true,
@@ -846,8 +846,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=CDrmueHxGMA",
     "segmentUrl": "https://www.youtube.com/watch?v=CDrmueHxGMA&t=41s",
     "segment": {
-      "start": 41.0,
-      "end": 49.0,
+      "start": 41,
+      "end": 49,
       "reason": "這段完整展現了蜜蜂引導蜂巢結構組裝、變形與彈性回彈的核心動態技巧，最具代表性。"
     },
     "channel": "Animade",
@@ -987,8 +987,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=U2s417au_D8",
     "segmentUrl": "https://www.youtube.com/watch?v=U2s417au_D8&t=2s",
     "segment": {
-      "start": 2.0,
-      "end": 9.0,
+      "start": 2,
+      "end": 9,
       "reason": "此段落完整呈現機器人頭盔的表面反光、數字標示與精緻織物材質的微距運鏡，最具視覺代表性。"
     },
     "channel": "Tendril Studio",
@@ -1062,23 +1062,23 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "鏡頭切入，兔子在虛擬賽道中高速前進"
       },
       {
-        "t": 1.0,
+        "t": 1,
         "event": "強烈故障特效閃爍，視角瞬間切換"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "兔子躍上高空，背景轉換為城市夜景"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "俯瞰賽博龐克城市建築群"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "兔子特寫鏡頭，耳部與護目鏡發光"
       }
     ],
@@ -1149,7 +1149,7 @@
       "快節奏剪輯"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261226-412bc539.jpg",
     "referenceOnly": true,
@@ -1157,8 +1157,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=fEbKpVtsbjk",
     "segmentUrl": "https://www.youtube.com/watch?v=fEbKpVtsbjk&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 5.0,
+      "start": 0,
+      "end": 5,
       "reason": "這段完整包含了角色高速移動、空間透視變換與核心的故障藝術（glitch）視覺風格，最具代表性。"
     },
     "channel": "Motionographer®",
@@ -1318,8 +1318,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=jBircay8Sz8",
     "segmentUrl": "https://www.youtube.com/watch?v=jBircay8Sz8&t=30s",
     "segment": {
-      "start": 30.0,
-      "end": 41.0,
+      "start": 30,
+      "end": 41,
       "reason": "包含極具代表性的美式漫畫拼貼、撕紙轉場、半色調網點與高飽和度霓虹拖尾動態，展現極高能量與俐落節奏。"
     },
     "channel": "Golden Wolf",
@@ -1386,7 +1386,7 @@
     ],
     "beats": [
       {
-        "t": 7.0,
+        "t": 7,
         "event": "Spheres enter the track from the left"
       },
       {
@@ -1462,7 +1462,7 @@
       "極簡風格"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261225-e6ca417b.jpg",
     "referenceOnly": true,
@@ -1470,8 +1470,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=366DEXacOAs",
     "segmentUrl": "https://www.youtube.com/watch?v=366DEXacOAs&t=7s",
     "segment": {
-      "start": 7.0,
-      "end": 15.0,
+      "start": 7,
+      "end": 15,
       "reason": "這段完整展現了 3D 小球在軌道上滾動、碰撞並重新排列的物理動態，最具代表性。"
     },
     "channel": "Oddfellows",
@@ -1622,7 +1622,7 @@
       "快節奏剪輯"
     ],
     "gif": null,
-    "durationSec": 6.0,
+    "durationSec": 6,
     "media": "image",
     "image": "20261225-800981c5.jpg",
     "referenceOnly": true,
@@ -1698,15 +1698,15 @@
     ],
     "beats": [
       {
-        "t": 58.0,
+        "t": 58,
         "event": "Fish enters and transforms"
       },
       {
-        "t": 61.0,
+        "t": 61,
         "event": "Complexity increases with multiple geometric elements"
       },
       {
-        "t": 65.0,
+        "t": 65,
         "event": "Transition to next scene"
       }
     ],
@@ -1769,7 +1769,7 @@
       "向量動畫"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261225-6fd7fc76.jpg",
     "referenceOnly": true,
@@ -1777,8 +1777,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=PS0L22FjRJ8",
     "segmentUrl": "https://www.youtube.com/watch?v=PS0L22FjRJ8&t=58s",
     "segment": {
-      "start": 58.0,
-      "end": 65.0,
+      "start": 58,
+      "end": 65,
       "reason": "這段完整展現了幾何魚群的游動、變形與豐富的噪點質感，是整支影片最具代表性的美學片段。"
     },
     "channel": "Ordinary Folk",
@@ -1990,7 +1990,7 @@
     ],
     "beats": [
       {
-        "t": 12.0,
+        "t": 12,
         "event": "Camera sweeps forward as spheres exit the frame"
       },
       {
@@ -1998,7 +1998,7 @@
         "event": "Glass UI cards emerge and fan out into an isometric grid"
       },
       {
-        "t": 18.0,
+        "t": 18,
         "event": "Elements settle into final UI composition"
       }
     ],
@@ -2063,7 +2063,7 @@
       "產品介紹"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261224-f1e1b5e1.jpg",
     "referenceOnly": true,
@@ -2071,8 +2071,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=eEW2gr7K7kc",
     "segmentUrl": "https://www.youtube.com/watch?v=eEW2gr7K7kc&t=12s",
     "segment": {
-      "start": 12.0,
-      "end": 20.0,
+      "start": 12,
+      "end": 20,
       "reason": "這段完整呈現了 3D 玻璃介面自深處飛散、聚合並展開為完整網站排版的精華過程，視覺層次與動態節奏最為豐富。"
     },
     "channel": "Ordinary Folk",
@@ -2142,11 +2142,11 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Cut to dance floor crowd"
       },
       {
-        "t": 1.0,
+        "t": 1,
         "event": "Cut to neon graffiti room"
       }
     ],
@@ -2211,7 +2211,7 @@
     "videoUrl": "https://www.youtube.com/watch?v=PhMlpnCnYEw",
     "segmentUrl": "https://www.youtube.com/watch?v=PhMlpnCnYEw&t=0s",
     "segment": {
-      "start": 0.0,
+      "start": 0,
       "end": 1.2,
       "reason": "這段包含了從人群熱舞到霓虹塗鴉室內的典型快切轉場，完整展現了整支影片的色彩美學與剪輯節奏。"
     },
@@ -2271,7 +2271,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "flat dough sitting on surface"
       },
       {
@@ -2279,7 +2279,7 @@
         "event": "limbs pop out suddenly"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "character stands fully formed"
       }
     ],
@@ -2340,7 +2340,7 @@
       "手繪風"
     ],
     "gif": null,
-    "durationSec": 3.0,
+    "durationSec": 3,
     "media": "image",
     "image": "20261224-6c5d0f59.jpg",
     "referenceOnly": true,
@@ -2348,8 +2348,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=wS9fa3cT_TE",
     "segmentUrl": "https://www.youtube.com/watch?v=wS9fa3cT_TE&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 3.0,
+      "start": 0,
+      "end": 3,
       "reason": "完整呈現麵團從靜止狀態到彈開長出手腳的精華變形過程。"
     },
     "channel": "Animade",
@@ -2437,7 +2437,7 @@
         "event": "Group of dancers multiplies and moves"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Flash transition to next scene"
       }
     ],
@@ -2501,7 +2501,7 @@
       "光效"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261224-46f2f038.jpg",
     "referenceOnly": true,
@@ -2510,7 +2510,7 @@
     "segmentUrl": "https://www.youtube.com/watch?v=RgJQkPBiWlg&t=1s",
     "segment": {
       "start": 1.2,
-      "end": 3.0,
+      "end": 3,
       "reason": "這段集成了真人轉描、霓虹動態背景與快速蒙太奇剪接，最能代表整部作品的混合媒材與賽博龐克風格。"
     },
     "channel": "Golden Wolf",
@@ -2570,7 +2570,7 @@
     ],
     "beats": [
       {
-        "t": 10.0,
+        "t": 10,
         "event": "Crystal formation and droplet collision"
       },
       {
@@ -2578,7 +2578,7 @@
         "event": "Brand logo reveal centered in the frame"
       },
       {
-        "t": 13.0,
+        "t": 13,
         "event": "Liquid surface stabilizing"
       }
     ],
@@ -2641,7 +2641,7 @@
       "3D動畫"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261224-3e5b23d0.jpg",
     "referenceOnly": true,
@@ -2649,8 +2649,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=bdsJeK22w4w",
     "segmentUrl": "https://www.youtube.com/watch?v=bdsJeK22w4w&t=10s",
     "segment": {
-      "start": 10.0,
-      "end": 15.0,
+      "start": 10,
+      "end": 15,
       "reason": "這段完整展示了冰晶凝聚與液滴融合的核心視覺，材質細節與聚合動態最具代表性。"
     },
     "channel": "Tendril Studio",
@@ -2709,7 +2709,7 @@
     ],
     "beats": [
       {
-        "t": 9.0,
+        "t": 9,
         "event": "Pastry drops onto the table"
       },
       {
@@ -2773,7 +2773,7 @@
       "手繪風"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261223-b25e5934.jpg",
     "referenceOnly": true,
@@ -2781,8 +2781,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=dnXR0YFyR_E",
     "segmentUrl": "https://www.youtube.com/watch?v=dnXR0YFyR_E&t=9s",
     "segment": {
-      "start": 9.0,
-      "end": 13.0,
+      "start": 9,
+      "end": 13,
       "reason": "這段完整呈現了黏土角色的彈跳物理特性與定格動畫質感，動作最為集中且具代表性。"
     },
     "channel": "BUCK",
@@ -2843,7 +2843,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Title appears on screen with snap"
       },
       {
@@ -2981,11 +2981,11 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Shot starts with low-angle intense flare"
       },
       {
-        "t": 1.0,
+        "t": 1,
         "event": "Hard cut to next scene"
       }
     ],
@@ -3048,7 +3048,7 @@
       "科技感"
     ],
     "gif": null,
-    "durationSec": 1.0,
+    "durationSec": 1,
     "media": "image",
     "image": "20261223-12f095bb.jpg",
     "referenceOnly": true,
@@ -3056,8 +3056,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=dQy_bfkzhx8",
     "segmentUrl": "https://www.youtube.com/watch?v=dQy_bfkzhx8&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 1.0,
+      "start": 0,
+      "end": 1,
       "reason": "此段為整支影片最具視覺張力的開場，利用低角度仰拍與強烈耀光瞬間建立冷冽神祕的基調。"
     },
     "channel": "Motionographer®",
@@ -3117,15 +3117,15 @@
     ],
     "beats": [
       {
-        "t": 35.0,
+        "t": 35,
         "event": "Ring starts rotating rapidly"
       },
       {
-        "t": 37.0,
+        "t": 37,
         "event": "Fluid parts split and reform"
       },
       {
-        "t": 39.0,
+        "t": 39,
         "event": "Camera zooms in smoothly"
       }
     ],
@@ -3194,7 +3194,7 @@
       "幾何形狀"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261222-3637dbc7.jpg",
     "referenceOnly": true,
@@ -3202,8 +3202,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=lmvQmPKf-9Y",
     "segmentUrl": "https://www.youtube.com/watch?v=lmvQmPKf-9Y&t=35s",
     "segment": {
-      "start": 35.0,
-      "end": 39.0,
+      "start": 35,
+      "end": 39,
       "reason": "這段完整呈現了金屬環狀物體旋轉、材質反射與流體變形的核心特徵，最具視覺代表性。"
     },
     "channel": "Motionographer®",
@@ -3272,7 +3272,7 @@
     ],
     "beats": [
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Scene cuts in with flash and start of zoom"
       },
       {
@@ -3280,7 +3280,7 @@
         "event": "Peak zoom intensity and maximum glow flash"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Transition cut to next scene"
       }
     ],
@@ -3351,7 +3351,7 @@
       "鏡頭運動"
     ],
     "gif": null,
-    "durationSec": 1.0,
+    "durationSec": 1,
     "media": "image",
     "image": "20261221-77886488.jpg",
     "referenceOnly": true,
@@ -3359,8 +3359,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=eH4hRgTNZ0k",
     "segmentUrl": "https://www.youtube.com/watch?v=eH4hRgTNZ0k&t=3s",
     "segment": {
-      "start": 3.0,
-      "end": 4.0,
+      "start": 3,
+      "end": 4,
       "reason": "此區段展現了整支影片中最經典的產品特寫衝擊與霓虹光效爆發，動態曲線最為劇烈且視覺辨識度最高。"
     },
     "channel": "Golden Wolf",
@@ -3436,7 +3436,7 @@
         "event": "Circular shutter opens revealing glowing nodes"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Transition into retro horizon grid"
       }
     ],
@@ -3499,7 +3499,7 @@
       "形狀變形"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261221-7134f0df.jpg",
     "referenceOnly": true,
@@ -3576,7 +3576,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Island scene opens"
       },
       {
@@ -3584,7 +3584,7 @@
         "event": "Camera pushes forward into beach"
       },
       {
-        "t": 9.0,
+        "t": 9,
         "event": "Transition to city landscape"
       },
       {
@@ -3661,7 +3661,7 @@
       "產品介紹"
     ],
     "gif": null,
-    "durationSec": 29.0,
+    "durationSec": 29,
     "media": "image",
     "image": "20261221-638c3f05.jpg",
     "referenceOnly": true,
@@ -3669,8 +3669,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=rXH0NmUUaf4",
     "segmentUrl": "https://www.youtube.com/watch?v=rXH0NmUUaf4&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 10.0,
+      "start": 0,
+      "end": 10,
       "reason": "此段包含了從孤島微縮模型到海岸城市展開的完整運鏡與轉場，最能代表整支影片的 3D 移軸美學與動態風格。"
     },
     "channel": "BUCK",
@@ -3815,7 +3815,7 @@
       "對稱設計"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261221-1fd1d702.jpg",
     "referenceOnly": true,
@@ -3823,8 +3823,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=mya6PjevRBo",
     "segmentUrl": "https://www.youtube.com/watch?v=mya6PjevRBo&t=52s",
     "segment": {
-      "start": 52.0,
-      "end": 56.0,
+      "start": 52,
+      "end": 56,
       "reason": "這段是整片中最經典的對稱聲波展開與色彩流動，視覺中心明確且動態質感最高。"
     },
     "channel": "Oddfellows",
@@ -3888,7 +3888,7 @@
         "event": "Text circles expand rapidly around character silhouette"
       },
       {
-        "t": 7.0,
+        "t": 7,
         "event": "Text rearranges into new word clusters"
       }
     ],
@@ -3950,7 +3950,7 @@
       "線條動畫"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261220-c8fda660.jpg",
     "referenceOnly": true,
@@ -4022,11 +4022,11 @@
     ],
     "beats": [
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Figurine slides into center frame"
       },
       {
-        "t": 6.0,
+        "t": 6,
         "event": "Info card and year number fully revealed"
       },
       {
@@ -4092,7 +4092,7 @@
       "字卡排版"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261220-b79a3684.jpg",
     "referenceOnly": true,
@@ -4100,8 +4100,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=ZjuDfiXAWCU",
     "segmentUrl": "https://www.youtube.com/watch?v=ZjuDfiXAWCU&t=5s",
     "segment": {
-      "start": 5.0,
-      "end": 9.0,
+      "start": 5,
+      "end": 9,
       "reason": "此段完整展現 3D 公仔進場、定格展示與文字面板彈出的核心視覺風格與動態節奏。"
     },
     "channel": "Cub Studio",
@@ -4169,11 +4169,11 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Tunnel zoom start"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Fluid transition to red mesh"
       },
       {
@@ -4248,7 +4248,7 @@
       "科技感"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261220-7f7f2436.jpg",
     "referenceOnly": true,
@@ -4256,8 +4256,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=Jcn5KmTdR8k",
     "segmentUrl": "https://www.youtube.com/watch?v=Jcn5KmTdR8k&t=3s",
     "segment": {
-      "start": 3.0,
-      "end": 10.0,
+      "start": 3,
+      "end": 10,
       "reason": "此段落展示了紅黑流體交織、網狀結構擴散與鞋履 3D 模型的最終凝聚，最具視覺震撼力與動態代表性。"
     },
     "channel": "Motionographer®",
@@ -4315,15 +4315,15 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "letters start dropping and scattering"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "maximum density of character formation"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "fully assembled word settled in center"
       }
     ],
@@ -4384,7 +4384,7 @@
       "大字排版"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261220-62775a7e.jpg",
     "referenceOnly": true,
@@ -4392,8 +4392,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=cA28ic1Wgkg",
     "segmentUrl": "https://www.youtube.com/watch?v=cA28ic1Wgkg&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 4.0,
+      "start": 0,
+      "end": 4,
       "reason": "這段完整展示了從零散圓點與筆劃聚合為精準排版文字的核心動態與視覺風格。"
     },
     "channel": "Animography",
@@ -4450,15 +4450,15 @@
     ],
     "beats": [
       {
-        "t": 48.0,
+        "t": 48,
         "event": "Rapid structural expansion"
       },
       {
-        "t": 52.0,
+        "t": 52,
         "event": "Lighting flash and camera snap"
       },
       {
-        "t": 56.0,
+        "t": 56,
         "event": "Final vehicle pose locking"
       }
     ],
@@ -4515,7 +4515,7 @@
       "線條動畫"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261220-3734f4e8.jpg",
     "referenceOnly": true,
@@ -4523,8 +4523,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=siQVwK_-bjo",
     "segmentUrl": "https://www.youtube.com/watch?v=siQVwK_-bjo&t=48s",
     "segment": {
-      "start": 48.0,
-      "end": 56.0,
+      "start": 48,
+      "end": 56,
       "reason": "這段集中展現了 3D 模型旋轉、線框結構切換與強烈光影的視覺核心技巧，最具代表性。"
     },
     "channel": "ASH THORP",
@@ -4670,8 +4670,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=xOCLa8xbgX0",
     "segmentUrl": "https://www.youtube.com/watch?v=xOCLa8xbgX0&t=13s",
     "segment": {
-      "start": 13.0,
-      "end": 20.0,
+      "start": 13,
+      "end": 20,
       "reason": "單一房間拆解揭幕並向後拉鏡頭，無縫轉換至夕陽海岸並收束成完整 3D 微縮島嶼別墅，最體現流暢空間轉場與黏土微縮風格。"
     },
     "channel": "BUCK",
@@ -4827,8 +4827,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=F4KGesiCU40",
     "segmentUrl": "https://www.youtube.com/watch?v=F4KGesiCU40&t=103s",
     "segment": {
-      "start": 103.0,
-      "end": 113.0,
+      "start": 103,
+      "end": 113,
       "reason": "展示了從單色圖示網格填色、轉化為圓點陣列，再到圓點雙色切割旋轉與幾何擴散的流暢圖形動態，極具視覺辨識度。"
     },
     "channel": "Oddfellows",
@@ -4884,7 +4884,7 @@
     ],
     "beats": [
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Character enters from the left"
       },
       {
@@ -4892,7 +4892,7 @@
         "event": "Screen splits into black and white fields with shapes sliding"
       },
       {
-        "t": 11.0,
+        "t": 11,
         "event": "Character jumps and triggers geometric transformation"
       }
     ],
@@ -4960,7 +4960,7 @@
       "扁平圖形"
     ],
     "gif": null,
-    "durationSec": 6.0,
+    "durationSec": 6,
     "media": "image",
     "image": "20261218-be275662.jpg",
     "referenceOnly": true,
@@ -4968,14 +4968,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=TNBC8fpL0BY",
     "segmentUrl": "https://www.youtube.com/watch?v=TNBC8fpL0BY&t=5s",
     "segment": {
-      "start": 5.0,
-      "end": 11.0,
+      "start": 5,
+      "end": 11,
       "reason": "這段完整包含了角色移動、幾何形狀變形以及黑白切換轉場，最能體現整支影片的核心美學與動態技巧。"
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261218-adc4a1fc",
@@ -5109,14 +5109,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=jOMeKV_U4tM",
     "segmentUrl": "https://www.youtube.com/watch?v=jOMeKV_U4tM&t=49s",
     "segment": {
-      "start": 49.0,
-      "end": 60.0,
+      "start": 49,
+      "end": 60,
       "reason": "展示字型在多種視覺風格與筆劃型態之間順暢切換與動態形變的精華片段。"
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261218-a9a464df",
@@ -5260,14 +5260,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=t3GycrxB7hQ",
     "segmentUrl": "https://www.youtube.com/watch?v=t3GycrxB7hQ&t=10s",
     "segment": {
-      "start": 10.0,
-      "end": 18.0,
+      "start": 10,
+      "end": 18,
       "reason": "展示流暢的 3D 頁面翻轉（Page Peel）轉場與動態 UI 介面換膚，完美融合平面與三維空間質感。"
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261218-74f60caa",
@@ -5332,7 +5332,7 @@
     ],
     "beats": [
       {
-        "t": 8.0,
+        "t": 8,
         "event": "Character lands on the peak"
       },
       {
@@ -5399,7 +5399,7 @@
       "動態拼貼"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261218-74f60caa.jpg",
     "referenceOnly": true,
@@ -5407,8 +5407,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=IHj9sZdKYi0",
     "segmentUrl": "https://www.youtube.com/watch?v=IHj9sZdKYi0&t=8s",
     "segment": {
-      "start": 8.0,
-      "end": 12.0,
+      "start": 8,
+      "end": 12,
       "reason": "此段同時呈現角色、山頭與大量彩色字卡彈入的動態，最具手繪拼貼與動態排版的代表性。"
     },
     "channel": "Motionographer®",
@@ -5476,11 +5476,11 @@
     ],
     "beats": [
       {
-        "t": 7.0,
+        "t": 7,
         "event": "藍色圓形降落，斜向條紋劃過"
       },
       {
-        "t": 8.0,
+        "t": 8,
         "event": "背景切換為黑底，同心圓與星芒擴散"
       },
       {
@@ -5492,7 +5492,7 @@
         "event": "圖形組合成字母 'O' 後裂解發射"
       },
       {
-        "t": 13.0,
+        "t": 13,
         "event": "白色弧形斜擦完成段落轉場"
       }
     ],
@@ -5554,7 +5554,7 @@
     "videoUrl": "https://www.youtube.com/watch?v=LEtm2enqtEc",
     "segmentUrl": "https://www.youtube.com/watch?v=LEtm2enqtEc&t=7s",
     "segment": {
-      "start": 7.0,
+      "start": 7,
       "end": 13.5,
       "reason": "展示了豐富的 2D 幾何形態變形與高節奏色彩擦除轉場，代表性極高。"
     },
@@ -5621,19 +5621,19 @@
     ],
     "beats": [
       {
-        "t": 48.0,
+        "t": 48,
         "event": "Folders start gathering from background"
       },
       {
-        "t": 50.0,
+        "t": 50,
         "event": "Folders snap into a grid layout"
       },
       {
-        "t": 56.0,
+        "t": 56,
         "event": "Grid collapses and transforms into four colored squares"
       },
       {
-        "t": 58.0,
+        "t": 58,
         "event": "Logo text appears"
       }
     ],
@@ -5708,7 +5708,7 @@
       "產品介紹"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261217-dfca28c3.jpg",
     "referenceOnly": true,
@@ -5716,8 +5716,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=DzXBdc8Dfmg",
     "segmentUrl": "https://www.youtube.com/watch?v=DzXBdc8Dfmg&t=48s",
     "segment": {
-      "start": 48.0,
-      "end": 58.0,
+      "start": 48,
+      "end": 58,
       "reason": "這段完整展示了 3D 玻璃質感圖標從四周漂浮、聚合為網格，再轉化為企業標誌的核心過程。"
     },
     "channel": "Microsoft Design",
@@ -5776,7 +5776,7 @@
     ],
     "beats": [
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Car model fully assembled"
       },
       {
@@ -5784,7 +5784,7 @@
         "event": "Wheel close-up rotation peak"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Cut to glitch transition"
       }
     ],
@@ -5854,7 +5854,7 @@
       "3D動畫"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261217-a0096cde.jpg",
     "referenceOnly": true,
@@ -5862,8 +5862,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=ooFtBKGA3us",
     "segmentUrl": "https://www.youtube.com/watch?v=ooFtBKGA3us&t=3s",
     "segment": {
-      "start": 3.0,
-      "end": 8.0,
+      "start": 3,
+      "end": 8,
       "reason": "此段落完整呈現了 3D 賽車零件的旋轉、分解與組合，視覺特效與節奏最具代表性。"
     },
     "channel": "ASH THORP",
@@ -5929,15 +5929,15 @@
     ],
     "beats": [
       {
-        "t": 8.0,
+        "t": 8,
         "event": "Wrestler jumps on ropes"
       },
       {
-        "t": 10.0,
+        "t": 10,
         "event": "Wrestler poses on ropes"
       },
       {
-        "t": 13.0,
+        "t": 13,
         "event": "Camera cuts to three wrestlers standing"
       }
     ],
@@ -5995,7 +5995,7 @@
       "材質光影"
     ],
     "gif": null,
-    "durationSec": 6.0,
+    "durationSec": 6,
     "media": "image",
     "image": "20261217-38a1cb30.jpg",
     "referenceOnly": true,
@@ -6003,8 +6003,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=WnmygKVzaaY",
     "segmentUrl": "https://www.youtube.com/watch?v=WnmygKVzaaY&t=8s",
     "segment": {
-      "start": 8.0,
-      "end": 14.0,
+      "start": 8,
+      "end": 14,
       "reason": "此段完整呈現 3D 摔角手跳上擂台、擺出招牌動作的過程，運鏡流暢且燈光與角色動態最具代表性。"
     },
     "channel": "Cub Studio",
@@ -6063,11 +6063,11 @@
     ],
     "beats": [
       {
-        "t": 34.0,
+        "t": 34,
         "event": "title text appears"
       },
       {
-        "t": 37.0,
+        "t": 37,
         "event": "text transitions to next line"
       }
     ],
@@ -6132,7 +6132,7 @@
       "向量動畫"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261217-369b269c.jpg",
     "referenceOnly": true,
@@ -6140,8 +6140,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=3m3-wIre-R0",
     "segmentUrl": "https://www.youtube.com/watch?v=3m3-wIre-R0&t=34s",
     "segment": {
-      "start": 34.0,
-      "end": 39.0,
+      "start": 34,
+      "end": 39,
       "reason": "這段是全片中最具代表性的動態字卡排版，完美展現了簡潔俐落的文字進場與緩動效果。"
     },
     "channel": "DixonBaxi",
@@ -6212,15 +6212,15 @@
     ],
     "beats": [
       {
-        "t": 1.0,
+        "t": 1,
         "event": "Mouse starts rapid movement from keyboard platform"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Explosion / fast dodge action on the track"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Camera sweeps forward rapidly"
       }
     ],
@@ -6282,7 +6282,7 @@
       "科技感"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261217-11078c96.jpg",
     "referenceOnly": true,
@@ -6290,8 +6290,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=h7I0uHcgI1E",
     "segmentUrl": "https://www.youtube.com/watch?v=h7I0uHcgI1E&t=1s",
     "segment": {
-      "start": 1.0,
-      "end": 6.0,
+      "start": 1,
+      "end": 6,
       "reason": "此段落展現了整支影片中最流暢且最具張力的賽道追蹤運鏡與產品移動質感。"
     },
     "channel": "Motionographer®",
@@ -6356,15 +6356,15 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "loop start"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "midpoint ambient sway peak"
       },
       {
-        "t": 10.0,
+        "t": 10,
         "event": "loop end"
       }
     ],
@@ -6424,7 +6424,7 @@
       "材質光影"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261216-e753fd1d.jpg",
     "referenceOnly": true,
@@ -6432,8 +6432,8 @@
     "videoUrl": "https://x.com/eddietree/status/2131158936925708439",
     "segmentUrl": null,
     "segment": {
-      "start": 0.0,
-      "end": 10.0,
+      "start": 0,
+      "end": 10,
       "reason": "整段 10 秒為完整的環境微動態循環，完美展現超現實場景中各個細節的動態與氛圍。"
     },
     "channel": "@eddietree",
@@ -6500,15 +6500,15 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Background wipe and start of letter assembly"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Full word formation and color stabilization"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Transition wipe to next scene"
       }
     ],
@@ -6574,7 +6574,7 @@
       "色彩替換"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261216-7d6d4abd.jpg",
     "referenceOnly": true,
@@ -6582,8 +6582,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=iiflSZIT584",
     "segmentUrl": "https://www.youtube.com/watch?v=iiflSZIT584&t=4s",
     "segment": {
-      "start": 4.0,
-      "end": 8.0,
+      "start": 4,
+      "end": 8,
       "reason": "這段完整展示了幾何字體從零組裝、色彩變化到背景色塊轉場的標準流程，動態節奏與視覺風格最為集中典型。"
     },
     "channel": "Animography",
@@ -6726,7 +6726,7 @@
       "字卡排版"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261216-55df3279.jpg",
     "referenceOnly": true,
@@ -6804,7 +6804,7 @@
     ],
     "beats": [
       {
-        "t": 8.0,
+        "t": 8,
         "event": "Roller mechanism components lock into exploded perspective over blueprint background."
       },
       {
@@ -6816,7 +6816,7 @@
         "event": "Linear weights perform reciprocating sliding movement."
       },
       {
-        "t": 15.0,
+        "t": 15,
         "event": "Components settle into final integrated layout."
       }
     ],
@@ -6873,7 +6873,7 @@
       "圖形聚合"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261216-0220a324.jpg",
     "referenceOnly": true,
@@ -6881,8 +6881,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=KWU10cweRl4",
     "segmentUrl": "https://www.youtube.com/watch?v=KWU10cweRl4&t=8s",
     "segment": {
-      "start": 8.0,
-      "end": 16.0,
+      "start": 8,
+      "end": 16,
       "reason": "展現精密的 3D 機械零件拆解與作動細節，結合極簡線條藍圖與高質感金屬/玻璃材質渲染，最具代表性。"
     },
     "channel": "Tendril Studio",
@@ -7015,7 +7015,7 @@
       "迴圈動畫"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261214-5a876a05.jpg",
     "referenceOnly": true,
@@ -7023,8 +7023,8 @@
     "videoUrl": "https://x.com/shanef3d/status/2131470277506724169",
     "segmentUrl": null,
     "segment": {
-      "start": 6.0,
-      "end": 14.0,
+      "start": 6,
+      "end": 14,
       "reason": "此區段完整展示了光點精靈自草叢升空、繞行至高點再落回地面的完整軌跡，是畫面中最具動態焦點的片段。"
     },
     "channel": "@shanef3d",
@@ -7095,7 +7095,7 @@
     ],
     "beats": [
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Laptop opens up and reveals the glowing screen"
       },
       {
@@ -7103,7 +7103,7 @@
         "event": "Close up pan across the keyboard and vents"
       },
       {
-        "t": 10.0,
+        "t": 10,
         "event": "Final logo reveal on carbon fiber texture"
       }
     ],
@@ -7167,7 +7167,7 @@
       "節目片頭"
     ],
     "gif": null,
-    "durationSec": 11.0,
+    "durationSec": 11,
     "media": "image",
     "image": "20261214-57c756a9.jpg",
     "referenceOnly": true,
@@ -7175,8 +7175,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=pRbHNCxzaXU",
     "segmentUrl": "https://www.youtube.com/watch?v=pRbHNCxzaXU&t=4s",
     "segment": {
-      "start": 4.0,
-      "end": 15.0,
+      "start": 4,
+      "end": 15,
       "reason": "這段完整呈現了從抽象光軌收束、筆電展開到各細節特寫的精華過程，最能體現整支作品的動態設計與材質質感。"
     },
     "channel": "Motionographer®",
@@ -7295,7 +7295,7 @@
       "漸層流動"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261213-f23e2b10.jpg",
     "referenceOnly": true,
@@ -7303,14 +7303,14 @@
     "videoUrl": "https://x.com/SeterMD/status/2130761344895131863",
     "segmentUrl": null,
     "segment": {
-      "start": 37.0,
-      "end": 42.0,
+      "start": 37,
+      "end": 42,
       "reason": "展現完整 3D 鏡頭傾斜與環繞視角，完美呈現流體的金屬光澤與立體波紋動態。"
     },
     "channel": "@SeterMD",
     "platform": "x",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261213-3c480ebc",
@@ -7464,14 +7464,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=QZTboCtDfms",
     "segmentUrl": "https://www.youtube.com/watch?v=QZTboCtDfms&t=115s",
     "segment": {
-      "start": 115.0,
-      "end": 123.0,
+      "start": 115,
+      "end": 123,
       "reason": "展示了極具視覺張力的 3D 液態金屬與漸層光影流體，搭配精緻的字體動態，完美呈現高端品牌視覺風格。"
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261213-0d8b69bd",
@@ -7610,14 +7610,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=d0ruSlE4q6s",
     "segmentUrl": "https://www.youtube.com/watch?v=d0ruSlE4q6s&t=76s",
     "segment": {
-      "start": 76.0,
-      "end": 87.0,
+      "start": 76,
+      "end": 87,
       "reason": "火焰剪影結合縱向動態遮罩收束轉場至標題演繹，為整支作品中最具視覺張力與代表性的核心片段。"
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261212-caa69748",
@@ -7685,7 +7685,7 @@
         "event": "Sphere top opens up"
       },
       {
-        "t": 1.0,
+        "t": 1,
         "event": "White flash transition"
       },
       {
@@ -7757,7 +7757,7 @@
       "粒子聚合"
     ],
     "gif": null,
-    "durationSec": 2.0,
+    "durationSec": 2,
     "media": "image",
     "image": "20261212-caa69748.jpg",
     "referenceOnly": true,
@@ -7765,14 +7765,14 @@
     "videoUrl": "https://x.com/etherriv/status/2130785978944041262",
     "segmentUrl": null,
     "segment": {
-      "start": 0.0,
-      "end": 2.0,
+      "start": 0,
+      "end": 2,
       "reason": "整支短片為完整的 2 秒 3D 物件落下、開合與碎片散開動態，各個關鍵影格與轉場均包含在這段時間內。"
     },
     "channel": "@etherriv",
     "platform": "x",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261212-a296ee0b",
@@ -7840,7 +7840,7 @@
     ],
     "beats": [
       {
-        "t": 34.0,
+        "t": 34,
         "event": "Character lands and starts running"
       },
       {
@@ -7848,7 +7848,7 @@
         "event": "Character jumps off a ledge with energy trail"
       },
       {
-        "t": 38.0,
+        "t": 38,
         "event": "Fast aerial drop between skyscrapers"
       },
       {
@@ -7920,7 +7920,7 @@
       "3D動畫"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261212-a296ee0b.jpg",
     "referenceOnly": true,
@@ -7928,14 +7928,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=ZHrwGcEKJuQ",
     "segmentUrl": "https://www.youtube.com/watch?v=ZHrwGcEKJuQ&t=34s",
     "segment": {
-      "start": 34.0,
-      "end": 42.0,
+      "start": 34,
+      "end": 42,
       "reason": "這段集成了角色跑步、跳躍、空中滑翔與鏡頭快速運鏡，最能代表整支影片的動感與視覺風格。"
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261212-a22e9b88",
@@ -8000,7 +8000,7 @@
         "event": "close up on drinking action"
       },
       {
-        "t": 13.0,
+        "t": 13,
         "event": "two divers interacting"
       }
     ],
@@ -8058,7 +8058,7 @@
       "插畫場景"
     ],
     "gif": null,
-    "durationSec": 6.0,
+    "durationSec": 6,
     "media": "image",
     "image": "20261212-a22e9b88.jpg",
     "referenceOnly": true,
@@ -8140,7 +8140,7 @@
         "event": "畫面切入全白背景並開始向外爆炸"
       },
       {
-        "t": 43.0,
+        "t": 43,
         "event": "零件散開至最大範圍，呈現對稱陣列"
       },
       {
@@ -8222,7 +8222,7 @@
     "segmentUrl": "https://www.youtube.com/watch?v=QlfBXfdEdnM&t=41s",
     "segment": {
       "start": 41.5,
-      "end": 46.0,
+      "end": 46,
       "reason": "此段為整片最具代表性的 3D 機械零件爆炸分解與重組，材質光影與動態節奏最為精彩。"
     },
     "channel": "Tendril Studio",
@@ -8290,19 +8290,19 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Pot starts lifting from pedestal"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Gum reaches maximum stretch"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Gum snaps and pot floats up"
       },
       {
-        "t": 10.0,
+        "t": 10,
         "event": "Pot falls and shatters on impact"
       }
     ],
@@ -8359,7 +8359,7 @@
       "產品介紹"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261212-5d804248.jpg",
     "referenceOnly": true,
@@ -8367,8 +8367,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=s8f-aJ2okR8",
     "segmentUrl": "https://www.youtube.com/watch?v=s8f-aJ2okR8&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 10.0,
+      "start": 0,
+      "end": 10,
       "reason": "完整呈現了從泡泡糖拉伸、懸浮到最後碎裂的核心超現實物理模擬過程。"
     },
     "channel": "Motionographer®",
@@ -8584,7 +8584,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Turbine starts spinning"
       },
       {
@@ -8592,7 +8592,7 @@
         "event": "Transition to belt pulley system"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Engine block assembly zoom"
       },
       {
@@ -8600,7 +8600,7 @@
         "event": "Mechanical parts forming circular arches"
       },
       {
-        "t": 11.0,
+        "t": 11,
         "event": "Rings snap into final position"
       }
     ],
@@ -8669,7 +8669,7 @@
       "材質光影"
     ],
     "gif": null,
-    "durationSec": 12.0,
+    "durationSec": 12,
     "media": "image",
     "image": "20261211-b2a30d61.jpg",
     "referenceOnly": true,
@@ -8677,8 +8677,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=DlPrTUW70Oo",
     "segmentUrl": "https://www.youtube.com/watch?v=DlPrTUW70Oo&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 12.0,
+      "start": 0,
+      "end": 12,
       "reason": "完整呈現從機械零件運轉、特寫切換到最終標誌聚合的完整核心視覺與動態流程。"
     },
     "channel": "Motionographer®",
@@ -8752,7 +8752,7 @@
     ],
     "beats": [
       {
-        "t": 80.0,
+        "t": 80,
         "event": "title appears and characters start posing"
       },
       {
@@ -8760,7 +8760,7 @@
         "event": "characters settle into final formation poses"
       },
       {
-        "t": 84.0,
+        "t": 84,
         "event": "characters tumble and scatter outward off screen"
       }
     ],
@@ -8827,7 +8827,7 @@
       "形狀變形"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261211-5b58857a.jpg",
     "referenceOnly": true,
@@ -8835,8 +8835,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=JS_ZPtcWB8s",
     "segmentUrl": "https://www.youtube.com/watch?v=JS_ZPtcWB8s&t=80s",
     "segment": {
-      "start": 80.0,
-      "end": 85.0,
+      "start": 80,
+      "end": 85,
       "reason": "這段集結了整支影片最具代表性的角色群跳躍動作、俐落的動態緩動，以及經典的品牌字樣定格收尾，最能完整呈現其獨特的復古扁平插畫動態風格。"
     },
     "channel": "Oddfellows",
@@ -8974,8 +8974,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=g2UlIf93nBA",
     "segmentUrl": "https://www.youtube.com/watch?v=g2UlIf93nBA&t=224s",
     "segment": {
-      "start": 224.0,
-      "end": 231.0,
+      "start": 224,
+      "end": 231,
       "reason": "這段完整呈現了幾何圓弧收束與品牌識別字體出現的精華過程，動態節奏最為集中且具代表性。"
     },
     "channel": "DixonBaxi",
@@ -9049,15 +9049,15 @@
     ],
     "beats": [
       {
-        "t": 42.0,
+        "t": 42,
         "event": "Icons start appearing on the white surface"
       },
       {
-        "t": 47.0,
+        "t": 47,
         "event": "Icons converge into four grid squares"
       },
       {
-        "t": 50.0,
+        "t": 50,
         "event": "Logo and text fully resolve"
       }
     ],
@@ -9127,7 +9127,7 @@
       "3D動畫"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261211-28a8ad2f.jpg",
     "referenceOnly": true,
@@ -9135,8 +9135,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=fNvDUe73F50",
     "segmentUrl": "https://www.youtube.com/watch?v=fNvDUe73F50&t=42s",
     "segment": {
-      "start": 42.0,
-      "end": 50.0,
+      "start": 42,
+      "end": 50,
       "reason": "這段完整展示了從多個散落圖示到中央網格聚合、最終形成品牌標誌的過程，是全片結構最完整、視覺識別度最高的經典段落。"
     },
     "channel": "Microsoft Design",
@@ -9203,7 +9203,7 @@
         "event": "Cat starts running forward"
       },
       {
-        "t": 12.0,
+        "t": 12,
         "event": "Cat leaps into the air"
       },
       {
@@ -9275,7 +9275,7 @@
       "3D動畫"
     ],
     "gif": null,
-    "durationSec": 3.0,
+    "durationSec": 3,
     "media": "image",
     "image": "20261210-e4be08f6.jpg",
     "referenceOnly": true,
@@ -9346,7 +9346,7 @@
     ],
     "beats": [
       {
-        "t": 19.0,
+        "t": 19,
         "event": "Explosion begins as card layers start separating"
       },
       {
@@ -9354,7 +9354,7 @@
         "event": "Layers reach maximum dispersion with data code textures visible"
       },
       {
-        "t": 23.0,
+        "t": 23,
         "event": "Layers collapse back into a solid card"
       }
     ],
@@ -9416,7 +9416,7 @@
       "3D 文字"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261210-e3206fd4.jpg",
     "referenceOnly": true,
@@ -9424,8 +9424,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=rvewRa4gCjA",
     "segmentUrl": "https://www.youtube.com/watch?v=rvewRa4gCjA&t=19s",
     "segment": {
-      "start": 19.0,
-      "end": 24.0,
+      "start": 19,
+      "end": 24,
       "reason": "這段完整展現了 3D 卡片的解構、資料展開與重組合一的過程，是整支影片技術與美學的最高峰。"
     },
     "channel": "Tendril Studio",
@@ -9493,7 +9493,7 @@
         "event": "Figure slides into center frame"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Text details fully visible"
       },
       {
@@ -9559,7 +9559,7 @@
       "資訊圖表"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261210-58bf5317.jpg",
     "referenceOnly": true,
@@ -9567,8 +9567,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=jzUjiZfEAOQ",
     "segmentUrl": "https://www.youtube.com/watch?v=jzUjiZfEAOQ&t=5s",
     "segment": {
-      "start": 5.0,
-      "end": 9.0,
+      "start": 5,
+      "end": 9,
       "reason": "此段完整呈現了 3D 公仔滑入、定格擺姿勢、數據面板淡入以及滑出退場的完整循環，最具代表性。"
     },
     "channel": "Cub Studio",
@@ -9636,15 +9636,15 @@
     ],
     "beats": [
       {
-        "t": 36.0,
+        "t": 36,
         "event": "Character appears standing on the diving board"
       },
       {
-        "t": 37.0,
+        "t": 37,
         "event": "Character stretches arms upward"
       },
       {
-        "t": 39.0,
+        "t": 39,
         "event": "Character crouches and jumps off"
       },
       {
@@ -9713,7 +9713,7 @@
       "扁平圖形"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261210-2dbe47a3.jpg",
     "referenceOnly": true,
@@ -9721,8 +9721,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=TCvx3x4q4OU",
     "segmentUrl": "https://www.youtube.com/watch?v=TCvx3x4q4OU&t=36s",
     "segment": {
-      "start": 36.0,
-      "end": 41.0,
+      "start": 36,
+      "end": 41,
       "reason": "這段完整包含了角色從走上跳板、伸展到起跳入水的完整表演過程，最具動態代表性。"
     },
     "channel": "Animade",
@@ -9785,19 +9785,19 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Camera starts orbiting around Big Ben with red ribbons entering"
       },
       {
-        "t": 1.0,
+        "t": 1,
         "event": "First title card appears"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Scene transitions to falling glass and breaking wall"
       },
       {
-        "t": 10.0,
+        "t": 10,
         "event": "Camera settles on a sprawling street view"
       }
     ],
@@ -9853,7 +9853,7 @@
       "線條動畫"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261210-238ab106.jpg",
     "referenceOnly": true,
@@ -9861,8 +9861,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=Yvzw2jZJcjw",
     "segmentUrl": "https://www.youtube.com/watch?v=Yvzw2jZJcjw&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 10.0,
+      "start": 0,
+      "end": 10,
       "reason": "這段完整展現了 3D 城市場景、環繞鏡頭與動態紅色絲帶的結合，是整支作品最具代表性的視覺精華。"
     },
     "channel": "Cub Studio",
@@ -9932,15 +9932,15 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Figure starts running on the pier"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Figure pauses and dives into the water"
       },
       {
-        "t": 8.0,
+        "t": 8,
         "event": "Fish disperse outward as figure sinks"
       }
     ],
@@ -10011,14 +10011,14 @@
     "videoUrl": "https://player.vimeo.com/video/1028875237",
     "segmentUrl": "https://vimeo.com/1028875237#t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 12.0,
+      "start": 0,
+      "end": 12,
       "reason": "此段完整展現了角色奔跑、起跳與潛入水中的核心動作與獨特的熱感應視覺風格。"
     },
     "channel": "NOMINT",
     "platform": "vimeo",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261209-a25ef7da",
@@ -10080,7 +10080,7 @@
     ],
     "beats": [
       {
-        "t": 100.0,
+        "t": 100,
         "event": "Tunnel zoom begins"
       },
       {
@@ -10088,7 +10088,7 @@
         "event": "Zoom peaks into central star icon"
       },
       {
-        "t": 105.0,
+        "t": 105,
         "event": "Transition to solid blue background"
       }
     ],
@@ -10157,7 +10157,7 @@
       "科技感"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261209-a25ef7da.jpg",
     "referenceOnly": true,
@@ -10165,14 +10165,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=c7S58-Ix4bU",
     "segmentUrl": "https://www.youtube.com/watch?v=c7S58-Ix4bU&t=100s",
     "segment": {
-      "start": 100.0,
-      "end": 105.0,
+      "start": 100,
+      "end": 105,
       "reason": "這段是整片中最具視覺衝擊力的 Z 軸透視穿梭，完美展現了網格排版與動態鏡頭的結合。"
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261209-277d3b28",
@@ -10240,19 +10240,19 @@
     ],
     "beats": [
       {
-        "t": 21.0,
+        "t": 21,
         "event": "First bold title card snaps in"
       },
       {
-        "t": 22.0,
+        "t": 22,
         "event": "Rapid text transition"
       },
       {
-        "t": 23.0,
+        "t": 23,
         "event": "Character collage explosion"
       },
       {
-        "t": 24.0,
+        "t": 24,
         "event": "Screen flash and reset"
       }
     ],
@@ -10323,7 +10323,7 @@
       "故障風"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261209-277d3b28.jpg",
     "referenceOnly": true,
@@ -10331,14 +10331,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=gh6PEFedmLg",
     "segmentUrl": "https://www.youtube.com/watch?v=gh6PEFedmLg&t=21s",
     "segment": {
-      "start": 21.0,
-      "end": 25.0,
+      "start": 21,
+      "end": 25,
       "reason": "這段完美展現了復古網格隧道、變形字體快閃以及普普拼貼的視覺核心風格，動態節奏最強烈。"
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261209-1cbdeffe",
@@ -10442,14 +10442,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=wM7IJaHOWnc",
     "segmentUrl": "https://www.youtube.com/watch?v=wM7IJaHOWnc&t=0s",
     "segment": {
-      "start": 0.0,
+      "start": 0,
       "end": 5.8,
       "reason": "此段落完整呈現光軌流動聚合至筆電開合懸浮的主視覺動態。"
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261208-e0619aa0",
@@ -10507,11 +10507,11 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Animation starts with assembly beginning from the left edge"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Middle letters 'bil' form solidly"
       },
       {
@@ -10591,14 +10591,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=rJxh5KrdYFo",
     "segmentUrl": "https://www.youtube.com/watch?v=rJxh5KrdYFo&t=0s",
     "segment": {
-      "start": 0.0,
+      "start": 0,
       "end": 3.5,
       "reason": "這段完整呈現了物件彈跳聚合為文字的核心動態技法與視覺風格，最具代表性。"
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261208-c2151807",
@@ -10667,7 +10667,7 @@
     ],
     "beats": [
       {
-        "t": 12.0,
+        "t": 12,
         "event": "Character enters from the left edge"
       },
       {
@@ -10675,7 +10675,7 @@
         "event": "Character pushes against the central blob, causing deformation"
       },
       {
-        "t": 16.0,
+        "t": 16,
         "event": "Blob settles and color morphs into dark stripes"
       },
       {
@@ -10742,7 +10742,7 @@
       "節目片頭"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261208-c2151807.jpg",
     "referenceOnly": true,
@@ -10815,11 +10815,11 @@
     ],
     "beats": [
       {
-        "t": 1.0,
+        "t": 1,
         "event": "Light particle draws curve"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Central star explosion"
       }
     ],
@@ -10893,7 +10893,7 @@
       "科技感"
     ],
     "gif": null,
-    "durationSec": 2.0,
+    "durationSec": 2,
     "media": "image",
     "image": "20261208-a05b6077.jpg",
     "referenceOnly": true,
@@ -10901,8 +10901,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=NjRaUNfcs-E",
     "segmentUrl": "https://www.youtube.com/watch?v=NjRaUNfcs-E&t=1s",
     "segment": {
-      "start": 1.0,
-      "end": 3.0,
+      "start": 1,
+      "end": 3,
       "reason": "此段落包含了光點軌跡引導與中央恆星爆炸的完整能量釋放過程，是整支影片視覺張力最強的核心片段。"
     },
     "channel": "Ordinary Folk",
@@ -11058,8 +11058,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=WpKihJWpc7c",
     "segmentUrl": "https://www.youtube.com/watch?v=WpKihJWpc7c&t=64s",
     "segment": {
-      "start": 64.0,
-      "end": 78.0,
+      "start": 64,
+      "end": 78,
       "reason": "包含了作品最具代表性的都市夜景意象、圓形 Bokeh 暈光、底部幾何豎條跳動以及中央細緻文字揭露，完美融合抽象幾何與光效氛圍。"
     },
     "channel": "Ordinary Folk",
@@ -11127,7 +11127,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Camera starts pushing into the wall collage"
       },
       {
@@ -11135,7 +11135,7 @@
         "event": "Rapid snap zoom into a single photo"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Hard cut to next scene"
       }
     ],
@@ -11198,7 +11198,7 @@
       "鏡頭運動"
     ],
     "gif": null,
-    "durationSec": 3.0,
+    "durationSec": 3,
     "media": "image",
     "image": "20261208-4ae8040a.jpg",
     "referenceOnly": true,
@@ -11206,8 +11206,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=Kb3sy-VGSAU",
     "segmentUrl": "https://www.youtube.com/watch?v=Kb3sy-VGSAU&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 3.0,
+      "start": 0,
+      "end": 3,
       "reason": "此段完整呈現拍立得相片牆的 2.5D 空間感與鏡頭推進的運鏡質感，是整支影片最具代表性的動態結構。"
     },
     "channel": "Motionographer®",
@@ -11274,7 +11274,7 @@
         "event": "Creature emerges on the left water surface"
       },
       {
-        "t": 11.0,
+        "t": 11,
         "event": "Central glowing botanical growth triggers peak particle effect"
       }
     ],
@@ -11330,7 +11330,7 @@
       "科技感"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261207-acd7d4da.jpg",
     "referenceOnly": true,
@@ -11338,8 +11338,8 @@
     "videoUrl": "https://x.com/shanef3d/status/2128947322759561479",
     "segmentUrl": null,
     "segment": {
-      "start": 5.0,
-      "end": 15.0,
+      "start": 5,
+      "end": 15,
       "reason": "此段落展示了完整的環境發光變化與生物在水面上的移動循環，最能代表整體作品的動態風格。"
     },
     "channel": "@shanef3d",
@@ -11391,15 +11391,15 @@
     ],
     "beats": [
       {
-        "t": 16.0,
+        "t": 16,
         "event": "text starts to appear"
       },
       {
-        "t": 18.0,
+        "t": 18,
         "event": "text fully visible"
       },
       {
-        "t": 20.0,
+        "t": 20,
         "event": "text fades out"
       }
     ],
@@ -11464,8 +11464,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=bE2RXTBV8lM",
     "segmentUrl": "https://www.youtube.com/watch?v=bE2RXTBV8lM&t=16s",
     "segment": {
-      "start": 16.0,
-      "end": 20.0,
+      "start": 16,
+      "end": 20,
       "reason": "這段展示了典型的精緻白色草寫字體淡入動畫，完美體現整支作品的動態風格與視覺調性。"
     },
     "channel": "Jorge R. Canedo E.",
@@ -11598,8 +11598,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=uwmY2b88x_w",
     "segmentUrl": "https://www.youtube.com/watch?v=uwmY2b88x_w&t=20s",
     "segment": {
-      "start": 20.0,
-      "end": 26.0,
+      "start": 20,
+      "end": 26,
       "reason": "這段完整呈現了 3D 車體模型在紅霧中的光影細節與旋轉運鏡，最具視覺代表性。"
     },
     "channel": "ASH THORP",
@@ -11676,11 +11676,11 @@
         "event": "Pink creature emerges from lily pad hole"
       },
       {
-        "t": 42.0,
+        "t": 42,
         "event": "Pink creature blinks and creates water ripples"
       },
       {
-        "t": 47.0,
+        "t": 47,
         "event": "Blue creature lands on adjacent lily pad"
       },
       {
@@ -11744,7 +11744,7 @@
       "迴圈動畫"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261207-59b35888.jpg",
     "referenceOnly": true,
@@ -11821,7 +11821,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Rainy scene starts with umbrellas"
       },
       {
@@ -11829,7 +11829,7 @@
         "event": "Transition to sunny autumn park scene"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Characters reacting to the game"
       }
     ],
@@ -11891,7 +11891,7 @@
       "材質光影"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261207-3eeadcd6.jpg",
     "referenceOnly": true,
@@ -11899,8 +11899,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=2qU5hSs6OAg",
     "segmentUrl": "https://www.youtube.com/watch?v=2qU5hSs6OAg&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 4.0,
+      "start": 0,
+      "end": 4,
       "reason": "此段落完整呈現了 3D 紙雕風格的角色互動、細膩的環境光影變化以及流暢的鏡頭運鏡，最具代表性。"
     },
     "channel": "Motionographer®",
@@ -11958,7 +11958,7 @@
     ],
     "beats": [
       {
-        "t": 200.0,
+        "t": 200,
         "event": "Letter 'E' appears"
       },
       {
@@ -11966,7 +11966,7 @@
         "event": "Letters 'ver' scale in"
       },
       {
-        "t": 203.0,
+        "t": 203,
         "event": "Full sentence expands"
       }
     ],
@@ -12024,7 +12024,7 @@
       "大字排版"
     ],
     "gif": null,
-    "durationSec": 6.0,
+    "durationSec": 6,
     "media": "image",
     "image": "20261206-df6d68b3.jpg",
     "referenceOnly": true,
@@ -12032,14 +12032,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=5PtYMdf9EVY",
     "segmentUrl": "https://www.youtube.com/watch?v=5PtYMdf9EVY&t=135s",
     "segment": {
-      "start": 135.0,
-      "end": 140.0,
+      "start": 135,
+      "end": 140,
       "reason": "這段完整示範了文字如何配合格線逐字放大與對齊，是整部影片中結構最清晰、排版動態最具代表性的片段。"
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261206-b97c95e0",
@@ -12105,11 +12105,11 @@
         "event": "room tiles start flipping and transforming"
       },
       {
-        "t": 12.0,
+        "t": 12,
         "event": "treehouse structure fully assembles"
       },
       {
-        "t": 25.0,
+        "t": 25,
         "event": "camera pans up to blue sky"
       }
     ],
@@ -12178,7 +12178,7 @@
       "產品介紹"
     ],
     "gif": null,
-    "durationSec": 12.0,
+    "durationSec": 12,
     "media": "image",
     "image": "20261206-b97c95e0.jpg",
     "referenceOnly": true,
@@ -12187,13 +12187,13 @@
     "segmentUrl": "https://www.youtube.com/watch?v=sNfluqvz1j4&t=6s",
     "segment": {
       "start": 6.5,
-      "end": 15.0,
+      "end": 15,
       "reason": "這段完整展現了房間模型翻轉、地板碎裂並重組成森林樹屋的核心 3D 變形動畫，是整支影片視覺最具創意的精華。"
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261206-a0cfb564",
@@ -12323,14 +12323,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=fRHA46GPgpc",
     "segmentUrl": "https://www.youtube.com/watch?v=fRHA46GPgpc&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 15.0,
+      "start": 0,
+      "end": 15,
       "reason": "完整呈現了角色從登場、狂歡跳舞到最後品牌標誌收束的完整動態歷程。"
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261206-87fde57e",
@@ -12391,11 +12391,11 @@
         "event": "鏡頭開始向前推進並組裝機箱"
       },
       {
-        "t": 39.0,
+        "t": 39,
         "event": "藍光指示燈亮起，散熱管線滑入定位"
       },
       {
-        "t": 44.0,
+        "t": 44,
         "event": "模組完全組合，呈現完整伺服器外觀"
       }
     ],
@@ -12459,7 +12459,7 @@
       "科技感"
     ],
     "gif": null,
-    "durationSec": 12.0,
+    "durationSec": 12,
     "media": "image",
     "image": "20261206-87fde57e.jpg",
     "referenceOnly": true,
@@ -12473,8 +12473,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261206-601954a5",
@@ -12590,7 +12590,7 @@
       "節目片頭"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261206-601954a5.jpg",
     "referenceOnly": true,
@@ -12604,8 +12604,8 @@
     },
     "channel": "BUCK",
     "platform": "vimeo",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261205-ff355aef",
@@ -12739,7 +12739,7 @@
       "說明動畫"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261205-ff355aef.jpg",
     "referenceOnly": true,
@@ -12753,8 +12753,8 @@
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261205-a96c66d3",
@@ -12877,7 +12877,7 @@
       "材質光影"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261205-a96c66d3.jpg",
     "referenceOnly": true,
@@ -12885,14 +12885,14 @@
     "videoUrl": "https://x.com/eddietree/status/2128950412950786085",
     "segmentUrl": null,
     "segment": {
-      "start": 4.0,
-      "end": 12.0,
+      "start": 4,
+      "end": 12,
       "reason": "這段完整包含了背景機械發光與螢幕規律閃爍的循環週期，最能表現整支影片的動態氛圍。"
     },
     "channel": "@eddietree",
     "platform": "x",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261205-552e9988",
@@ -12946,11 +12946,11 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Fragment scatter starts assembling"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Letters fully formed and settled"
       }
     ],
@@ -13016,7 +13016,7 @@
       "漸層流動"
     ],
     "gif": null,
-    "durationSec": 6.0,
+    "durationSec": 6,
     "media": "image",
     "image": "20261205-552e9988.jpg",
     "referenceOnly": true,
@@ -13024,14 +13024,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=-2TXCZQm29g",
     "segmentUrl": "https://www.youtube.com/watch?v=-2TXCZQm29g&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 6.0,
+      "start": 0,
+      "end": 6,
       "reason": "這段完整示範了從零散碎屑聚合為字體的核心動態與色彩風格，最具代表性。"
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261205-31a81660",
@@ -13094,15 +13094,15 @@
     ],
     "beats": [
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Circle formation completed"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Horizontal scrolling begins"
       },
       {
-        "t": 12.0,
+        "t": 12,
         "event": "Horizontal gallery stabilizes"
       }
     ],
@@ -13167,7 +13167,7 @@
       "產品介紹"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261205-31a81660.jpg",
     "referenceOnly": true,
@@ -13175,14 +13175,14 @@
     "videoUrl": "https://x.com/GoogleDesign/status/2128219331331043551",
     "segmentUrl": null,
     "segment": {
-      "start": 2.0,
-      "end": 12.0,
+      "start": 2,
+      "end": 12,
       "reason": "這段完整包含了圓形圖騰展開成橫向時間軸展示列的核心動態與運鏡節奏，最能代表作品特色。"
     },
     "channel": "@GoogleDesign",
     "platform": "x",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261205-0d7d4a54",
@@ -13244,19 +13244,19 @@
     ],
     "beats": [
       {
-        "t": 11.0,
+        "t": 11,
         "event": "Color blocks flash and shift"
       },
       {
-        "t": 12.0,
+        "t": 12,
         "event": "Arch mask expands to reveal character walking"
       },
       {
-        "t": 15.0,
+        "t": 15,
         "event": "Transition cut to cornfield scene with circular mask"
       },
       {
-        "t": 19.0,
+        "t": 19,
         "event": "Final logo reveal with letter animation"
       }
     ],
@@ -13322,7 +13322,7 @@
       "混合媒材"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261205-0d7d4a54.jpg",
     "referenceOnly": true,
@@ -13330,8 +13330,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=JCNalBMpFzk",
     "segmentUrl": "https://www.youtube.com/watch?v=JCNalBMpFzk&t=11s",
     "segment": {
-      "start": 11.0,
-      "end": 18.0,
+      "start": 11,
+      "end": 18,
       "reason": "此段落完整呈現了幾何遮罩變化、復古影片交錯與色彩轉換的核心手法，最能代表整支作品的動態精髓。"
     },
     "channel": "Motionographer®",
@@ -13473,7 +13473,7 @@
     "segmentUrl": "https://vimeo.com/267177381#t=27s",
     "segment": {
       "start": 27.8,
-      "end": 34.0,
+      "end": 34,
       "reason": "此段落展現了完整的圓形聚合與字卡浮現過程，動態流暢且視覺色彩豐富，最能代表整支影片的風格。"
     },
     "channel": "Motionographer®",
@@ -13534,11 +13534,11 @@
     ],
     "beats": [
       {
-        "t": 136.0,
+        "t": 136,
         "event": "Letters slide in and assemble"
       },
       {
-        "t": 138.0,
+        "t": 138,
         "event": "Word morphs into next title"
       },
       {
@@ -13604,7 +13604,7 @@
       "標題字卡"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261204-9495b018.jpg",
     "referenceOnly": true,
@@ -13612,8 +13612,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=-3CHO71gZGo",
     "segmentUrl": "https://www.youtube.com/watch?v=-3CHO71gZGo&t=136s",
     "segment": {
-      "start": 136.0,
-      "end": 140.0,
+      "start": 136,
+      "end": 140,
       "reason": "此段落展現整支影片最具代表性的揉皺紙張字卡拼貼與定格動畫質感，視覺風格強烈且具備完整動態循環。"
     },
     "channel": "Jorge R. Canedo E.",
@@ -13692,15 +13692,15 @@
     ],
     "beats": [
       {
-        "t": 31.0,
+        "t": 31,
         "event": "Pixel block slicing transition"
       },
       {
-        "t": 33.0,
+        "t": 33,
         "event": "Top-down car chassis cut"
       },
       {
-        "t": 36.0,
+        "t": 36,
         "event": "3D mechanical arm rotation"
       },
       {
@@ -13762,7 +13762,7 @@
       "圖形聚合"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261204-73eef4ad.jpg",
     "referenceOnly": true,
@@ -13770,8 +13770,8 @@
     "videoUrl": "https://www.youtube.com/watch?v=fHurS5-7Aew",
     "segmentUrl": "https://www.youtube.com/watch?v=fHurS5-7Aew&t=31s",
     "segment": {
-      "start": 31.0,
-      "end": 41.0,
+      "start": 31,
+      "end": 41,
       "reason": "該段落完整融合了 3D 物件渲染、動態切片轉場以及向量幾何美學，最能代表整支作品的高製作水準與複合風格。"
     },
     "channel": "ASH THORP",
@@ -13971,7 +13971,7 @@
         "event": "Phone frame and badge grid appear"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Badges snap into staggered positions"
       },
       {
@@ -14038,7 +14038,7 @@
       "產品展示"
     ],
     "gif": null,
-    "durationSec": 3.0,
+    "durationSec": 3,
     "media": "image",
     "image": "20261204-5d1be0a6.jpg",
     "referenceOnly": true,
@@ -14047,7 +14047,7 @@
     "segmentUrl": "https://www.youtube.com/watch?v=LBs2TdbQiGQ&t=4s",
     "segment": {
       "start": 4.2,
-      "end": 7.0,
+      "end": 7,
       "reason": "此段落展示了手機介面與 3D 徽章網格的高速旋轉與聚合，最具代表性的動態風格與視覺張力。"
     },
     "channel": "Motionographer®",
@@ -14111,15 +14111,15 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "map reveal and start pan"
       },
       {
-        "t": 1.0,
+        "t": 1,
         "event": "carriage moves across the map"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "transition to live diorama scene"
       }
     ],
@@ -14188,7 +14188,7 @@
       "鏡頭運動"
     ],
     "gif": null,
-    "durationSec": 2.0,
+    "durationSec": 2,
     "media": "image",
     "image": "20261203-cf514bfa.jpg",
     "referenceOnly": true,
@@ -14196,14 +14196,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=5c-e84MY6T8",
     "segmentUrl": "https://www.youtube.com/watch?v=5c-e84MY6T8&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 2.0,
+      "start": 0,
+      "end": 2,
       "reason": "此段完整呈現地圖微縮模型與微距鏡頭的精緻質感，是整支影片最具代表性的視覺風格。"
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261203-c391f063",
@@ -14323,7 +14323,7 @@
       "扁平圖形"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261203-c391f063.jpg",
     "referenceOnly": true,
@@ -14337,8 +14337,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261203-9e7828ae",
@@ -14401,15 +14401,15 @@
     ],
     "beats": [
       {
-        "t": 8.0,
+        "t": 8,
         "event": "Scene opens on grand hall view"
       },
       {
-        "t": 11.0,
+        "t": 11,
         "event": "Close-up on character feet stepping"
       },
       {
-        "t": 13.0,
+        "t": 13,
         "event": "Camera tilts up toward vaulted ceiling"
       }
     ],
@@ -14480,14 +14480,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=zTw720GbmyU",
     "segmentUrl": "https://www.youtube.com/watch?v=zTw720GbmyU&t=8s",
     "segment": {
-      "start": 8.0,
-      "end": 15.0,
+      "start": 8,
+      "end": 15,
       "reason": "這段完整展現了鏡頭在奇幻建築空間中的流暢推進與光影變化，最具美學代表性。"
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261203-41a4bdcc",
@@ -14567,11 +14567,11 @@
         "event": "Ribbon stack fans out vertically to form a wave hierarchy."
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Product icon tags pop up on the ribbon peaks."
       },
       {
-        "t": 6.0,
+        "t": 6,
         "event": "Materials unfold into the main digital workspace interface."
       }
     ],
@@ -14637,13 +14637,13 @@
     "segmentUrl": "https://www.youtube.com/watch?v=5AQc9d3Oilw&t=2s",
     "segment": {
       "start": 2.5,
-      "end": 6.0,
+      "end": 6,
       "reason": "展現高度精緻的 3D 有機流體層疊、紙張捲曲與流暢轉場至介面的核心視覺特徵。"
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261202-8acf3e25",
@@ -14703,7 +14703,7 @@
     ],
     "beats": [
       {
-        "t": 107.0,
+        "t": 107,
         "event": "Cubes start assembling from edges"
       },
       {
@@ -14711,7 +14711,7 @@
         "event": "Central shapes snap into exact alignment"
       },
       {
-        "t": 110.0,
+        "t": 110,
         "event": "Final composition locks and holds"
       }
     ],
@@ -14787,14 +14787,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=Hqhh1IBQhYI",
     "segmentUrl": "https://www.youtube.com/watch?v=Hqhh1IBQhYI&t=107s",
     "segment": {
-      "start": 107.0,
+      "start": 107,
       "end": 111.5,
       "reason": "這段是整片中幾何圖形聚合最完整、動態曲線與緩動最俐落的代表性片段，充分展現幾何抽象的現代感。"
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261202-80aa533f",
@@ -14866,7 +14866,7 @@
         "event": "Sphere splits open with lightning and smoke"
       },
       {
-        "t": 8.0,
+        "t": 8,
         "event": "Camera pulls back into the speaker cone"
       }
     ],
@@ -14935,7 +14935,7 @@
       "形狀變形"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261202-80aa533f.jpg",
     "referenceOnly": true,
@@ -14943,14 +14943,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=ffQkM5AVOhQ",
     "segmentUrl": "https://www.youtube.com/watch?v=ffQkM5AVOhQ&t=3s",
     "segment": {
-      "start": 3.0,
-      "end": 13.0,
+      "start": 3,
+      "end": 13,
       "reason": "這段完整包含了角色操作球體裂變的核心互動以及隨後的震撼空間縮放，最能展現作品的視覺風格與動態技巧。"
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261202-7ff561ee",
@@ -15011,7 +15011,7 @@
     ],
     "beats": [
       {
-        "t": 22.0,
+        "t": 22,
         "event": "Character begins walking toward the mirror corner"
       },
       {
@@ -15019,7 +15019,7 @@
         "event": "Character reaches and touches the mirror surface with reflection"
       },
       {
-        "t": 29.0,
+        "t": 29,
         "event": "Character turns around and walks away"
       }
     ],
@@ -15088,7 +15088,7 @@
       "產品展示"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261202-7ff561ee.jpg",
     "referenceOnly": true,
@@ -15096,14 +15096,14 @@
     "videoUrl": "https://x.com/akella/status/2126996269046636663",
     "segmentUrl": null,
     "segment": {
-      "start": 22.0,
-      "end": 30.0,
+      "start": 22,
+      "end": 30,
       "reason": "這段完整包含了人物走近鏡面、與倒影互動觸碰、以及轉身離開的過程，最能展現 3D 鏡面反射與空間光影的視覺特色。"
     },
     "channel": "@akella",
     "platform": "x",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261202-6583961e",
@@ -15169,15 +15169,15 @@
     ],
     "beats": [
       {
-        "t": 138.0,
+        "t": 138,
         "event": "World map transitions to focus on China region"
       },
       {
-        "t": 142.0,
+        "t": 142,
         "event": "Pie chart bursts open to display population data"
       },
       {
-        "t": 146.0,
+        "t": 146,
         "event": "Transition back to the regional map view"
       }
     ],
@@ -15237,7 +15237,7 @@
       "圖形聚合"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261202-6583961e.jpg",
     "referenceOnly": true,
@@ -15245,14 +15245,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=D0WQK7cMJn8",
     "segmentUrl": "https://www.youtube.com/watch?v=D0WQK7cMJn8&t=138s",
     "segment": {
-      "start": 138.0,
-      "end": 145.0,
+      "start": 138,
+      "end": 145,
       "reason": "此段落完整示範了地圖等角視角縮放與圓餅圖數據展開的流暢動態，是全片資訊視覺化最具代表性的核心片段。"
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261202-4a418977",
@@ -15302,7 +15302,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Scene start with scattered pixel blocks"
       },
       {
@@ -15378,7 +15378,7 @@
       "標題字卡"
     ],
     "gif": null,
-    "durationSec": 2.0,
+    "durationSec": 2,
     "media": "image",
     "image": "20261202-4a418977.jpg",
     "referenceOnly": true,
@@ -15386,14 +15386,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=MEyckNI85J4",
     "segmentUrl": "https://www.youtube.com/watch?v=MEyckNI85J4&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 2.0,
+      "start": 0,
+      "end": 2,
       "reason": "此段完整呈現了從雜訊像素聚合為清晰標題字卡的過程，是整部影片中最具代表性的核心動態。"
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261201-ec18cee4",
@@ -15458,7 +15458,7 @@
         "event": "Deep tunnel drop into black center"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "UI player interface pops up"
       }
     ],
@@ -15546,8 +15546,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261201-eaaf71d0",
@@ -15609,7 +15609,7 @@
     ],
     "beats": [
       {
-        "t": 6.0,
+        "t": 6,
         "event": "Split spirals expand vertically"
       },
       {
@@ -15689,14 +15689,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=Y5xcvsZukss",
     "segmentUrl": "https://www.youtube.com/watch?v=Y5xcvsZukss&t=6s",
     "segment": {
-      "start": 6.0,
-      "end": 14.0,
+      "start": 6,
+      "end": 14,
       "reason": "這段完整展現了 3D 螺旋線條展開、粒子流動與科技字卡交織的核心動態，視覺張力最強。"
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261201-b9bcb82e",
@@ -15754,15 +15754,15 @@
     ],
     "beats": [
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Cut to action scene with car driving fast"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Transition to monster animation"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Flyby of flying animals over clouds"
       }
     ],
@@ -15821,7 +15821,7 @@
       "動態拼貼"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261201-b9bcb82e.jpg",
     "referenceOnly": true,
@@ -15829,14 +15829,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=uvZy0PUfl7Y",
     "segmentUrl": "https://www.youtube.com/watch?v=uvZy0PUfl7Y&t=2s",
     "segment": {
-      "start": 2.0,
-      "end": 7.0,
+      "start": 2,
+      "end": 7,
       "reason": "這段集中展現了快節奏的 3D 車輛奔馳、怪物特寫與雲端動物群飛的高潮動作，最具動態代表性。"
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261201-422ec15f",
@@ -15888,7 +15888,7 @@
     ],
     "beats": [
       {
-        "t": 34.0,
+        "t": 34,
         "event": "Plants start appearing from center"
       },
       {
@@ -15896,7 +15896,7 @@
         "event": "Tomatoes multiply rapidly"
       },
       {
-        "t": 38.0,
+        "t": 38,
         "event": "Grid alignment complete"
       }
     ],
@@ -15970,8 +15970,8 @@
     "videoUrl": "https://player.vimeo.com/video/307578337",
     "segmentUrl": "https://vimeo.com/307578337#t=34s",
     "segment": {
-      "start": 34.0,
-      "end": 39.0,
+      "start": 34,
+      "end": 39,
       "reason": "這段是整片最具代表性的實小物件鋪排與陣列轉化過程，完美展現了從有機生長到幾何排列的動態美學。"
     },
     "channel": "YK Animation",
@@ -16097,7 +16097,7 @@
       "手繪風"
     ],
     "gif": null,
-    "durationSec": 3.0,
+    "durationSec": 3,
     "media": "image",
     "image": "20261201-3dae6421.jpg",
     "referenceOnly": true,
@@ -16165,7 +16165,7 @@
     ],
     "beats": [
       {
-        "t": 142.0,
+        "t": 142,
         "event": "Red buildings start expanding outward in rings"
       },
       {
@@ -16173,7 +16173,7 @@
         "event": "Rings reach maximum expansion and start collapsing inward"
       },
       {
-        "t": 148.0,
+        "t": 148,
         "event": "Final logo mark settles in the center"
       }
     ],
@@ -16234,14 +16234,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=n9xeuuxogBI",
     "segmentUrl": "https://www.youtube.com/watch?v=n9xeuuxogBI&t=142s",
     "segment": {
-      "start": 142.0,
-      "end": 148.0,
+      "start": 142,
+      "end": 148,
       "reason": "這段是整片中幾何結構與動態設計最具代表性的表現，完美展現了從擴散到聚合的俐落節奏。"
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261130-eca6ce2f",
@@ -16298,7 +16298,7 @@
     ],
     "beats": [
       {
-        "t": 11.0,
+        "t": 11,
         "event": "cards enter from bottom left"
       },
       {
@@ -16306,7 +16306,7 @@
         "event": "spiral formation tightens"
       },
       {
-        "t": 14.0,
+        "t": 14,
         "event": "final stable orbit achieved"
       }
     ],
@@ -16369,7 +16369,7 @@
       "鏡頭運動"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261130-eca6ce2f.jpg",
     "referenceOnly": true,
@@ -16377,14 +16377,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=JEhuNvE8INs",
     "segmentUrl": "https://www.youtube.com/watch?v=JEhuNvE8INs&t=11s",
     "segment": {
-      "start": 11.0,
-      "end": 15.0,
+      "start": 11,
+      "end": 15,
       "reason": "此段落展現完整的 3D 卡片螺旋聚合與軌道旋轉，視覺層次最豐富且最具代表性。"
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261130-cfdd5a96",
@@ -16443,7 +16443,7 @@
     ],
     "beats": [
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Globe center scale peak and UI expansion"
       },
       {
@@ -16516,7 +16516,7 @@
       "線條動畫"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261130-cfdd5a96.jpg",
     "referenceOnly": true,
@@ -16524,14 +16524,14 @@
     "videoUrl": "https://player.vimeo.com/video/63502573",
     "segmentUrl": "https://vimeo.com/63502573#t=2s",
     "segment": {
-      "start": 2.0,
-      "end": 6.0,
+      "start": 2,
+      "end": 6,
       "reason": "此區段為整支影片中最核心的地球旋轉與金融數據整合畫面，最具代表性與視覺張力。"
     },
     "channel": "Duncan Elms",
     "platform": "vimeo",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261130-8b765f90",
@@ -16597,15 +16597,15 @@
     ],
     "beats": [
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Neon layers begin to emerge from the bottom of the black cube."
       },
       {
-        "t": 8.0,
+        "t": 8,
         "event": "The inner cavity reaches maximum distortion and expands outward."
       },
       {
-        "t": 13.0,
+        "t": 13,
         "event": "Layers fully retreat and close back inside."
       }
     ],
@@ -16675,14 +16675,14 @@
     "videoUrl": "https://player.vimeo.com/video/303752260",
     "segmentUrl": "https://vimeo.com/303752260#t=4s",
     "segment": {
-      "start": 4.0,
-      "end": 13.0,
+      "start": 4,
+      "end": 13,
       "reason": "此段落完整呈現了黑色立方體內部霓虹光環從開啟、擴張、變形到收合的核心動態過程，最具視覺代表性。"
     },
     "channel": "Zhestkov",
     "platform": "vimeo",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261130-630b260e",
@@ -16741,7 +16741,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Shot begins with a static view of the white robotic wall panel."
       },
       {
@@ -16749,7 +16749,7 @@
         "event": "Camera tracking movement reaches maximum speed across the center."
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Shot cuts to the next sequence."
       }
     ],
@@ -16818,7 +16818,7 @@
       "產品展示"
     ],
     "gif": null,
-    "durationSec": 3.0,
+    "durationSec": 3,
     "media": "image",
     "image": "20261130-630b260e.jpg",
     "referenceOnly": true,
@@ -16826,14 +16826,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=dZF6ozql5gg",
     "segmentUrl": "https://www.youtube.com/watch?v=dZF6ozql5gg&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 3.0,
+      "start": 0,
+      "end": 3,
       "reason": "此段落展現了整支影片乾淨的極簡白灰色調、精細的 3D 金屬材質渲染，以及標誌性的平滑運鏡與中心紅色感應器。"
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261129-bb694866",
@@ -16969,7 +16969,7 @@
       "快節奏剪輯"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261129-bb694866.jpg",
     "referenceOnly": true,
@@ -16983,8 +16983,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261129-99fc3653",
@@ -17048,7 +17048,7 @@
     ],
     "beats": [
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Initial screen layout snap"
       },
       {
@@ -17124,7 +17124,7 @@
       "圖形聚合"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261129-99fc3653.jpg",
     "referenceOnly": true,
@@ -17132,14 +17132,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=TnVEnAZG_M0",
     "segmentUrl": "https://www.youtube.com/watch?v=TnVEnAZG_M0&t=3s",
     "segment": {
-      "start": 3.0,
-      "end": 7.0,
+      "start": 3,
+      "end": 7,
       "reason": "這段完整展現了幾何紅塊滑動、大字排版瞬間定格與雜誌風圖文交替的典型特徵，是整支影片動態美學的最精華片段。"
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261129-4d022117",
@@ -17192,11 +17192,11 @@
     ],
     "beats": [
       {
-        "t": 1.0,
+        "t": 1,
         "event": "first pink face illustration appears"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "transition to skull and multiple overlapping faces"
       }
     ],
@@ -17263,7 +17263,7 @@
       "手繪風"
     ],
     "gif": null,
-    "durationSec": 2.0,
+    "durationSec": 2,
     "media": "image",
     "image": "20261129-4d022117.jpg",
     "referenceOnly": true,
@@ -17271,14 +17271,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=WNHJy1rfOCM",
     "segmentUrl": "https://www.youtube.com/watch?v=WNHJy1rfOCM&t=1s",
     "segment": {
-      "start": 1.0,
-      "end": 3.0,
+      "start": 1,
+      "end": 3,
       "reason": "此區段最具代表性，完美展現了手繪風格與幾何線條的高頻率變形與視覺衝擊。"
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261129-4c5e1bce",
@@ -17416,7 +17416,7 @@
       "故障風"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261129-4c5e1bce.jpg",
     "referenceOnly": true,
@@ -17430,8 +17430,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261129-175157c5",
@@ -17488,11 +17488,11 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "scene starts with wide view of wooden desk"
       },
       {
-        "t": 1.0,
+        "t": 1,
         "event": "laptop screen close up with typing prompt"
       },
       {
@@ -17500,7 +17500,7 @@
         "event": "generating output loading state"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "transition to next application interface"
       }
     ],
@@ -17569,7 +17569,7 @@
       "載入動畫"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261129-175157c5.jpg",
     "referenceOnly": true,
@@ -17577,14 +17577,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=zy_dHJcAAho",
     "segmentUrl": "https://www.youtube.com/watch?v=zy_dHJcAAho&t=1s",
     "segment": {
-      "start": 1.0,
-      "end": 5.0,
+      "start": 1,
+      "end": 5,
       "reason": "這段完整包含了 3D 視窗的推移、文字輸入互動與生成狀態的過場，最能代表整支影片的動態風格。"
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261128-af0db6b7",
@@ -17645,11 +17645,11 @@
     ],
     "beats": [
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Buddy Rogers slides in and poses"
       },
       {
-        "t": 8.0,
+        "t": 8,
         "event": "Bruno Sammartino slides in to replace Buddy Rogers"
       }
     ],
@@ -17715,7 +17715,7 @@
       "資訊圖表"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261128-af0db6b7.jpg",
     "referenceOnly": true,
@@ -17723,14 +17723,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=zlkuFYXLH84",
     "segmentUrl": "https://www.youtube.com/watch?v=zlkuFYXLH84&t=5s",
     "segment": {
-      "start": 5.0,
-      "end": 9.0,
+      "start": 5,
+      "end": 9,
       "reason": "完整展示了 3D 公仔滑入、定格擺姿、背景年份滾動與左側數據卡浮現的標準版型與動態節奏。"
     },
     "channel": "Cub Studio",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261128-4de582b9",
@@ -17792,7 +17792,7 @@
         "event": "Robot starts running and tumbling"
       },
       {
-        "t": 37.0,
+        "t": 37,
         "event": "Robot takes a heavy hit and falls"
       },
       {
@@ -17859,7 +17859,7 @@
       "鏡頭運動"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261128-4de582b9.jpg",
     "referenceOnly": true,
@@ -17867,14 +17867,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=vfSHxool1RQ",
     "segmentUrl": "https://www.youtube.com/watch?v=vfSHxool1RQ&t=34s",
     "segment": {
-      "start": 34.0,
-      "end": 41.0,
+      "start": 34,
+      "end": 41,
       "reason": "這段集中展現了機器人角色的奔跑、翻滾與受擊動作，結合了精細的 3D 動態、煙霧粒子與爆炸特效，最具視覺張力。"
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261128-2496b9f5",
@@ -18034,14 +18034,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=dfWTGgi7xAs",
     "segmentUrl": "https://www.youtube.com/watch?v=dfWTGgi7xAs&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 7.0,
+      "start": 0,
+      "end": 7,
       "reason": "這段完整包含了開關互動、3D 隧道穿梭與介面展開的核心動態表現，最具代表性。"
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261128-1e768f85",
@@ -18189,14 +18189,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=AKHcdu5vgcs",
     "segmentUrl": "https://www.youtube.com/watch?v=AKHcdu5vgcs&t=13s",
     "segment": {
-      "start": 13.0,
-      "end": 20.0,
+      "start": 13,
+      "end": 20,
       "reason": "展現強烈的機械幾何與流體轉化為金屬公牛的動態過程，光影與鏡頭穿透感最具視覺代表性。"
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261128-1222817a",
@@ -18335,14 +18335,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=vvSvMgrwiSA",
     "segmentUrl": "https://www.youtube.com/watch?v=vvSvMgrwiSA&t=126s",
     "segment": {
-      "start": 126.0,
-      "end": 130.0,
+      "start": 126,
+      "end": 130,
       "reason": "展示極簡向量風格的 2D 角色動態，動作具備極強的快慢節奏對比與彈性擠壓變形，非常具備動態設計代表性。"
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261127-bfeb154a",
@@ -18417,11 +18417,11 @@
         "event": "Guitar head smash transformation"
       },
       {
-        "t": 19.0,
+        "t": 19,
         "event": "Drill face impact"
       },
       {
-        "t": 22.0,
+        "t": 22,
         "event": "Vacuum cleaner ride"
       }
     ],
@@ -18490,7 +18490,7 @@
       "快節奏剪輯"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261127-bfeb154a.jpg",
     "referenceOnly": true,
@@ -18504,8 +18504,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261127-a9780f46",
@@ -18562,7 +18562,7 @@
     ],
     "beats": [
       {
-        "t": 1.0,
+        "t": 1,
         "event": "First character jumps on screen"
       },
       {
@@ -18628,7 +18628,7 @@
       "插畫場景"
     ],
     "gif": null,
-    "durationSec": 3.0,
+    "durationSec": 3,
     "media": "image",
     "image": "20261127-a9780f46.jpg",
     "referenceOnly": true,
@@ -18636,14 +18636,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=_yXvwXSHvlk",
     "segmentUrl": "https://www.youtube.com/watch?v=_yXvwXSHvlk&t=1s",
     "segment": {
-      "start": 1.0,
-      "end": 4.0,
+      "start": 1,
+      "end": 4,
       "reason": "這段是整部片節奏最鮮明、混合媒材與剪影跳躍動作最具代表性的開場剪輯段落。"
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261127-86b5c12b",
@@ -18706,15 +18706,15 @@
     ],
     "beats": [
       {
-        "t": 34.0,
+        "t": 34,
         "event": "Character points at the sign"
       },
       {
-        "t": 43.0,
+        "t": 43,
         "event": "Character kicks and hits the seagull"
       },
       {
-        "t": 50.0,
+        "t": 50,
         "event": "Sign text flips to Unicorn"
       }
     ],
@@ -18773,7 +18773,7 @@
       "插畫場景"
     ],
     "gif": null,
-    "durationSec": 12.0,
+    "durationSec": 12,
     "media": "image",
     "image": "20261127-86b5c12b.jpg",
     "referenceOnly": true,
@@ -18781,14 +18781,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=5GYJXkHmAig",
     "segmentUrl": "https://www.youtube.com/watch?v=5GYJXkHmAig&t=34s",
     "segment": {
-      "start": 34.0,
-      "end": 46.0,
+      "start": 34,
+      "end": 46,
       "reason": "此段落完整展現了角色互動、看板文字替換與驢子的經典反應，是整支作品中最具代表性的趣味橋段。"
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261127-856985c1",
@@ -18851,7 +18851,7 @@
         "event": "Server parts begin assembling from exploded view"
       },
       {
-        "t": 25.0,
+        "t": 25,
         "event": "Chassis locks into final position with camera settling"
       }
     ],
@@ -18934,13 +18934,13 @@
     "segmentUrl": "https://www.youtube.com/watch?v=lgFitqBmPwg&t=23s",
     "segment": {
       "start": 23.5,
-      "end": 27.0,
+      "end": 27,
       "reason": "這段完整展現了 3D 伺服器主機從爆炸圖到組裝完成的流暢運鏡與機械結構對齊的動態美感。"
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261127-24862039",
@@ -19004,15 +19004,15 @@
     ],
     "beats": [
       {
-        "t": 132.0,
+        "t": 132,
         "event": "Character appears riding the spoon"
       },
       {
-        "t": 135.0,
+        "t": 135,
         "event": "Background colored circles pass by"
       },
       {
-        "t": 140.0,
+        "t": 140,
         "event": "Character lands and runs off frame"
       }
     ],
@@ -19079,7 +19079,7 @@
       "手繪風"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261127-24862039.jpg",
     "referenceOnly": true,
@@ -19087,14 +19087,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=mi6oB0guvgI",
     "segmentUrl": "https://www.youtube.com/watch?v=mi6oB0guvgI&t=132s",
     "segment": {
-      "start": 132.0,
-      "end": 142.0,
+      "start": 132,
+      "end": 142,
       "reason": "這段完整展示了核心角色搭乘道具飛行的動態、背景幾何圖形的流動，以及手繪拼貼美學的最高辨識度。"
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261126-e7cb1e14",
@@ -19160,7 +19160,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Highway tracking starts with high-speed motion lines"
       },
       {
@@ -19237,7 +19237,7 @@
       "角色動作"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261126-e7cb1e14.jpg",
     "referenceOnly": true,
@@ -19245,14 +19245,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=m1uYExglrtc",
     "segmentUrl": "https://www.youtube.com/watch?v=m1uYExglrtc&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 7.0,
+      "start": 0,
+      "end": 7,
       "reason": "此段落完整呈現了高速公路追逐、角色跑步動作、霓虹光環穿梭以及爆炸特效，最具視覺代表性。"
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261126-6c304d2b",
@@ -19305,7 +19305,7 @@
     ],
     "beats": [
       {
-        "t": 8.0,
+        "t": 8,
         "event": "Pendulum starts swinging"
       },
       {
@@ -19381,7 +19381,7 @@
       "3D 翻轉"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261126-6c304d2b.jpg",
     "referenceOnly": true,
@@ -19389,14 +19389,14 @@
     "videoUrl": "https://x.com/akella/status/2124941811911106582",
     "segmentUrl": null,
     "segment": {
-      "start": 8.0,
-      "end": 13.0,
+      "start": 8,
+      "end": 13,
       "reason": "此段落包含完整的擺錘擺動、撞擊布料與穿過金屬框的物理模擬過程，最具動態代表性。"
     },
     "channel": "@akella",
     "platform": "x",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261126-6b706d9b",
@@ -19458,7 +19458,7 @@
     ],
     "beats": [
       {
-        "t": 18.0,
+        "t": 18,
         "event": "Blocks slide in from corners"
       },
       {
@@ -19466,7 +19466,7 @@
         "event": "Spring compression and element expansion"
       },
       {
-        "t": 21.0,
+        "t": 21,
         "event": "Full assembly and logo reveal"
       }
     ],
@@ -19535,7 +19535,7 @@
       "快節奏剪輯"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261126-6b706d9b.jpg",
     "referenceOnly": true,
@@ -19543,14 +19543,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=BSSmPa0UrrA",
     "segmentUrl": "https://www.youtube.com/watch?v=BSSmPa0UrrA&t=18s",
     "segment": {
-      "start": 18.0,
-      "end": 22.0,
+      "start": 18,
+      "end": 22,
       "reason": "此段落完整呈現等距幾何方塊從四周滑入、彈跳並組合的精華過程，動態與色彩最具代表性。"
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261126-1b5715bc",
@@ -19603,7 +19603,7 @@
     ],
     "beats": [
       {
-        "t": 16.0,
+        "t": 16,
         "event": "3D globe model appears in wireframe view"
       },
       {
@@ -19674,7 +19674,7 @@
       "節目片頭"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261126-1b5715bc.jpg",
     "referenceOnly": true,
@@ -19682,14 +19682,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=8x9NG9zVB2Y",
     "segmentUrl": "https://www.youtube.com/watch?v=8x9NG9zVB2Y&t=16s",
     "segment": {
-      "start": 16.0,
-      "end": 20.0,
+      "start": 16,
+      "end": 20,
       "reason": "此段落完整呈現了 3D 軟體視口（Viewport）中的線框模型、幾何拆解與角色骨架設定，是整支影片中最具技術導演風格的核心畫面。"
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261125-ed125774",
@@ -19759,7 +19759,7 @@
         "event": "Character reacts, green slime effect starts spreading"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Video cards pop up and surround the central character"
       }
     ],
@@ -19827,7 +19827,7 @@
       "圖形聚合"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261125-ed125774.jpg",
     "referenceOnly": true,
@@ -19835,14 +19835,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=PXbVn-f_wuM",
     "segmentUrl": "https://www.youtube.com/watch?v=PXbVn-f_wuM&t=3s",
     "segment": {
-      "start": 3.0,
-      "end": 7.0,
+      "start": 3,
+      "end": 7,
       "reason": "這段完整展示了從角色情境切換到大量浮動卡片展開的動態高潮，風格與技術最具代表性。"
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261125-dfeb02cb",
@@ -19902,7 +19902,7 @@
     ],
     "beats": [
       {
-        "t": 14.0,
+        "t": 14,
         "event": "Scene transitions into space orbit view"
       },
       {
@@ -19910,7 +19910,7 @@
         "event": "Planet horizon enters upper frame"
       },
       {
-        "t": 20.0,
+        "t": 20,
         "event": "Camera breaches cloud layer descending to surface"
       }
     ],
@@ -19972,7 +19972,7 @@
       "鏡頭運動"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261125-dfeb02cb.jpg",
     "referenceOnly": true,
@@ -19980,14 +19980,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=DxTpEPwASSM",
     "segmentUrl": "https://www.youtube.com/watch?v=DxTpEPwASSM&t=14s",
     "segment": {
-      "start": 14.0,
-      "end": 22.0,
+      "start": 14,
+      "end": 22,
       "reason": "此段為整支影片最具代表性的鏡頭下墜與大氣層穿梭過程，完美展現 3D 空間感與科幻視覺張力。"
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261125-b86c10a1",
@@ -20045,7 +20045,7 @@
     ],
     "beats": [
       {
-        "t": 5.0,
+        "t": 5,
         "event": "scene transition and initial character appearance"
       },
       {
@@ -20115,7 +20115,7 @@
       "圖形聚合"
     ],
     "gif": null,
-    "durationSec": 3.0,
+    "durationSec": 3,
     "media": "image",
     "image": "20261125-b86c10a1.jpg",
     "referenceOnly": true,
@@ -20123,14 +20123,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=k05owrq5omc",
     "segmentUrl": "https://www.youtube.com/watch?v=k05owrq5omc&t=5s",
     "segment": {
-      "start": 5.0,
-      "end": 8.0,
+      "start": 5,
+      "end": 8,
       "reason": "此段完整呈現了多個微型角色與幾何圖形如何動態組合並轉化為大寫字母 A 的核心技法，最具代表性。"
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261125-94d7b974",
@@ -20183,15 +20183,15 @@
     ],
     "beats": [
       {
-        "t": 120.0,
+        "t": 120,
         "event": "Grid collapse begins"
       },
       {
-        "t": 123.0,
+        "t": 123,
         "event": "Grid stabilizes into question mark"
       },
       {
-        "t": 127.0,
+        "t": 127,
         "event": "Cut to black screen"
       }
     ],
@@ -20262,7 +20262,7 @@
       "大字排版"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261125-94d7b974.jpg",
     "referenceOnly": true,
@@ -20270,14 +20270,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=KExoP97KUnY",
     "segmentUrl": "https://www.youtube.com/watch?v=KExoP97KUnY&t=120s",
     "segment": {
-      "start": 120.0,
-      "end": 127.0,
+      "start": 120,
+      "end": 127,
       "reason": "這段完整展現了網格從亂序翻轉、聚合到形成圖案的經典動態，技法清晰且視覺張力最強。"
     },
     "channel": "Jorge R. Canedo E.",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261125-2f0657b3",
@@ -20331,15 +20331,15 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Subway station lights up from darkness"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Smoke and spotlight illuminate the scene"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Cut to next urban scene"
       }
     ],
@@ -20401,7 +20401,7 @@
       "鏡頭運動"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261125-2f0657b3.jpg",
     "referenceOnly": true,
@@ -20409,14 +20409,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=hRG-D6vM0Hc",
     "segmentUrl": "https://www.youtube.com/watch?v=hRG-D6vM0Hc&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 4.0,
+      "start": 0,
+      "end": 4,
       "reason": "這段完整呈現了整支作品的核心美學、3D 質感、燈光氛圍與流暢的運鏡節奏。"
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261124-c103dd3c",
@@ -20474,7 +20474,7 @@
     ],
     "beats": [
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Character slides into center view"
       },
       {
@@ -20551,7 +20551,7 @@
       "扁平圖形"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261124-c103dd3c.jpg",
     "referenceOnly": true,
@@ -20559,14 +20559,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=PmIMAAb2iwQ",
     "segmentUrl": "https://www.youtube.com/watch?v=PmIMAAb2iwQ&t=5s",
     "segment": {
-      "start": 5.0,
-      "end": 9.0,
+      "start": 5,
+      "end": 9,
       "reason": "此段完整呈現 3D 公仔進場定位、背景年份滑動與選手資料卡的配置，最具代表性。"
     },
     "channel": "Cub Studio",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261124-5342165c",
@@ -20630,7 +20630,7 @@
     ],
     "beats": [
       {
-        "t": 6.0,
+        "t": 6,
         "event": "織物網格延伸覆蓋關節"
       },
       {
@@ -20638,7 +20638,7 @@
         "event": "畫面切換至金屬軸承旋轉"
       },
       {
-        "t": 9.0,
+        "t": 9,
         "event": "頭部轉動並顯現 HUD 數據"
       },
       {
@@ -20699,7 +20699,7 @@
       "產品展示"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261124-5342165c.jpg",
     "referenceOnly": true,
@@ -20707,14 +20707,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=S4XaGMbWaHw",
     "segmentUrl": "https://www.youtube.com/watch?v=S4XaGMbWaHw&t=6s",
     "segment": {
-      "start": 6.0,
-      "end": 13.0,
+      "start": 6,
+      "end": 13,
       "reason": "展示高精度的 3D 機械組裝與有機材質動態，呈現頂級科技產品質感。"
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261124-4dfe4079",
@@ -20777,7 +20777,7 @@
     ],
     "beats": [
       {
-        "t": 14.0,
+        "t": 14,
         "event": "Purple organic wave emerges from bottom left."
       },
       {
@@ -20789,7 +20789,7 @@
         "event": "Second ring drops down with black liquid droplets."
       },
       {
-        "t": 21.0,
+        "t": 21,
         "event": "White ring shoots upward out of frame with droplet burst."
       }
     ],
@@ -20845,7 +20845,7 @@
       "形變轉場"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261124-4dfe4079.jpg",
     "referenceOnly": true,
@@ -20859,8 +20859,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261124-37506ba9",
@@ -20970,14 +20970,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=V1xzH3_o75g",
     "segmentUrl": "https://www.youtube.com/watch?v=V1xzH3_o75g&t=176s",
     "segment": {
-      "start": 176.0,
-      "end": 192.0,
+      "start": 176,
+      "end": 192,
       "reason": "呈現了 3D 空間網格、綠色幾何描邊與動態字體的立體層次組合，最能代表作品的數位互動與視覺語言。"
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261123-81edf1f1",
@@ -21028,11 +21028,11 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Start of forward movement from darkness"
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Peak exposure and clarity of the dirt path"
       },
       {
@@ -21103,14 +21103,14 @@
     "videoUrl": "https://x.com/nomoreluca/status/2123381030362952178",
     "segmentUrl": null,
     "segment": {
-      "start": 0.0,
+      "start": 0,
       "end": 3.8,
       "reason": "這段完整包含了鏡頭向前推進以及光影從黑暗到明亮再收束的完整動態循環，最具代表性。"
     },
     "channel": "@nomoreluca",
     "platform": "x",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261123-4d6ec853",
@@ -21255,14 +21255,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=64BsL0SJhzo",
     "segmentUrl": "https://www.youtube.com/watch?v=64BsL0SJhzo&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 4.0,
+      "start": 0,
+      "end": 4,
       "reason": "此段落完整呈現了 3D 玻璃幾何圖形從單一主體擴散、變形、再到多重物件聚合的標準循環，材質與動態表現最為集中且具代表性。"
     },
     "channel": "Ordinary Folk",
     "platform": "youtube",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261123-35ebf0e8",
@@ -21322,7 +21322,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Initial cluster appears and starts expanding from center"
       },
       {
@@ -21394,7 +21394,7 @@
       "形狀變形"
     ],
     "gif": null,
-    "durationSec": 2.0,
+    "durationSec": 2,
     "media": "image",
     "image": "20261123-35ebf0e8.jpg",
     "referenceOnly": true,
@@ -21402,14 +21402,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=UH76-7CsOa4",
     "segmentUrl": "https://www.youtube.com/watch?v=UH76-7CsOa4&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 2.0,
+      "start": 0,
+      "end": 2,
       "reason": "此段落完整呈現了從中心點擴散、線條生長到拱形收束的經典 2D 動態技法，節奏明快且風格統一。"
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261123-15722129",
@@ -21471,7 +21471,7 @@
         "event": "First tentacle appears from the top edge"
       },
       {
-        "t": 25.0,
+        "t": 25,
         "event": "Tentacle strikes and grasps the center cupcakes"
       },
       {
@@ -21537,7 +21537,7 @@
       "鏡頭運動"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261123-15722129.jpg",
     "referenceOnly": true,
@@ -21545,14 +21545,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=-FBtH09wrGM",
     "segmentUrl": "https://www.youtube.com/watch?v=-FBtH09wrGM&t=24s",
     "segment": {
-      "start": 24.0,
-      "end": 28.0,
+      "start": 24,
+      "end": 28,
       "reason": "此段落展現了高品質的 3D 生物建模與實景合成技術，動作流暢且極具視覺張力與超現實趣味。"
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261123-029b0d75",
@@ -21605,19 +21605,19 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "細胞開始輕微蠕動"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "細胞左側突起擴大"
       },
       {
-        "t": 7.0,
+        "t": 7,
         "event": "細胞右側外緣產生劇烈拉伸"
       },
       {
-        "t": 10.0,
+        "t": 10,
         "event": "形態回歸平緩並持續緩慢流動"
       }
     ],
@@ -21678,7 +21678,7 @@
       "說明動畫"
     ],
     "gif": null,
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "image",
     "image": "20261123-029b0d75.jpg",
     "referenceOnly": true,
@@ -21686,14 +21686,14 @@
     "videoUrl": "https://x.com/grgrdvrt/status/2123708110942650431",
     "segmentUrl": null,
     "segment": {
-      "start": 0.0,
-      "end": 10.0,
+      "start": 0,
+      "end": 10,
       "reason": "完整呈現細胞從靜止到有機蠕動、內部流質變化的標準循環週期，最能體現液態有機的動態特質。"
     },
     "channel": "@grgrdvrt",
     "platform": "x",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261122-ec789e44",
@@ -21755,7 +21755,7 @@
     ],
     "beats": [
       {
-        "t": 1.0,
+        "t": 1,
         "event": "Initial impact and flash cut to basketball shoe showcase"
       },
       {
@@ -21763,11 +21763,11 @@
         "event": "Split screen photo strip transition"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Symmetrical basketball hoop and hands reveal"
       },
       {
-        "t": 4.0,
+        "t": 4,
         "event": "Fast jump-cut to dancer silhouette"
       }
     ],
@@ -21830,7 +21830,7 @@
       "快節奏剪輯"
     ],
     "gif": null,
-    "durationSec": 4.0,
+    "durationSec": 4,
     "media": "image",
     "image": "20261122-ec789e44.jpg",
     "referenceOnly": true,
@@ -21838,14 +21838,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=Y4kI_DmCzLQ",
     "segmentUrl": "https://www.youtube.com/watch?v=Y4kI_DmCzLQ&t=1s",
     "segment": {
-      "start": 1.0,
-      "end": 5.0,
+      "start": 1,
+      "end": 5,
       "reason": "這段涵蓋了整支影片最核心的混合媒材拼貼、快速節奏切換以及最具代表性的黑白紅視覺風格。"
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261122-ba56c133",
@@ -21907,7 +21907,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Character drops in with large head scale"
       },
       {
@@ -21915,7 +21915,7 @@
         "event": "Background cuts to blue texture"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "Character posture shifts rapidly"
       },
       {
@@ -21975,7 +21975,7 @@
       "插畫場景"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261122-ba56c133.jpg",
     "referenceOnly": true,
@@ -21989,8 +21989,8 @@
     },
     "channel": "Catherine Lepage",
     "platform": "vimeo",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261122-acc6626c",
@@ -22052,7 +22052,7 @@
     ],
     "beats": [
       {
-        "t": 1.0,
+        "t": 1,
         "event": "Character jumps into frame"
       },
       {
@@ -22060,7 +22060,7 @@
         "event": "Tunnel speed zoom begins"
       },
       {
-        "t": 6.0,
+        "t": 6,
         "event": "Final object transformation and stabilization"
       }
     ],
@@ -22143,14 +22143,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=lOzCA7bZG_k",
     "segmentUrl": "https://www.youtube.com/watch?v=lOzCA7bZG_k&t=31s",
     "segment": {
-      "start": 31.0,
-      "end": 38.0,
+      "start": 31,
+      "end": 38,
       "reason": "這段包含標誌性的拍立得照片飛出、色彩鮮明的標題字卡與流暢的 3D 空間轉換，最能代表整支影片的普普拼貼與快節奏美學。"
     },
     "channel": "Ordinary Folk",
     "platform": "behance",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261122-656f8f9a",
@@ -22222,7 +22222,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Comic book pages start flipping rapidly revealing panel grid"
       },
       {
@@ -22305,14 +22305,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=ceCJoiG8gbw",
     "segmentUrl": "https://www.youtube.com/watch?v=ceCJoiG8gbw&t=0s",
     "segment": {
-      "start": 0.0,
+      "start": 0,
       "end": 7.5,
       "reason": "此段完整呈現從漫畫分格翻頁、角色奔跑到隧道高速滑板的連續動態，是整部影片中最具視覺張力與代表性的核心片段。"
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261122-4e609d84",
@@ -22374,7 +22374,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "Initial yellow background with crosshairs."
       },
       {
@@ -22382,7 +22382,7 @@
         "event": "Pink sphere drops from top."
       },
       {
-        "t": 1.0,
+        "t": 1,
         "event": "Cyan and orange elements appear."
       },
       {
@@ -22390,7 +22390,7 @@
         "event": "White square frame scales up."
       },
       {
-        "t": 2.0,
+        "t": 2,
         "event": "Color transitions to blue."
       }
     ],
@@ -22453,7 +22453,7 @@
       "節目片頭"
     ],
     "gif": null,
-    "durationSec": 7.0,
+    "durationSec": 7,
     "media": "image",
     "image": "20261122-4e609d84.jpg",
     "referenceOnly": true,
@@ -22461,14 +22461,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=tO1TBKZg8YI",
     "segmentUrl": "https://www.youtube.com/watch?v=tO1TBKZg8YI&t=0s",
     "segment": {
-      "start": 0.0,
-      "end": 7.0,
+      "start": 0,
+      "end": 7,
       "reason": "這段完整包含了從背景建立、球體彈跳、元素聚合到最後標誌成型的完整動態邏輯。"
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261121-cb6727b4",
@@ -22532,7 +22532,7 @@
     ],
     "beats": [
       {
-        "t": 121.0,
+        "t": 121,
         "event": "Sphere appears and starts floating"
       },
       {
@@ -22540,7 +22540,7 @@
         "event": "Gradient flow peaks in intensity"
       },
       {
-        "t": 126.0,
+        "t": 126,
         "event": "Fade out to end"
       }
     ],
@@ -22609,7 +22609,7 @@
       "節目片頭"
     ],
     "gif": null,
-    "durationSec": 5.0,
+    "durationSec": 5,
     "media": "image",
     "image": "20261121-cb6727b4.jpg",
     "referenceOnly": true,
@@ -22617,14 +22617,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=sIfP9h-H23s",
     "segmentUrl": "https://www.youtube.com/watch?v=sIfP9h-H23s&t=85s",
     "segment": {
-      "start": 85.0,
-      "end": 90.0,
+      "start": 85,
+      "end": 90,
       "reason": "此段為全片最後的 3D 球體特寫與收尾，完美展現了流暢的 3D 渲染質感、漸層流動與極簡的構圖美學。"
     },
     "channel": "Ordinary Folk",
     "platform": "behance",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261121-8ab23e78",
@@ -22691,7 +22691,7 @@
     ],
     "beats": [
       {
-        "t": 48.0,
+        "t": 48,
         "event": "Spinning cylinder opens the sequence"
       },
       {
@@ -22759,7 +22759,7 @@
       "遮罩轉場"
     ],
     "gif": null,
-    "durationSec": 8.0,
+    "durationSec": 8,
     "media": "image",
     "image": "20261121-8ab23e78.jpg",
     "referenceOnly": true,
@@ -22767,14 +22767,14 @@
     "videoUrl": "https://www.youtube.com/watch?v=F-TxCbf-D8I",
     "segmentUrl": "https://www.youtube.com/watch?v=F-TxCbf-D8I&t=48s",
     "segment": {
-      "start": 48.0,
-      "end": 56.0,
+      "start": 48,
+      "end": 56,
       "reason": "此段匯集了作品中最核心的手繪美式漫畫質感、轉輪槍膛圖形轉場、剪影奔馬與旋轉火雲渦旋，最具代表性。"
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261121-617b566e",
@@ -22828,7 +22828,7 @@
     ],
     "beats": [
       {
-        "t": 1.0,
+        "t": 1,
         "event": "下方物體首次頂起布幕中心"
       },
       {
@@ -22836,7 +22836,7 @@
         "event": "布幕表面張力達到最大並向四周延展"
       },
       {
-        "t": 8.0,
+        "t": 8,
         "event": "起伏減緩並重新收束"
       }
     ],
@@ -22907,14 +22907,14 @@
     "videoUrl": "https://x.com/akella/status/2123473852047249918",
     "segmentUrl": null,
     "segment": {
-      "start": 1.0,
-      "end": 15.0,
+      "start": 1,
+      "end": 15,
       "reason": "這段期間布幕起伏最為劇烈且結構完整，完美展現了 3D 布料的有機動態與陰影層次。"
     },
     "channel": "@akella",
     "platform": "x",
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261120-ddd45c76",
@@ -23060,8 +23060,8 @@
     "segment": null,
     "channel": "Ryobe ITO（上傳者 Victorgrigas）",
     "platform": null,
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261120-b1f1f607",
@@ -23233,8 +23233,8 @@
     "segment": null,
     "channel": "Victorgrigas",
     "platform": null,
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261120-ad6af064",
@@ -23296,19 +23296,19 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "first puzzle piece appears and centers"
       },
       {
-        "t": 3.0,
+        "t": 3,
         "event": "cluster of pieces forms a small dome segment"
       },
       {
-        "t": 10.0,
+        "t": 10,
         "event": "hemisphere grows significantly as more rings of pieces assemble"
       },
       {
-        "t": 18.0,
+        "t": 18,
         "event": "final puzzle pieces snap into the upper rim"
       }
     ],
@@ -23376,7 +23376,7 @@
       "材質光影"
     ],
     "gif": "20261120-ad6af064.gif",
-    "durationSec": 20.0,
+    "durationSec": 20,
     "media": "gif",
     "image": null,
     "referenceOnly": false,
@@ -23386,8 +23386,8 @@
     "segment": null,
     "channel": "User:Slashme（衍生版 User:Psubhashish；上傳者 Psubhashish）",
     "platform": null,
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261120-80efe8d2",
@@ -23455,15 +23455,15 @@
         "event": "Circle expands to reveal TRICK"
       },
       {
-        "t": 5.0,
+        "t": 5,
         "event": "Circle expands and sweeps across screen"
       },
       {
-        "t": 7.0,
+        "t": 7,
         "event": "Treat text appears with line swipe"
       },
       {
-        "t": 9.0,
+        "t": 9,
         "event": "Final logo lockup forms"
       }
     ],
@@ -23539,8 +23539,8 @@
     "segment": null,
     "channel": "Conanda Sixteinliesena（YouTube 來源；Commons 上傳者 Matanya）",
     "platform": null,
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261120-61f7161e",
@@ -23607,7 +23607,7 @@
     ],
     "beats": [
       {
-        "t": 0.0,
+        "t": 0,
         "event": "First word enters"
       },
       {
@@ -23678,7 +23678,7 @@
       "形狀變形"
     ],
     "gif": "20261120-61f7161e.gif",
-    "durationSec": 10.0,
+    "durationSec": 10,
     "media": "gif",
     "image": null,
     "referenceOnly": false,
@@ -23688,7 +23688,7 @@
     "segment": null,
     "channel": "Raul Fernando C. Goñi（上傳者 Mx. Granger）",
     "platform": null,
-    "canvasPage": null,
-    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   }
 ]
