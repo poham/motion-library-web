@@ -1,5 +1,5 @@
 {
-  "total": 161,
+  "total": 165,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -7,11 +7,11 @@
       "key": "kinetic_typography",
       "name": "文字動態",
       "nameEn": "Kinetic Typography",
-      "count": 20,
+      "count": 21,
       "subcategories": [
         {
           "name": "字卡排版",
-          "count": 16
+          "count": 17
         },
         {
           "name": "逐字出現",
@@ -22,11 +22,11 @@
           "count": 8
         },
         {
-          "name": "節目片頭",
-          "count": 5
+          "name": "形狀變形",
+          "count": 6
         },
         {
-          "name": "形狀變形",
+          "name": "節目片頭",
           "count": 5
         },
         {
@@ -62,6 +62,10 @@
           "count": 2
         },
         {
+          "name": "幾何形狀",
+          "count": 2
+        },
+        {
           "name": "3D 翻轉",
           "count": 1
         },
@@ -86,10 +90,6 @@
           "count": 1
         },
         {
-          "name": "幾何形狀",
-          "count": 1
-        },
-        {
           "name": "色彩替換",
           "count": 1
         },
@@ -104,6 +104,10 @@
         {
           "name": "縮放轉場",
           "count": 1
+        },
+        {
+          "name": "科技感",
+          "count": 1
         }
       ]
     },
@@ -111,7 +115,7 @@
       "key": "logo_reveal",
       "name": "Logo 演繹",
       "nameEn": "Logo Reveal",
-      "count": 17,
+      "count": 18,
       "subcategories": [
         {
           "name": "形狀變形",
@@ -119,7 +123,7 @@
         },
         {
           "name": "品牌 logo 動畫",
-          "count": 11
+          "count": 12
         },
         {
           "name": "圖形聚合",
@@ -158,6 +162,10 @@
           "count": 2
         },
         {
+          "name": "光效",
+          "count": 2
+        },
+        {
           "name": "故障風",
           "count": 1
         },
@@ -190,11 +198,15 @@
           "count": 1
         },
         {
-          "name": "光效",
+          "name": "線條動畫",
           "count": 1
         },
         {
-          "name": "線條動畫",
+          "name": "標題字卡",
+          "count": 1
+        },
+        {
+          "name": "極簡風格",
           "count": 1
         }
       ]
@@ -315,7 +327,7 @@
       "key": "geometric_abstract",
       "name": "幾何抽象",
       "nameEn": "Geometric / Abstract",
-      "count": 19,
+      "count": 20,
       "subcategories": [
         {
           "name": "形狀變形",
@@ -330,12 +342,12 @@
           "count": 6
         },
         {
-          "name": "幾何形狀",
+          "name": "材質光影",
           "count": 6
         },
         {
-          "name": "材質光影",
-          "count": 5
+          "name": "幾何形狀",
+          "count": 6
         },
         {
           "name": "迴圈動畫",
@@ -412,6 +424,18 @@
         {
           "name": "向量動畫",
           "count": 1
+        },
+        {
+          "name": "生長動畫",
+          "count": 1
+        },
+        {
+          "name": "形變轉場",
+          "count": 1
+        },
+        {
+          "name": "極簡風格",
+          "count": 1
         }
       ]
     },
@@ -467,15 +491,15 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 49,
+      "count": 50,
       "subcategories": [
         {
           "name": "材質光影",
-          "count": 38
+          "count": 39
         },
         {
           "name": "3D動畫",
-          "count": 19
+          "count": 20
         },
         {
           "name": "鏡頭運動",
@@ -491,11 +515,11 @@
         },
         {
           "name": "形狀變形",
-          "count": 9
+          "count": 10
         },
         {
           "name": "科技感",
-          "count": 9
+          "count": 10
         },
         {
           "name": "3D 翻轉",

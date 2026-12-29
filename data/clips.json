@@ -1,5 +1,592 @@
 [
   {
+    "id": "20261229-d0840b94",
+    "title": "Christianity Explored – The Gospel",
+    "url": "https://www.youtube.com/watch?v=sAy4PLZg9rw",
+    "site": "YouTube",
+    "author": "Ordinary Folk",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "金光手掌爆發裂解，流暢展開成夕陽大樹景致。",
+    "summary": "畫面呈現從強光手掌爆發，裂解為金色紙片，流暢過渡至夕陽下二人站在綻放金色大樹前的剪紙風格視覺。",
+    "bestFor": "適合溫暖、情感豐富且具藝術感的形象片頭與品牌過渡。",
+    "avoid": "不適合節奏極快的科技快剪或硬核工業產品展示。",
+    "style": [
+      "3D",
+      "liquid_organic",
+      "2.5D",
+      "Stylized 2.5D",
+      "Papercut Art",
+      "Warm Glow"
+    ],
+    "tags": [
+      "papercut-art",
+      "layered-depth",
+      "warm-glow",
+      "morphing-transition",
+      "blooming-animation",
+      "stylized-3d"
+    ],
+    "palette": [
+      {
+        "hex": "#FF9D42",
+        "role": "primary"
+      },
+      {
+        "hex": "#FFF1A8",
+        "role": "accent"
+      },
+      {
+        "hex": "#802B19",
+        "role": "secondary"
+      },
+      {
+        "hex": "#2D1E2F",
+        "role": "background"
+      },
+      {
+        "hex": "#5A7BEF",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "21.0s - 23.5s",
+        "curve": "expo-out",
+        "evidence": "爆發瞬間畫面變動迅速，0.5秒內光芒極速擴散後減速。"
+      },
+      {
+        "segment": "24.0s - 29.0s",
+        "curve": "cubic-in-out",
+        "evidence": "紙片與背景雲層以平滑漸進勻速鋪展，過渡自然。"
+      }
+    ],
+    "beats": [
+      {
+        "t": 21.5,
+        "event": "Hand ignites with intense light"
+      },
+      {
+        "t": 23.5,
+        "event": "Burst shatters into floating paper tiles"
+      },
+      {
+        "t": 25.5,
+        "event": "Transition settles into sunset landscape with couple"
+      },
+      {
+        "t": 28.0,
+        "event": "Foreground flowers bloom and frame the scene"
+      }
+    ],
+    "ae": {
+      "approach": "使用 3D 圖層與 Element 3D / Shape Layers 進行 Z 軸深度排版，搭配 Optical Flares 與 Adjustment Layer 著色過渡。",
+      "plugins": [
+        "Optical Flares",
+        "Deep Glow"
+      ],
+      "nativeAlternative": "使用原生 Glow、CC Lens 及 Shape Layer Transform 製作裂解與強光效果。"
+    },
+    "three": {
+      "approach": "建立 3D 擬真材質圖層與粒子系統（InstancedMesh），利用 Custom Shader 實現撕裂與光暈過渡。",
+      "keyApis": [
+        "InstancedMesh",
+        "ShaderMaterial",
+        "EffectComposer"
+      ]
+    },
+    "difficulty": {
+      "ae": 3,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 5,
+        "why": "光芒聚攏與展開結構完整，時間適合展現品牌標籤。",
+        "adaptation": "將大樹替換為品牌 Logo，色調改為品牌主色。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 4,
+        "why": "具強烈視覺開場感與層次，能迅速吸引注意力。",
+        "adaptation": "在中央大樹處加入標題文字，並調整為標準片頭比例。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "畫面溫暖且富有故事感，適合情緒感染型廣告。",
+        "adaptation": "長度縮短至 4 秒，提升爆發轉場速度。"
+      }
+    ],
+    "videoPromptEn": "Cinematic 2.5D animation, wide shot. A glowing hand ignites with intense golden light at 21s, bursting into floating warm paper tiles. The particles smoothly transition into a surreal sunset landscape with two figures standing under a blooming golden tree. Layered papercut style, rich depth of field, warm orange and violet tones (#FF9D42, #802B19), volumetric lighting, smooth ease-in-out movement. 8 seconds, 16:9.",
+    "videoPromptZh": "鏡頭：中遠景電影感 2.5D 動畫。動作：21秒時發光手掌爆發金光，裂解為金色紙片，平滑過渡成夕陽下大樹與人物景致。風格：剪紙層次感、柔和體積光，主色調暖橙與紫色。時長：8秒，16:9。",
+    "analyzedDate": "2026-12-29",
+    "category": "geometric_abstract",
+    "categoryName": "幾何抽象",
+    "subcategories": [
+      "材質光影",
+      "生長動畫",
+      "形變轉場",
+      "極簡風格"
+    ],
+    "gif": null,
+    "durationSec": 8,
+    "media": "image",
+    "image": "20261229-d0840b94.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=sAy4PLZg9rw",
+    "videoUrl": "https://www.youtube.com/watch?v=sAy4PLZg9rw",
+    "segmentUrl": "https://www.youtube.com/watch?v=sAy4PLZg9rw&t=21s",
+    "segment": {
+      "start": 21.0,
+      "end": 29.0,
+      "reason": "該段落包含火花爆發、紙片形變分解、雙人與大樹之景致流暢開展及植物生長，完整呈現作品的核心 2.5D 剪紙視覺與流暢轉場風格。"
+    },
+    "channel": "Ordinary Folk",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261229-c2de5fce",
+    "title": "trim3 Onur Senturk - Amnesty International - Pens",
+    "url": "https://www.youtube.com/watch?v=C71h6cr8ls0",
+    "site": "YouTube",
+    "author": "Motionographer®",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "金屬針點陣列起伏變形浮現人臉",
+    "summary": "密集的針狀立體像素網格隨著起伏變形，浮現出人臉輪廓與群眾抗議的場景，展現機械感與有機流動的結合。",
+    "bestFor": "最適合用於科技感、懸疑或概念形象影片的開場片頭，展現強烈的立體視覺衝擊。",
+    "avoid": "節奏偏向緩慢沉穩，不適合需要快速切鏡的輕快商業短片。",
+    "style": [
+      "3D",
+      "科技感",
+      "極簡風格",
+      "立體像素"
+    ],
+    "tags": [
+      "3d-animation",
+      "particle-grid",
+      "morphing",
+      "sci-fi",
+      "monochrome",
+      "procedural",
+      "displacement"
+    ],
+    "palette": [
+      {
+        "hex": "#121212",
+        "role": "background"
+      },
+      {
+        "hex": "#8c8c8c",
+        "role": "primary"
+      },
+      {
+        "hex": "#e0e0e0",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s - 4.0s",
+        "curve": "ease-in-out",
+        "evidence": "Motion starts smoothly from flat, accelerates in the middle, and decelerates into the final face pose at 4.0s."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Flat pin grid begins to elevate at the center"
+      },
+      {
+        "t": 2.0,
+        "event": "Nose and lips contours become clearly defined"
+      },
+      {
+        "t": 4.0,
+        "event": "Full human face shape fully extruded and lit"
+      }
+    ],
+    "ae": {
+      "approach": "Use Trapcode Form or Plexus to generate a dense grid of 3D particles, driven by a 3D displacement map (displacement map layer animated over time).",
+      "plugins": [
+        "Trapcode Form",
+        "Plexus"
+      ],
+      "nativeAlternative": "Use Cinema 4D Lite in AE with a Cloner object and a Shader Effector driven by an animated noise/video sequence."
+    },
+    "three": {
+      "approach": "InstancedMesh with a custom vertex shader that reads height data from a displacement texture or render target to push vertex positions along normals.",
+      "keyApis": [
+        "THREE.InstancedMesh",
+        "THREE.ShaderMaterial",
+        "THREE.WebGLRenderTarget"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 5,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 秒內完成從抽象網格到具象人臉的聚合成形，長度與視覺衝擊力非常適合做科技或懸疑題材的片頭。",
+        "adaptation": "改 16:9 尺寸，將最後一秒停格並疊加品牌標誌；時長控制在 4 秒內；主色換成品牌識別色。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 4,
+        "why": "金屬針點陣列的機械質感與高科技氛圍，適合展示硬體或創新科技產品。",
+        "adaptation": "截取前 4 秒，將中間浮現的臉孔替換為產品 3D 模型輪廓；配色改為產品冷色調。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 3,
+        "why": "具備強烈的互動感與視覺焦點，能立刻吸引網頁訪客注意力。",
+        "adaptation": "改寫為 Three.js 即時渲染，讓網格能隨鼠標游標產生即時微幅位移；壓縮時長為無限循環。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 3,
+        "why": "獨特的材質變形過程很有記憶點，適合用於概念形象廣告的開場。",
+        "adaptation": "裁切適當比例，加入產品口白與音效，確保 4 秒內講完核心概念。"
+      },
+      {
+        "scenario": "簡報",
+        "fit": 2,
+        "why": "可用於 AI、大數據或科技主題簡報的過場動畫。",
+        "adaptation": "降低對比度，縮短至 2 秒以免搶走簡報內容焦點。"
+      }
+    ],
+    "videoPromptEn": "A cinematic macro tracking shot of a massive dense grid of metallic pins undulating and morphing, slowly extruding to reveal detailed human facial contours. Monochrome metallic silver aesthetic with dark charcoal background, dramatic studio rim lighting, shallow depth of field, smooth snappy ease-out motion, 4 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "電影感的微距跟拍鏡頭，巨大的密集金屬針點網格起伏變形，緩慢推擠出精細的人臉輪廓。單色金屬銀色調配上深碳灰色背景，戲劇性的攝影棚側光，淺景深，平順俐落的緩出動態，4秒，16:9畫面比例。",
+    "analyzedDate": "2026-12-29",
+    "category": "3d",
+    "categoryName": "3D",
+    "subcategories": [
+      "3D動畫",
+      "材質光影",
+      "形狀變形",
+      "科技感"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261229-c2de5fce.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=C71h6cr8ls0",
+    "videoUrl": "https://www.youtube.com/watch?v=C71h6cr8ls0",
+    "segmentUrl": "https://www.youtube.com/watch?v=C71h6cr8ls0&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 4.0,
+      "reason": "此段完整呈現了從無到有的密集針點網格變形為人臉的核心視覺與技術手法。"
+    },
+    "channel": "Motionographer®",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261229-713b8237",
+    "title": "SILENTPRIEST",
+    "url": "https://www.youtube.com/watch?v=LWl3HF95g7Q",
+    "site": "YouTube",
+    "author": "ASH THORP",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "光束強烈爆發收束後切黑，平滑淡出復古科幻標題字卡。",
+    "summary": "畫面經由強烈的黃橙色光束爆發與閃光會聚後切至黑色背景，隨後於畫面中央平滑淡入帶有復古科幻風格的標題文字標誌。",
+    "bestFor": "最適合用於復古科幻風格、賽博朋克題材的影片片頭與品牌 Logo 演繹。",
+    "avoid": "不適合節奏輕快活潑或溫馨自然風格的產品介紹與 UI 展示。",
+    "style": [
+      "retro-anime",
+      "cyberpunk",
+      "cinematic-title",
+      "2D",
+      "neon-glow",
+      "retro-sci-fi",
+      "minimalist"
+    ],
+    "tags": [
+      "logo-reveal",
+      "retro-anime",
+      "cyberpunk",
+      "title-card",
+      "minimalist",
+      "light-burst"
+    ],
+    "palette": [
+      {
+        "hex": "#000000",
+        "role": "background"
+      },
+      {
+        "hex": "#FFFFFF",
+        "role": "primary"
+      },
+      {
+        "hex": "#FF2A2A",
+        "role": "accent"
+      },
+      {
+        "hex": "#FFB426",
+        "role": "highlight"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "03:18.000 - 03:21.000 (光束爆發)",
+        "curve": "ease-out",
+        "evidence": "畫面光束在 03:18 瞬間高速向外擴張，隨後減速並收束至中央點"
+      },
+      {
+        "segment": "03:23.500 - 03:27.500 (文字淡入淡出)",
+        "curve": "linear",
+        "evidence": "標題文字從 03:23.5 以勻速透明度漸顯，保持靜止後勻速淡出"
+      }
+    ],
+    "beats": [
+      {
+        "t": 198.0,
+        "event": "強烈黃橙色光線向外發散與發光"
+      },
+      {
+        "t": 201.0,
+        "event": "光線收束爆發並硬切至全黑畫面"
+      },
+      {
+        "t": 203.5,
+        "event": "標題文字與紅框標誌漸顯淡入"
+      },
+      {
+        "t": 207.5,
+        "event": "標題文字漸變淡出至全黑"
+      }
+    ],
+    "ae": {
+      "approach": "使用 Text Layer 搭配 Opacity 關鍵幀做淡入；光效部分使用 Solid 圖層加上 Venetian Blinds 與 Glow 效果，並調整 Scale 與 Expansion 動畫。",
+      "plugins": [
+        "Red Giant Trapcode Starglow",
+        "Optical Flares"
+      ],
+      "nativeAlternative": "利用 AE 原生 Glow、CC Light Burst 與 Threshold 組合出光芒發散效果。"
+    },
+    "three": {
+      "approach": "創建黑色背景與 TextGeometry，搭配 BloomPass 後處理實現字體微光；光束轉場可使用 LineSegments 配合 Custom Shader 控制點陣列縮放與閃爍。",
+      "keyApis": [
+        "UnrealBloomPass",
+        "TextGeometry",
+        "ShaderMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 2,
+      "three": 3,
+      "ai": 2
+    },
+    "useCases": [
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 5,
+        "why": "光束收束接黑底呈現標題，結構簡潔強烈，極適合做為品牌標誌登場。",
+        "adaptation": "將文字替換為品牌 Logo 與 Slogan，並將主強調色換為品牌識別色。"
+      },
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "復古賽博朋克風格的光芒與俐落字卡，能在 5 秒內建立強烈視覺定調。",
+        "adaptation": "截取 03:18-03:25 段落，配合開場音效直接作為預告或專題片頭。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "高對比的視覺效果能迅速吸引視覺注意力，適合科技或潮流產品。",
+        "adaptation": "將背景加入微弱的科技感紋理，加快光線爆發的節奏。"
+      }
+    ],
+    "videoPromptEn": "Cinematic retro 90s anime title reveal. A horizontal beam of glowing yellow-orange light (#FFB426) explodes outward with fast particle sparks against a dark background (#000000). The light rapidly collapses into a bright flash transition. The screen cuts to solid black, where elegant bold white serif text 'SILENTPRIEST' and smaller red subtext (#FF2A2A) fade in smoothly at center with subtle glow and film grain. Snappy ease-out burst transitioning to linear text fade. 8 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "電影感 90 年代復古動畫標題揭露。黃橙色光束 (#FFB426) 於暗色背景快速向外爆發並帶有火花粒子，隨後迅速收束至閃光轉場。畫面硬切至純黑背景，中央平滑淡入白色粗體標題與紅色副標題 (#FF2A2A)，帶有微弱光暈與膠片粒子感。8 秒，16:9 比例。",
+    "analyzedDate": "2026-12-29",
+    "category": "logo_reveal",
+    "categoryName": "Logo 演繹",
+    "subcategories": [
+      "品牌 logo 動畫",
+      "標題字卡",
+      "光效",
+      "極簡風格"
+    ],
+    "gif": null,
+    "durationSec": 10.0,
+    "media": "image",
+    "image": "20261229-713b8237.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=LWl3HF95g7Q",
+    "videoUrl": "https://www.youtube.com/watch?v=LWl3HF95g7Q",
+    "segmentUrl": "https://www.youtube.com/watch?v=LWl3HF95g7Q&t=198s",
+    "segment": {
+      "start": 198.0,
+      "end": 208.0,
+      "reason": "畫面由強烈光束會聚爆發後切入極簡黑底，浮現帶有復古科幻質感的標題文字，張力最高且最具視覺標誌性。"
+    },
+    "channel": "ASH THORP",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
+    "id": "20261229-45a2010f",
+    "title": "Pixelar - Animated Typeface",
+    "url": "https://www.youtube.com/watch?v=sJeWqnseRUo",
+    "site": "YouTube",
+    "author": "Animography",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "彩色幾何方塊在格點上聚合變形為像素字體",
+    "summary": "在深藍色格點背景上，彩色與白色幾何方塊從畫面四散組合，依序形變與重組拼貼成跳動的大字排版，展現幾何拼湊的動態字體與轉場特效。",
+    "bestFor": "最適合用於科技感、幾何風格的標題字卡與動態片頭。",
+    "avoid": "不適合需要溫暖、手繪或寫實氛圍的情感類影片。",
+    "style": [
+      "Geometric Abstract",
+      "Kinetic Typography",
+      "2D",
+      "minimal",
+      "retro-pixel",
+      "flat-design"
+    ],
+    "tags": [
+      "kinetic-typography",
+      "pixel-art",
+      "geometric-shapes",
+      "grid-animation",
+      "flat-design",
+      "modular",
+      "shape-morphing",
+      "retro-style"
+    ],
+    "palette": [
+      {
+        "hex": "#0a0b2e",
+        "role": "background"
+      },
+      {
+        "hex": "#ffffff",
+        "role": "primary"
+      },
+      {
+        "hex": "#ff7700",
+        "role": "accent"
+      },
+      {
+        "hex": "#002aff",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0.0s - 1.5s",
+        "curve": "exponential-out",
+        "evidence": "Squares rapidly snap into place at the beginning and decelerate sharply into final grid positions within 1.5 seconds."
+      }
+    ],
+    "beats": [
+      {
+        "t": 0.0,
+        "event": "Squares start dispersing and reassembling"
+      },
+      {
+        "t": 1.5,
+        "event": "Typography fully resolves into legible words"
+      },
+      {
+        "t": 3.0,
+        "event": "Elements trigger transition wipe"
+      }
+    ],
+    "ae": {
+      "approach": "Using expression-driven shape layers or grid-based modular animation to control individual square positions and colors.",
+      "plugins": [
+        "Particular",
+        "Gridder"
+      ],
+      "nativeAlternative": "Parenting individual shape layer clones to a master Null grid or using Motion Tile with animation effects."
+    },
+    "three": {
+      "approach": "InstancedMesh rendering thousands of colored squares on a 2D plane manipulated via vertex shaders.",
+      "keyApis": [
+        "THREE.InstancedMesh",
+        "THREE.ShaderMaterial"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 4,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4 秒內的快速模組重組與文字浮現，長度與視覺張力非常適合用作科技或設計頻道的片頭。",
+        "adaptation": "改為 16:9，將中央文字替換為頻道名稱，主色改為品牌指定色系。"
+      },
+      {
+        "scenario": "段落轉場",
+        "fit": 4,
+        "why": "幾何方塊聚合與展開的動態很適合用來掩蓋畫面並切換段落。",
+        "adaptation": "取中間 1.5 秒的方塊擴散段落作為無縫轉場遮罩。"
+      },
+      {
+        "scenario": "網頁 hero 動畫",
+        "fit": 4,
+        "why": "像素風格與格點背景極具科技感與互動潛力，適合做為網頁首頁的動態視覺。",
+        "adaptation": "轉換為 WebGL 互動格式，讓滑鼠游標能撥開像素方塊。"
+      },
+      {
+        "scenario": "品牌 logo 動畫",
+        "fit": 3,
+        "why": "透過方塊拼湊成型的特性可以完美轉化為 logo 聚合動畫。",
+        "adaptation": "將最後定格的文字改為自訂的向量 logo 輪廓。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 3,
+        "why": "節奏明快且色彩鮮明，能在短時間內抓住觀眾目光。",
+        "adaptation": "將畫面比例裁切為 9:16，並放大文字尺寸以符合手機閱讀。"
+      }
+    ],
+    "videoPromptEn": "A 16:9 motion graphic video featuring a dark blue dotted grid background (#0a0b2e). Colorful geometric squares and white pixel blocks disperse and snap into place with a snappy ease-out motion, forming modular pixel typography. Vibrant orange (#ff7700) and electric blue (#002aff) shapes morph across the screen with retro digital aesthetic, lasting 4 seconds.",
+    "videoPromptZh": "一段 16:9 的動態影像，背景為深藍色格點（#0a0b2e）。彩色幾何方塊與白色像素方塊以俐落的滑動與彈跳動態重組，拼湊出像素風格文字。畫面充滿鮮明的橘色（#ff7700）與電光藍（#002aff）幾何造型，帶有復古數位美感，時長 4 秒。",
+    "analyzedDate": "2026-12-29",
+    "category": "kinetic_typography",
+    "categoryName": "文字動態",
+    "subcategories": [
+      "字卡排版",
+      "幾何形狀",
+      "形狀變形",
+      "科技感"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20261229-45a2010f.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=sJeWqnseRUo",
+    "videoUrl": "https://www.youtube.com/watch?v=sJeWqnseRUo",
+    "segmentUrl": "https://www.youtube.com/watch?v=sJeWqnseRUo&t=0s",
+    "segment": {
+      "start": 0.0,
+      "end": 4.0,
+      "reason": "這段完整展示了幾何像素方塊從四散到聚合為標題文字的精華動態與轉場過程。"
+    },
+    "channel": "Animography",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261227-c27adada",
     "title": "Trim Rush Order Drive! Cal Gal Drive!",
     "url": "https://www.youtube.com/watch?v=gIRO4FzezDM",
@@ -2077,8 +2664,8 @@
     },
     "channel": "Ordinary Folk",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261224-7613a942",
@@ -2217,8 +2804,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261224-6c5d0f59",
@@ -2354,8 +2941,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261224-46f2f038",
@@ -2515,8 +3102,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261224-3e5b23d0",
@@ -2655,8 +3242,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261223-b25e5934",
@@ -4676,8 +5263,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261219-8969978c",
@@ -4833,8 +5420,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261218-be275662",
@@ -4974,8 +5561,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261218-adc4a1fc",
@@ -5115,8 +5702,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261218-a9a464df",
@@ -5266,8 +5853,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261218-74f60caa",
@@ -7309,8 +7896,8 @@
     },
     "channel": "@SeterMD",
     "platform": "x",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261213-3c480ebc",
@@ -7470,8 +8057,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261213-0d8b69bd",
@@ -7616,8 +8203,8 @@
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261212-caa69748",
@@ -7771,8 +8358,8 @@
     },
     "channel": "@etherriv",
     "platform": "x",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261212-a296ee0b",
@@ -7934,8 +8521,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261212-a22e9b88",
@@ -10017,8 +10604,8 @@
     },
     "channel": "NOMINT",
     "platform": "vimeo",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261209-a25ef7da",
@@ -10171,8 +10758,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261209-277d3b28",
@@ -10337,8 +10924,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261209-1cbdeffe",
@@ -10448,8 +11035,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261208-e0619aa0",
@@ -10597,8 +11184,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261208-c2151807",
@@ -12038,8 +12625,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261206-b97c95e0",
@@ -12192,8 +12779,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261206-a0cfb564",
@@ -12329,8 +12916,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261206-87fde57e",
@@ -12473,8 +13060,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261206-601954a5",
@@ -12604,8 +13191,8 @@
     },
     "channel": "BUCK",
     "platform": "vimeo",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261205-ff355aef",
@@ -12753,8 +13340,8 @@
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261205-a96c66d3",
@@ -12891,8 +13478,8 @@
     },
     "channel": "@eddietree",
     "platform": "x",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261205-552e9988",
@@ -13030,8 +13617,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261205-31a81660",
@@ -13181,8 +13768,8 @@
     },
     "channel": "@GoogleDesign",
     "platform": "x",
-    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
-    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
+    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
+    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
   },
   {
     "id": "20261205-0d7d4a54",
@@ -14202,8 +14789,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261203-c391f063",
@@ -14337,8 +14924,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261203-9e7828ae",
@@ -14486,8 +15073,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261203-41a4bdcc",
@@ -14642,8 +15229,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261202-8acf3e25",
@@ -14793,8 +15380,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261202-80aa533f",
@@ -14949,8 +15536,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261202-7ff561ee",
@@ -15102,8 +15689,8 @@
     },
     "channel": "@akella",
     "platform": "x",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261202-6583961e",
@@ -15251,8 +15838,8 @@
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261202-4a418977",
@@ -15392,8 +15979,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261201-ec18cee4",
@@ -15546,8 +16133,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261201-eaaf71d0",
@@ -15695,8 +16282,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261201-b9bcb82e",
@@ -15835,8 +16422,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "b09a51a4-6dc2-4acb-9717-8129d3094383",
-    "canvasTitle": "Motion Graphic 視覺庫 第 6 頁"
+    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
+    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
   },
   {
     "id": "20261201-422ec15f",
@@ -16240,8 +16827,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261130-eca6ce2f",
@@ -16383,8 +16970,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261130-cfdd5a96",
@@ -16530,8 +17117,8 @@
     },
     "channel": "Duncan Elms",
     "platform": "vimeo",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261130-8b765f90",
@@ -16681,8 +17268,8 @@
     },
     "channel": "Zhestkov",
     "platform": "vimeo",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261130-630b260e",
@@ -16832,8 +17419,8 @@
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261129-bb694866",
@@ -16983,8 +17570,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261129-99fc3653",
@@ -17138,8 +17725,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261129-4d022117",
@@ -17277,8 +17864,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261129-4c5e1bce",
@@ -17430,8 +18017,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261129-175157c5",
@@ -17583,8 +18170,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261128-af0db6b7",
@@ -17729,8 +18316,8 @@
     },
     "channel": "Cub Studio",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261128-4de582b9",
@@ -17873,8 +18460,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261128-2496b9f5",
@@ -18040,8 +18627,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261128-1e768f85",
@@ -18195,8 +18782,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261128-1222817a",
@@ -18341,8 +18928,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261127-bfeb154a",
@@ -18504,8 +19091,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "1bab1f9e-8214-4aab-87ac-1c9eb47de812",
-    "canvasTitle": "Motion Graphic 視覺庫 第 7 頁"
+    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
+    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
   },
   {
     "id": "20261127-a9780f46",
@@ -18642,8 +19229,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261127-86b5c12b",
@@ -18787,8 +19374,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261127-856985c1",
@@ -18939,8 +19526,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261127-24862039",
@@ -19093,8 +19680,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261126-e7cb1e14",
@@ -19251,8 +19838,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261126-6c304d2b",
@@ -19395,8 +19982,8 @@
     },
     "channel": "@akella",
     "platform": "x",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261126-6b706d9b",
@@ -19549,8 +20136,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261126-1b5715bc",
@@ -19688,8 +20275,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261125-ed125774",
@@ -19841,8 +20428,8 @@
     },
     "channel": "Kurzgesagt – In a Nutshell",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261125-dfeb02cb",
@@ -19986,8 +20573,8 @@
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261125-b86c10a1",
@@ -20129,8 +20716,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261125-94d7b974",
@@ -20276,8 +20863,8 @@
     },
     "channel": "Jorge R. Canedo E.",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261125-2f0657b3",
@@ -20415,8 +21002,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261124-c103dd3c",
@@ -20565,8 +21152,8 @@
     },
     "channel": "Cub Studio",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261124-5342165c",
@@ -20713,8 +21300,8 @@
     },
     "channel": "Tendril Studio",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261124-4dfe4079",
@@ -20859,8 +21446,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261124-37506ba9",
@@ -20976,8 +21563,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261123-81edf1f1",
@@ -21109,8 +21696,8 @@
     },
     "channel": "@nomoreluca",
     "platform": "x",
-    "canvasPage": "46551fce-b8ac-421b-92e2-092114d02306",
-    "canvasTitle": "Motion Graphic 視覺庫 第 8 頁"
+    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
+    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
   },
   {
     "id": "20261123-4d6ec853",
@@ -21261,8 +21848,8 @@
     },
     "channel": "Ordinary Folk",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261123-35ebf0e8",
@@ -21408,8 +21995,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261123-15722129",
@@ -21551,8 +22138,8 @@
     },
     "channel": "StashDVDMagazine",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261123-029b0d75",
@@ -21692,8 +22279,8 @@
     },
     "channel": "@grgrdvrt",
     "platform": "x",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261122-ec789e44",
@@ -21844,8 +22431,8 @@
     },
     "channel": "Oddfellows",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261122-ba56c133",
@@ -21989,8 +22576,8 @@
     },
     "channel": "Catherine Lepage",
     "platform": "vimeo",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261122-acc6626c",
@@ -22149,8 +22736,8 @@
     },
     "channel": "Ordinary Folk",
     "platform": "behance",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261122-656f8f9a",
@@ -22311,8 +22898,8 @@
     },
     "channel": "Golden Wolf",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261122-4e609d84",
@@ -22467,8 +23054,8 @@
     },
     "channel": "BassAwards- International Awards of Motion Graphics, Animation and Broadcast Design",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261121-cb6727b4",
@@ -22623,8 +23210,8 @@
     },
     "channel": "Ordinary Folk",
     "platform": "behance",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261121-8ab23e78",
@@ -22773,8 +23360,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261121-617b566e",
@@ -22913,8 +23500,8 @@
     },
     "channel": "@akella",
     "platform": "x",
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261120-ddd45c76",
@@ -23060,8 +23647,8 @@
     "segment": null,
     "channel": "Ryobe ITO（上傳者 Victorgrigas）",
     "platform": null,
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261120-b1f1f607",
@@ -23233,8 +23820,8 @@
     "segment": null,
     "channel": "Victorgrigas",
     "platform": null,
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261120-ad6af064",
@@ -23386,8 +23973,8 @@
     "segment": null,
     "channel": "User:Slashme（衍生版 User:Psubhashish；上傳者 Psubhashish）",
     "platform": null,
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261120-80efe8d2",
@@ -23539,8 +24126,8 @@
     "segment": null,
     "channel": "Conanda Sixteinliesena（YouTube 來源；Commons 上傳者 Matanya）",
     "platform": null,
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   },
   {
     "id": "20261120-61f7161e",
@@ -23688,7 +24275,7 @@
     "segment": null,
     "channel": "Raul Fernando C. Goñi（上傳者 Mx. Granger）",
     "platform": null,
-    "canvasPage": "f2e423d4-c0a5-4aeb-a006-222fd7e6e016",
-    "canvasTitle": "Motion Graphic 視覺庫 第 9 頁"
+    "canvasPage": "PENDING-P10-CANVAS-ID",
+    "canvasTitle": "Motion Graphic 視覺庫 第 10 頁"
   }
 ]
