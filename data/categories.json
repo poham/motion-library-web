@@ -1,5 +1,5 @@
 {
-  "total": 165,
+  "total": 170,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -491,7 +491,7 @@
       "key": "3d",
       "name": "3D",
       "nameEn": "3D",
-      "count": 50,
+      "count": 52,
       "subcategories": [
         {
           "name": "材質光影",
@@ -499,18 +499,18 @@
         },
         {
           "name": "3D動畫",
-          "count": 20
+          "count": 22
         },
         {
           "name": "鏡頭運動",
           "count": 18
         },
         {
-          "name": "產品展示",
-          "count": 13
+          "name": "產品介紹",
+          "count": 14
         },
         {
-          "name": "產品介紹",
+          "name": "產品展示",
           "count": 13
         },
         {
@@ -531,7 +531,11 @@
         },
         {
           "name": "角色動作",
-          "count": 6
+          "count": 7
+        },
+        {
+          "name": "極簡風格",
+          "count": 5
         },
         {
           "name": "圖形聚合",
@@ -546,7 +550,7 @@
           "count": 3
         },
         {
-          "name": "極簡風格",
+          "name": "光效",
           "count": 3
         },
         {
@@ -567,10 +571,6 @@
         },
         {
           "name": "3D 文字",
-          "count": 2
-        },
-        {
-          "name": "光效",
           "count": 2
         },
         {
@@ -643,15 +643,15 @@
       "key": "character_illustration",
       "name": "角色 / 插畫動畫",
       "nameEn": "Character / Illustration",
-      "count": 12,
+      "count": 14,
       "subcategories": [
         {
           "name": "角色動作",
-          "count": 12
+          "count": 14
         },
         {
           "name": "插畫場景",
-          "count": 6
+          "count": 7
         },
         {
           "name": "手繪風",
@@ -660,6 +660,10 @@
         {
           "name": "扁平圖形",
           "count": 4
+        },
+        {
+          "name": "形狀變形",
+          "count": 2
         },
         {
           "name": "3D動畫",
@@ -686,10 +690,6 @@
           "count": 1
         },
         {
-          "name": "形狀變形",
-          "count": 1
-        },
-        {
           "name": "漸層流動",
           "count": 1
         },
@@ -704,6 +704,14 @@
         {
           "name": "資訊圖表",
           "count": 1
+        },
+        {
+          "name": "鏡頭運動",
+          "count": 1
+        },
+        {
+          "name": "生長動畫",
+          "count": 1
         }
       ]
     },
@@ -711,11 +719,11 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 30,
+      "count": 31,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 28
+          "count": 29
         },
         {
           "name": "快節奏剪輯",
@@ -723,7 +731,7 @@
         },
         {
           "name": "鏡頭運動",
-          "count": 9
+          "count": 10
         },
         {
           "name": "材質光影",
@@ -735,6 +743,10 @@
         },
         {
           "name": "光效",
+          "count": 5
+        },
+        {
+          "name": "科技感",
           "count": 5
         },
         {
@@ -754,11 +766,11 @@
           "count": 4
         },
         {
-          "name": "科技感",
-          "count": 4
+          "name": "故障風",
+          "count": 3
         },
         {
-          "name": "故障風",
+          "name": "扁平圖形",
           "count": 3
         },
         {
@@ -767,10 +779,6 @@
         },
         {
           "name": "遮罩轉場",
-          "count": 2
-        },
-        {
-          "name": "扁平圖形",
           "count": 2
         },
         {

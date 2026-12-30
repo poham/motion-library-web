@@ -1,5 +1,180 @@
 [
   {
+    "id": "x-2137262246354895033",
+    "type": "工具/腳本",
+    "title": "LobeHub Live2D Studio：在瀏覽器把角色插畫變成動態角色",
+    "summary": "在本機瀏覽器將角色插畫拆成圖層、建立網格並綁定呼吸、眨眼、轉頭與頭髮擺動，可匯出骨架 JSON 與 PNG 部件。",
+    "details": [],
+    "software": [
+      "WebGL"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "免費",
+    "caveats": [
+      "需要 Node.js 20+ 與支援 WebGL2 的瀏覽器；適合正面或略側面的動漫風格角色。",
+      "匯出的是自有 rig.json 格式，不支援 Cubism 格式；沒有動作時間軸、音訊對嘴或臉部追蹤。",
+      "預設在本機處理；選擇使用 Gemini 拆層時才會把圖片送出。程式碼為 MIT，範例角色不在 MIT 授權範圍內。"
+    ],
+    "postUrl": "https://x.com/dextune/status/2137262246354895033",
+    "author": "@dextune",
+    "credit": [
+      "LobeHub"
+    ],
+    "links": [
+      "https://github.com/lobehub/lobe-live2d-editor"
+    ],
+    "likes": 105,
+    "bookmarks": 111,
+    "image": "res-x-2137262246354895033.jpg",
+    "added": "2026-12-30",
+    "postedAt": "2026-12-27T19:00:02.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2137141445597577623",
+    "type": "工具/腳本",
+    "title": "Asia 3D Assets：可商用的亞洲街景 3D 素材庫",
+    "summary": "從印尼街景開始，收錄約 240 個實際尺寸的 3D 模型，包括箱型車、機車計程車、小吃攤與建築，可用於網頁與 Godot。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "Godot",
+      "Blender"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "素材採 CC BY 4.0，可免費商用，但需標示作者來源，修改過也須註明。",
+      "角色、頭部與外套等素材另有額外授權聲明，使用前要查看對應授權檔。",
+      "目前以印尼街景為主；可透過 MCP 讓 AI 助理搜尋素材，需 Node.js 20+。"
+    ],
+    "postUrl": "https://x.com/dextune/status/2137141445597577623",
+    "author": "@dextune",
+    "credit": [
+      "PandhuWibowo"
+    ],
+    "links": [
+      "https://github.com/PandhuWibowo/asia-3d-assets"
+    ],
+    "likes": 83,
+    "bookmarks": 103,
+    "image": "res-x-2137141445597577623.jpg",
+    "added": "2026-12-30",
+    "postedAt": "2026-12-27T11:00:01.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2137216943480348721",
+    "type": "工具/腳本",
+    "title": "woora：讓 AI 代理為分層 2D 角色綁定骨架",
+    "summary": "讓程式代理從分層 PSD 或 PNG 建立 2D 角色骨架與動畫，可在 Unity、Godot 或瀏覽器播放，也能輸出影片。",
+    "details": [],
+    "software": [
+      "Unity",
+      "Godot",
+      "Photoshop"
+    ],
+    "category": "character_illustration",
+    "categoryName": "角色 / 插畫動畫",
+    "price": "免費",
+    "caveats": [
+      "需要 .NET SDK 8+ 或對應系統的預建版本；輸出影片需要 FFmpeg，使用的 AI 代理可能另有費用。",
+      "無法開啟 Live2D 檔案，也不能匯出 Live2D 或 Spine 格式；Spine 檔可單向轉成 woora 骨架。",
+      "Godot 擴充尚新，不能匯出到網頁或手機。程式碼授權為 MIT。"
+    ],
+    "postUrl": "https://x.com/dextune/status/2137216943480348721",
+    "author": "@dextune",
+    "credit": [
+      "Heejeong Park"
+    ],
+    "links": [
+      "https://github.com/zaffre001/woora"
+    ],
+    "likes": 53,
+    "bookmarks": 62,
+    "image": "res-x-2137216943480348721.jpg",
+    "added": "2026-12-30",
+    "postedAt": "2026-12-27T16:00:01.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2137201587592348123",
+    "type": "工具/腳本",
+    "title": "Pixel Worlds：用文字生成可旋轉的動態 3D 浮島",
+    "summary": "透過 Claude Code 技能依文字描述建立可在瀏覽器旋轉的動態立體方塊場景，提供卡通著色與像素兩種風格。",
+    "details": [],
+    "software": [
+      "Three.js"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "需要 Claude Code、Node.js 20.12+，以及支援 WebGPU 的 Chrome 或 Edge；Claude 使用費用另計。",
+      "官方只在 Windows 測試，macOS 與 Linux 預期可執行。選用的 Windows 桌面版需要 Rust。",
+      "授權為 MIT；公開回覆頁未顯示回覆內容，X 顯示該貼文有 2 則回覆。"
+    ],
+    "postUrl": "https://x.com/dextune/status/2137201587592348123",
+    "author": "@dextune",
+    "credit": [
+      "aimrdy"
+    ],
+    "links": [
+      "https://github.com/aimrdy/pixel-worlds"
+    ],
+    "likes": 58,
+    "bookmarks": 52,
+    "image": "res-x-2137201587592348123.jpg",
+    "added": "2026-12-30",
+    "postedAt": "2026-12-27T14:59:00.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
+    "id": "x-2137232051304534324",
+    "type": "工具/腳本",
+    "title": "Castle Editor：有 40 種風格的瀏覽器 3D 城堡編輯器",
+    "summary": "在瀏覽器中以即時預覽放置城牆、塔樓、窗戶與橋樑，並保留原有配置切換 40 種視覺風格。",
+    "details": [],
+    "software": [
+      "Three.js",
+      "WebGL"
+    ],
+    "category": "3d",
+    "categoryName": "3D",
+    "price": "免費",
+    "caveats": [
+      "編輯器程式碼為 MIT，但內附城堡設計（含 Crown Harbour）、縮圖與截圖不適用 MIT；再次散布或販售前需確認授權或詢問權利人。",
+      "互動測試使用 Chrome WebGL 2；本機執行需透過網頁伺服器開啟。"
+    ],
+    "postUrl": "https://x.com/dextune/status/2137232051304534324",
+    "author": "@dextune",
+    "credit": [
+      "Gökay Aydoğan"
+    ],
+    "links": [
+      "https://github.com/gokayfem/castle-editor",
+      "https://gokayfem.github.io/castle-editor/"
+    ],
+    "likes": 52,
+    "bookmarks": 46,
+    "image": "res-x-2137232051304534324.jpg",
+    "added": "2026-12-30",
+    "postedAt": "2026-12-27T17:00:03.000Z",
+    "trialStatus": "未試",
+    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
+    "canvasTitle": "Motion 工具與新知"
+  },
+  {
     "id": "x-2137637143711531039",
     "type": "新聞/發布",
     "title": "Physika：Blender 開源物理引擎新增布料、毛髮與軟體模擬",
@@ -361,8 +536,8 @@
     "added": "2026-12-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2136235476612726861",
@@ -395,8 +570,8 @@
     "added": "2026-12-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2136175074281443540",
@@ -429,8 +604,8 @@
     "added": "2026-12-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2136201568789881098",
@@ -460,8 +635,8 @@
     "added": "2026-12-27",
     "postedAt": null,
     "trialStatus": "未試",
-    "canvasPage": "2e12e5c0-d375-4733-b48a-39e8a320d9d2",
-    "canvasTitle": "Motion 工具與新知"
+    "canvasPage": "d6245571-e0a3-49a6-ad90-169a46634835",
+    "canvasTitle": "Motion 工具與新知 第 2 頁"
   },
   {
     "id": "x-2135722102447571088",
