@@ -1,5 +1,146 @@
 [
   {
+    "id": "20270101-1b1c6da4",
+    "title": "BUCK Sydney Turns Ten",
+    "url": "https://www.youtube.com/watch?v=SxYzrzRjfsI",
+    "site": "YouTube",
+    "author": "BUCK",
+    "license": "版權所有（僅連結參考）",
+    "summary_short": "搖滾樂手彈奏三柄吉他的高能量舞台秀",
+    "summary": "這是一段節奏明快的品牌片頭短片，展示了多組以 3D 與 2D 混合媒材製作的立體角色與幾何動態，帶有強烈的普普藝術風格與流暢的物理碰撞動畫。",
+    "bestFor": "最適合用於需要強烈視覺衝擊與快節奏展現的音樂與娛樂類片頭或短影音。",
+    "avoid": "不適合嚴肅、正式或資訊量龐大的簡報與企業形象宣傳，因為節奏過快且風格過於嬉鬧。",
+    "style": [
+      "Mixed Media",
+      "3D Animation",
+      "Character Animation",
+      "3D",
+      "Pop Art",
+      "Vibrant",
+      "Playful"
+    ],
+    "tags": [
+      "character-animation",
+      "3d-animation",
+      "pop-art",
+      "music-video",
+      "fast-paced",
+      "vibrant",
+      "dynamic-cuts",
+      "stylized-render"
+    ],
+    "palette": [
+      {
+        "hex": "#FFFFFF",
+        "role": "background"
+      },
+      {
+        "hex": "#FF3366",
+        "role": "primary"
+      },
+      {
+        "hex": "#3333CC",
+        "role": "accent"
+      }
+    ],
+    "easing": [
+      {
+        "segment": "0s to 1s",
+        "curve": "expo-out",
+        "evidence": "The fist punch starts quickly and slows down smoothly to a halt, matching an expo-out easing curve."
+      }
+    ],
+    "beats": [
+      {
+        "t": 54.5,
+        "event": "Character thrusts hand upwards with a guitar pick"
+      },
+      {
+        "t": 55.0,
+        "event": "Full band reveal on stage with explosive energy"
+      },
+      {
+        "t": 56.5,
+        "event": "Kneeling guitar solo finish"
+      }
+    ],
+    "ae": {
+      "approach": "Compositing 3D renders, adding adjustment layers for glow and chromatic aberration, and dynamic cut transitions.",
+      "plugins": [
+        "Sapphire",
+        "Universe"
+      ],
+      "nativeAlternative": "Using built-in Glow, Fast Blur, and CC Composite effects."
+    },
+    "three": {
+      "approach": "Loading GLTF character models with custom toon shaders and physics-based particle triggers on beat.",
+      "keyApis": [
+        "WebGLRenderer",
+        "AnimationMixer",
+        "Raycaster"
+      ]
+    },
+    "difficulty": {
+      "ae": 4,
+      "three": 5,
+      "ai": 3
+    },
+    "useCases": [
+      {
+        "scenario": "影片片頭",
+        "fit": 5,
+        "why": "4秒內完成高能量的音樂舞台秀，節奏明快且視覺衝擊強烈，極適合作為音樂或娛樂節目的片頭。",
+        "adaptation": "改為16:9比例，前2秒加入標題字卡，主色調可依品牌識別調整。"
+      },
+      {
+        "scenario": "社群短影音",
+        "fit": 4,
+        "why": "畫面色彩飽和且動作誇張，能在前幾秒內抓住觀眾目光。",
+        "adaptation": "將尺寸裁切為 9:16，主體置中放大，縮短至 3 秒內。"
+      },
+      {
+        "scenario": "廣告",
+        "fit": 4,
+        "why": "充滿動感與歡樂氛圍，適合用於宣傳活動或新品上市的快節奏廣告。",
+        "adaptation": "結尾處加入品牌 Logo 動畫與產品特寫畫面。"
+      },
+      {
+        "scenario": "產品介紹",
+        "fit": 3,
+        "why": "展現活力與風格，但需要額外加入產品展示段落。",
+        "adaptation": "在舞台背景或樂器上替換成宣傳的產品外觀。"
+      }
+    ],
+    "videoPromptEn": "A high-energy 3D animated scene of a stylish character rocking out on stage with a multi-neck purple guitar, vibrant stage lighting with warm orange spotlights, energetic snappy ease-out movements, bold pop-art aesthetic, 8 seconds, 16:9 aspect ratio.",
+    "videoPromptZh": "一個充滿高能量的 3D 動畫場景，時尚的角色在舞台上彈奏三柄紫色吉他，伴隨溫暖橙色聚光燈的鮮豔舞台燈光，俐落且具彈性的緩動運鏡，大膽的普普藝術美學，8秒，16:9比例。",
+    "analyzedDate": "2027-01-01",
+    "category": "intro_outro",
+    "categoryName": "片頭 / 片尾",
+    "subcategories": [
+      "節目片頭",
+      "3D動畫",
+      "快節奏剪輯",
+      "角色動作"
+    ],
+    "gif": null,
+    "durationSec": 4.0,
+    "media": "image",
+    "image": "20270101-1b1c6da4.jpg",
+    "referenceOnly": true,
+    "sourceUrl": "https://www.youtube.com/watch?v=SxYzrzRjfsI",
+    "videoUrl": "https://www.youtube.com/watch?v=SxYzrzRjfsI",
+    "segmentUrl": "https://www.youtube.com/watch?v=SxYzrzRjfsI&t=54s",
+    "segment": {
+      "start": 54.5,
+      "end": 58.5,
+      "reason": "這段集結了強烈的舞台燈光、具代表性的 3D 角色誇張動態與完美的節奏踩點，是整部影片中最具代表性的高能量片段。"
+    },
+    "channel": "BUCK",
+    "platform": "youtube",
+    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
+    "canvasTitle": "Motion Graphic 視覺庫"
+  },
+  {
     "id": "20261231-bea1b4a1",
     "title": "50 years of design at Microsoft",
     "url": "https://www.youtube.com/watch?v=UftBIGyfjKk",
@@ -2145,8 +2286,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261227-55d56c74",
@@ -2297,8 +2438,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261227-288ea92d",
@@ -2436,8 +2577,8 @@
     },
     "channel": "Jorge R. Canedo E.",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261227-18e41674",
@@ -2567,8 +2708,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "de6536e0-b040-4cfb-b5bd-d0391ec92c64",
-    "canvasTitle": "Motion Graphic 視覺庫"
+    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
+    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
   },
   {
     "id": "20261226-fa731b8f",
@@ -4794,8 +4935,8 @@
     },
     "channel": "BUCK",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261223-825a0417",
@@ -4933,8 +5074,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261223-12f095bb",
@@ -5069,8 +5210,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261222-3637dbc7",
@@ -5215,8 +5356,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "4fe538dd-c0df-4f56-96ce-ecf126a9b01d",
-    "canvasTitle": "Motion Graphic 視覺庫 第 2 頁"
+    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
+    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
   },
   {
     "id": "20261221-77886488",
@@ -6981,8 +7122,8 @@
     },
     "channel": "Animade",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261218-adc4a1fc",
@@ -7122,8 +7263,8 @@
     },
     "channel": "Animography",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261218-a9a464df",
@@ -7273,8 +7414,8 @@
     },
     "channel": "Microsoft Design",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261218-74f60caa",
@@ -7420,8 +7561,8 @@
     },
     "channel": "Motionographer®",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261218-1398f6a2",
@@ -7567,8 +7708,8 @@
     },
     "channel": "Jorge R. Canedo E.",
     "platform": "youtube",
-    "canvasPage": "44110a26-1958-43a2-8e55-f6d852e73699",
-    "canvasTitle": "Motion Graphic 視覺庫 第 3 頁"
+    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
+    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
   },
   {
     "id": "20261217-dfca28c3",
@@ -9316,8 +9457,8 @@
     },
     "channel": "@SeterMD",
     "platform": "x",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261213-3c480ebc",
@@ -9477,8 +9618,8 @@
     },
     "channel": "DixonBaxi",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261213-0d8b69bd",
@@ -9623,8 +9764,8 @@
     },
     "channel": "ASH THORP",
     "platform": "youtube",
-    "canvasPage": "d2be39eb-7506-42e0-b9ce-07074d48d4ee",
-    "canvasTitle": "Motion Graphic 視覺庫 第 4 頁"
+    "canvasPage": "155ef52a-6e2a-4e82-9473-ee8b398721ab",
+    "canvasTitle": "Motion Graphic 視覺庫 第 5 頁"
   },
   {
     "id": "20261212-caa69748",

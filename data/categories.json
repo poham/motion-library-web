@@ -1,5 +1,5 @@
 {
-  "total": 175,
+  "total": 176,
   "uncategorized": 0,
   "splitThreshold": 30,
   "categories": [
@@ -727,15 +727,15 @@
       "key": "intro_outro",
       "name": "片頭 / 片尾",
       "nameEn": "Intro / Outro",
-      "count": 31,
+      "count": 32,
       "subcategories": [
         {
           "name": "節目片頭",
-          "count": 29
+          "count": 30
         },
         {
           "name": "快節奏剪輯",
-          "count": 14
+          "count": 15
         },
         {
           "name": "鏡頭運動",
@@ -750,16 +750,16 @@
           "count": 5
         },
         {
+          "name": "角色動作",
+          "count": 5
+        },
+        {
           "name": "光效",
           "count": 5
         },
         {
           "name": "科技感",
           "count": 5
-        },
-        {
-          "name": "角色動作",
-          "count": 4
         },
         {
           "name": "手繪風",
@@ -786,6 +786,10 @@
           "count": 3
         },
         {
+          "name": "3D動畫",
+          "count": 3
+        },
+        {
           "name": "遮罩轉場",
           "count": 2
         },
@@ -795,10 +799,6 @@
         },
         {
           "name": "插畫場景",
-          "count": 2
-        },
-        {
-          "name": "3D動畫",
           "count": 2
         },
         {
